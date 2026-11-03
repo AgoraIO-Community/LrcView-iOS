@@ -1,0 +1,952 @@
+{
+  "nodes": [
+    {
+      "id": "file:Demo/Demo/VC/SongListVC.swift",
+      "type": "file",
+      "name": "SongListVC.swift",
+      "filePath": "Demo/Demo/VC/SongListVC.swift",
+      "summary": "旧版歌曲选择表格，以名称和歌手展示列表，并通过委托返回内部歌曲编码与高潮片段信息。",
+      "tags": [
+        "swift",
+        "组件",
+        "演示"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:Demo/Demo/VC/SongListVC.swift:SongListVC",
+      "type": "class",
+      "name": "SongListVC",
+      "filePath": "Demo/Demo/VC/SongListVC.swift",
+      "lineRange": [
+        14,
+        55
+      ],
+      "summary": "SongListVC 组织旧版歌曲选择表格，以名称和歌手展示列表，并通过委托返回内部歌曲编码与高潮片段信息。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/VC/ViewTestVC.swift",
+      "type": "file",
+      "name": "ViewTestVC.swift",
+      "filePath": "Demo/Demo/VC/ViewTestVC.swift",
+      "summary": "通过本地 XML 演示并手动修改 KaraokeView、歌词和音准视图外观参数，提供背景、字体、布局和计分开关调试。",
+      "tags": [
+        "swift",
+        "组件",
+        "演示"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:Demo/Demo/VC/ViewTestVC.swift:ViewTestVC",
+      "type": "class",
+      "name": "ViewTestVC",
+      "filePath": "Demo/Demo/VC/ViewTestVC.swift",
+      "lineRange": [
+        11,
+        86
+      ],
+      "summary": "ViewTestVC 组织通过本地 XML 演示并手动修改 KaraokeView、歌词和音准视图外观参数，提供背景、字体、布局和计分开关调试。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/VC/ViewTestVC.swift:createData",
+      "type": "function",
+      "name": "createData",
+      "filePath": "Demo/Demo/VC/ViewTestVC.swift",
+      "lineRange": [
+        25,
+        46
+      ],
+      "summary": "构造本页面的表格分组和调试功能条目。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/ViewTestVC.swift:setupUI",
+      "type": "function",
+      "name": "setupUI",
+      "filePath": "Demo/Demo/VC/ViewTestVC.swift",
+      "lineRange": [
+        48,
+        65
+      ],
+      "summary": "创建页面或视图子组件并配置约束、颜色与显示参数。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/ViewTestVC.swift:tableView",
+      "type": "function",
+      "name": "tableView",
+      "filePath": "Demo/Demo/VC/ViewTestVC.swift",
+      "lineRange": [
+        110,
+        204
+      ],
+      "summary": "根据表格选择切换 Demo 功能或更新歌词音准调试参数。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:Demo/Demo/View/DownloadView.swift",
+      "type": "file",
+      "name": "DownloadView.swift",
+      "filePath": "Demo/Demo/View/DownloadView.swift",
+      "summary": "显示歌词下载任务的进度、结果和取消状态，并将新增任务、全量添加、清理缓存与取消交给控制器委托。",
+      "tags": [
+        "swift",
+        "组件",
+        "演示"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:Demo/Demo/View/DownloadView.swift:DownloadView",
+      "type": "class",
+      "name": "DownloadView",
+      "filePath": "Demo/Demo/View/DownloadView.swift",
+      "lineRange": [
+        14,
+        105
+      ],
+      "summary": "DownloadView 组织显示歌词下载任务的进度、结果和取消状态，并将新增任务、全量添加、清理缓存与取消交给控制器委托。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/View/DownloadView.swift:setupUI",
+      "type": "function",
+      "name": "setupUI",
+      "filePath": "Demo/Demo/View/DownloadView.swift",
+      "lineRange": [
+        32,
+        65
+      ],
+      "summary": "创建页面或视图子组件并配置约束、颜色与显示参数。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/View/DownloadView.swift:buttonTap",
+      "type": "function",
+      "name": "buttonTap",
+      "filePath": "Demo/Demo/View/DownloadView.swift",
+      "lineRange": [
+        76,
+        89
+      ],
+      "summary": "将对应按钮转换为视图动作并通知控制器委托。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/View/KTVView.swift",
+      "type": "file",
+      "name": "KTVView.swift",
+      "filePath": "Demo/Demo/View/KTVView.swift",
+      "summary": "组合 KaraokeView 与外部 ScoreEffectUI 的逐句分、等级和激励视图，提供旧版卡拉 OK 页面布局。",
+      "tags": [
+        "swift",
+        "组件",
+        "演示"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:Demo/Demo/View/KTVView.swift:KTVView",
+      "type": "class",
+      "name": "KTVView",
+      "filePath": "Demo/Demo/View/KTVView.swift",
+      "lineRange": [
+        13,
+        64
+      ],
+      "summary": "KTVView 组织组合 KaraokeView 与外部 ScoreEffectUI 的逐句分、等级和激励视图，提供旧版卡拉 OK 页面布局。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/View/KTVView.swift:setupUI",
+      "type": "function",
+      "name": "setupUI",
+      "filePath": "Demo/Demo/View/KTVView.swift",
+      "lineRange": [
+        28,
+        62
+      ],
+      "summary": "创建页面或视图子组件并配置约束、颜色与显示参数。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/View/LyricsFileCheckView.swift",
+      "type": "file",
+      "name": "LyricsFileCheckView.swift",
+      "filePath": "Demo/Demo/View/LyricsFileCheckView.swift",
+      "summary": "将音高片段、歌词句和音符绘成时间轴，同时展示句时间表格，向检查控制器回报选择与滚动。",
+      "tags": [
+        "swift",
+        "组件",
+        "演示"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:Demo/Demo/View/LyricsFileCheckView.swift:LyricsFileCheckView",
+      "type": "class",
+      "name": "LyricsFileCheckView",
+      "filePath": "Demo/Demo/View/LyricsFileCheckView.swift",
+      "lineRange": [
+        16,
+        128
+      ],
+      "summary": "LyricsFileCheckView 组织将音高片段、歌词句和音符绘成时间轴，同时展示句时间表格，向检查控制器回报选择与滚动。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/View/LyricsFileCheckView.swift:setupUI",
+      "type": "function",
+      "name": "setupUI",
+      "filePath": "Demo/Demo/View/LyricsFileCheckView.swift",
+      "lineRange": [
+        36,
+        74
+      ],
+      "summary": "创建页面或视图子组件并配置约束、颜色与显示参数。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/View/LyricsFileCheckView.swift:setDrawInfo",
+      "type": "function",
+      "name": "setDrawInfo",
+      "filePath": "Demo/Demo/View/LyricsFileCheckView.swift",
+      "lineRange": [
+        82,
+        119
+      ],
+      "summary": "将音高、歌词句及音符矩形绘制成可滚动时间轴并刷新句列表。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/View/MainView.swift",
+      "type": "file",
+      "name": "MainView.swift",
+      "filePath": "Demo/Demo/View/MainView.swift",
+      "summary": "旧版内置计分页面视图，组合歌词音准与得分效果，应用 Param 外观设置并将跳前奏、切歌、暂停和原伴奏切换交给委托。",
+      "tags": [
+        "swift",
+        "组件",
+        "演示"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:Demo/Demo/View/MainView.swift:MainView",
+      "type": "class",
+      "name": "MainView",
+      "filePath": "Demo/Demo/View/MainView.swift",
+      "lineRange": [
+        28,
+        220
+      ],
+      "summary": "MainView 组织旧版内置计分页面视图，组合歌词音准与得分效果，应用 Param 外观设置并将跳前奏、切歌、暂停和原伴奏切换交给委托。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:Demo/Demo/View/MainView.swift:setupUI",
+      "type": "function",
+      "name": "setupUI",
+      "filePath": "Demo/Demo/View/MainView.swift",
+      "lineRange": [
+        53,
+        145
+      ],
+      "summary": "创建页面或视图子组件并配置约束、颜色与显示参数。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/View/MainView.swift:updateView",
+      "type": "function",
+      "name": "updateView",
+      "filePath": "Demo/Demo/View/MainView.swift",
+      "lineRange": [
+        156,
+        190
+      ],
+      "summary": "将 Param 中的歌词字体、音准绘制和计分参数应用到 KaraokeView。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/View/MainView.swift:buttonTap",
+      "type": "function",
+      "name": "buttonTap",
+      "filePath": "Demo/Demo/View/MainView.swift",
+      "lineRange": [
+        192,
+        215
+      ],
+      "summary": "将对应按钮转换为视图动作并通知控制器委托。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:Demo/Demo/View/MainView.swift:ConsoleView",
+      "type": "class",
+      "name": "ConsoleView",
+      "filePath": "Demo/Demo/View/MainView.swift",
+      "lineRange": [
+        222,
+        247
+      ],
+      "summary": "ConsoleView 组织旧版内置计分页面视图，组合歌词音准与得分效果，应用 Param 外观设置并将跳前奏、切歌、暂停和原伴奏切换交给委托。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/ViewController.swift",
+      "type": "file",
+      "name": "ViewController.swift",
+      "filePath": "Demo/Demo/ViewController.swift",
+      "summary": "Demo 功能导航入口，以集成、体验、模块分组进入内置计分、TME 选歌和各调试场景。",
+      "tags": [
+        "swift",
+        "组件",
+        "演示"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:Demo/Demo/ViewController.swift:ViewController",
+      "type": "class",
+      "name": "ViewController",
+      "filePath": "Demo/Demo/ViewController.swift",
+      "lineRange": [
+        10,
+        59
+      ],
+      "summary": "ViewController 组织Demo 功能导航入口，以集成、体验、模块分组进入内置计分、TME 选歌和各调试场景。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/ViewController.swift:setupUI",
+      "type": "function",
+      "name": "setupUI",
+      "filePath": "Demo/Demo/ViewController.swift",
+      "lineRange": [
+        22,
+        31
+      ],
+      "summary": "创建页面或视图子组件并配置约束、颜色与显示参数。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/ViewController.swift:createData",
+      "type": "function",
+      "name": "createData",
+      "filePath": "Demo/Demo/ViewController.swift",
+      "lineRange": [
+        40,
+        58
+      ],
+      "summary": "构造本页面的表格分组和调试功能条目。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/ViewController.swift:tableView",
+      "type": "function",
+      "name": "tableView",
+      "filePath": "Demo/Demo/ViewController.swift",
+      "lineRange": [
+        82,
+        193
+      ],
+      "summary": "根据表格选择切换 Demo 功能或更新歌词音准调试参数。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:Demo/Podfile",
+      "type": "file",
+      "name": "Podfile",
+      "filePath": "Demo/Podfile",
+      "summary": "配置 Demo 的本地歌词库与测试 spec、RTC/MCC SDK、token 生成、ZIP、得分效果和日志依赖，并对模拟器排除 arm64。",
+      "tags": [
+        "依赖配置",
+        "cocoapods",
+        "构建"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:Demo/TME_SCORING.md",
+      "type": "document",
+      "name": "TME_SCORING.md",
+      "filePath": "Demo/TME_SCORING.md",
+      "summary": "在已有 RTC/MCC/播放器中复制四个准备与门控文件接入 TME 计分的简版指南，解释原始 songId、下载降级、取消与音高进度回调。",
+      "tags": [
+        "接入指南",
+        "tme",
+        "打分"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:Demo/Demo/VC/SongListVC.swift",
+      "target": "class:Demo/Demo/VC/SongListVC.swift:SongListVC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/ViewTestVC.swift",
+      "target": "class:Demo/Demo/VC/ViewTestVC.swift:ViewTestVC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/ViewTestVC.swift",
+      "target": "function:Demo/Demo/VC/ViewTestVC.swift:createData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/ViewTestVC.swift",
+      "target": "function:Demo/Demo/VC/ViewTestVC.swift:setupUI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/ViewTestVC.swift",
+      "target": "function:Demo/Demo/VC/ViewTestVC.swift:tableView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/ViewTestVC.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/ViewTestVC.swift",
+      "target": "file:Demo/Demo/Other/Extensions.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/ViewTestVC.swift",
+      "target": "file:Demo/Demo/VC/GCDTimer.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/ViewTestVC.swift",
+      "target": "config:Demo/Demo/Resource/745012.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/ViewTestVC.swift",
+      "target": "config:AgoraLyricsScore/Tests/Resource/745012.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/ViewTestVC.swift",
+      "target": "config:Demo/Demo/Assets.xcassets/backgroundImage.imageset/Contents.json",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/ViewTestVC.swift",
+      "target": "config:Demo/Demo/Assets.xcassets/ktv_top_bgIcon.imageset/Contents.json",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/View/DownloadView.swift",
+      "target": "class:Demo/Demo/View/DownloadView.swift:DownloadView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/View/DownloadView.swift",
+      "target": "function:Demo/Demo/View/DownloadView.swift:setupUI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/View/DownloadView.swift",
+      "target": "function:Demo/Demo/View/DownloadView.swift:buttonTap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/View/KTVView.swift",
+      "target": "class:Demo/Demo/View/KTVView.swift:KTVView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/View/KTVView.swift",
+      "target": "function:Demo/Demo/View/KTVView.swift:setupUI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/View/KTVView.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/View/KTVView.swift",
+      "target": "config:Demo/Demo/Assets.xcassets/ktv_top_bgIcon.imageset/Contents.json",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/View/LyricsFileCheckView.swift",
+      "target": "class:Demo/Demo/View/LyricsFileCheckView.swift:LyricsFileCheckView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/View/LyricsFileCheckView.swift",
+      "target": "function:Demo/Demo/View/LyricsFileCheckView.swift:setupUI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/View/LyricsFileCheckView.swift",
+      "target": "function:Demo/Demo/View/LyricsFileCheckView.swift:setDrawInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/View/LyricsFileCheckView.swift",
+      "target": "file:Demo/Demo/VC/CheckLyric/CheckLyricVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/View/LyricsFileCheckView.swift",
+      "target": "file:AgoraLyricsScore/Class/Model.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/View/MainView.swift",
+      "target": "class:Demo/Demo/View/MainView.swift:MainView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/View/MainView.swift",
+      "target": "function:Demo/Demo/View/MainView.swift:setupUI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/View/MainView.swift",
+      "target": "function:Demo/Demo/View/MainView.swift:updateView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/View/MainView.swift",
+      "target": "function:Demo/Demo/View/MainView.swift:buttonTap",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/View/MainView.swift",
+      "target": "class:Demo/Demo/View/MainView.swift:ConsoleView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/View/MainView.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/View/MainView.swift",
+      "target": "file:Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/View/MainView.swift",
+      "target": "config:Demo/Demo/Assets.xcassets/ktv_top_bgIcon.imageset/Contents.json",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "class:Demo/Demo/ViewController.swift:ViewController",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "function:Demo/Demo/ViewController.swift:setupUI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "function:Demo/Demo/ViewController.swift:createData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "function:Demo/Demo/ViewController.swift:tableView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/Other/Extensions.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/AudienceVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/HostVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/QiangChangVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/FirstToneHintViewTestVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/NoLyricsTestVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/LyricsTestVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/AVPlayerTestVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/EmitterVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/ScoreAniVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/IncentiveVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/LyricLabelVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/OCVC.m",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/ProfileVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:Demo/Demo/VC/DownloadVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Podfile",
+      "target": "file:AgoraLyricsScore.podspec",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Podfile",
+      "target": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Podfile",
+      "target": "file:Demo/Demo/ViewController.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "document:Demo/TME_SCORING.md",
+      "target": "file:Demo/Demo/Other/Utils/TMEParser.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:Demo/TME_SCORING.md",
+      "target": "file:Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:Demo/TME_SCORING.md",
+      "target": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:Demo/TME_SCORING.md",
+      "target": "file:Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:Demo/TME_SCORING.md",
+      "target": "file:Demo/Demo/Other/Utils/TmeManager.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:Demo/TME_SCORING.md",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:Demo/TME_SCORING.md",
+      "target": "file:AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:Demo/TME_SCORING.md",
+      "target": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

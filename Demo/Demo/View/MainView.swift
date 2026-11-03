@@ -37,8 +37,17 @@ class MainView: UIView {
     private let changeButton = UIButton()
     private let pauseButton = UIButton()
     private let changePlayModeButton = UIButton()
-    private let label = UILabel()
+    private let scrollView = UIScrollView()
+    private let contentView = UIStackView()
+    private let titleLabel = UILabel()
+    private let statusLabel = UILabel()
+    private let resourceLabel = UILabel()
+    private let positionLabel = UILabel()
+    private let lyricsSwitch = UISwitch()
+    private let scoringSwitch = UISwitch()
     private let consoleView = ConsoleView()
+    var onToggleLyrics: ((Bool) -> Void)?
+    var onToggleScoring: ((Bool) -> Void)?
     
     override init(frame: CGRect) {
         super.init(frame: frame)
@@ -52,73 +61,116 @@ class MainView: UIView {
     
     func setupUI() {
         karaokeView.lyricsView.draggable = true
-        
+
         skipButton.setTitle("跳过前奏", for: .normal)
-        setButton.setTitle("设置参数", for: .normal)
-        changeButton.setTitle("切歌", for: .normal)
-        quickButton.setTitle("退出", for: .normal)
-        pauseButton.setTitle("暂停/继续", for: .normal)
-        changePlayModeButton.setTitle("原唱伴奏切换", for: .normal)
-        skipButton.backgroundColor = .red
-        setButton.backgroundColor = .red
-        changeButton.backgroundColor = .red
-        quickButton.backgroundColor = .red
-        changePlayModeButton.backgroundColor = .red
-        pauseButton.backgroundColor = .red
-        label.textColor = .white
-        label.backgroundColor = .red
-        
+        changeButton.setTitle("下一首", for: .normal)
+        quickButton.setTitle("播放", for: .normal)
+        pauseButton.setTitle("继续", for: .normal)
+        changePlayModeButton.setTitle("原唱：关", for: .normal)
+
         backgroundColor = .black
-        addSubview(karaokePanel)
-        addSubview(skipButton)
-        addSubview(setButton)
-        addSubview(changeButton)
-        addSubview(quickButton)
-        addSubview(pauseButton)
-        addSubview(changePlayModeButton)
-        addSubview(label)
-        addSubview(consoleView)
-        
-        karaokePanel.translatesAutoresizingMaskIntoConstraints = false
-        skipButton.translatesAutoresizingMaskIntoConstraints = false
-        setButton.translatesAutoresizingMaskIntoConstraints = false
-        changeButton.translatesAutoresizingMaskIntoConstraints = false
-        quickButton.translatesAutoresizingMaskIntoConstraints = false
-        pauseButton.translatesAutoresizingMaskIntoConstraints = false
-        changePlayModeButton.translatesAutoresizingMaskIntoConstraints = false
-        label.translatesAutoresizingMaskIntoConstraints = false
-        consoleView.translatesAutoresizingMaskIntoConstraints = false
-        
-        karaokePanel.leftAnchor.constraint(equalTo: leftAnchor).isActive = true
-        karaokePanel.rightAnchor.constraint(equalTo: rightAnchor).isActive = true
-        karaokePanel.topAnchor.constraint(equalTo: safeAreaLayoutGuide.topAnchor).isActive = true
+        scrollView.alwaysBounceVertical = true
+        addSubview(scrollView)
+        scrollView.addSubview(contentView)
+        contentView.axis = .vertical
+        contentView.spacing = 16
+        contentView.isLayoutMarginsRelativeArrangement = true
+        contentView.directionalLayoutMargins = .init(top: 0, leading: 16, bottom: 24, trailing: 16)
+        [scrollView, contentView].forEach { $0.translatesAutoresizingMaskIntoConstraints = false }
+        NSLayoutConstraint.activate([
+            scrollView.leadingAnchor.constraint(equalTo: safeAreaLayoutGuide.leadingAnchor),
+            scrollView.trailingAnchor.constraint(equalTo: safeAreaLayoutGuide.trailingAnchor),
+            scrollView.topAnchor.constraint(equalTo: safeAreaLayoutGuide.topAnchor),
+            scrollView.bottomAnchor.constraint(equalTo: safeAreaLayoutGuide.bottomAnchor),
+            contentView.leadingAnchor.constraint(equalTo: scrollView.contentLayoutGuide.leadingAnchor),
+            contentView.trailingAnchor.constraint(equalTo: scrollView.contentLayoutGuide.trailingAnchor),
+            contentView.topAnchor.constraint(equalTo: scrollView.contentLayoutGuide.topAnchor),
+            contentView.bottomAnchor.constraint(equalTo: scrollView.contentLayoutGuide.bottomAnchor),
+            contentView.widthAnchor.constraint(equalTo: scrollView.frameLayoutGuide.widthAnchor)
+        ])
+
+        contentView.addArrangedSubview(karaokePanel)
         karaokePanel.heightAnchor.constraint(equalToConstant: KaraokePanelView.height).isActive = true
-        
-        skipButton.leftAnchor.constraint(equalTo: leftAnchor, constant: 100).isActive = true
-        skipButton.topAnchor.constraint(equalTo: karaokeView.bottomAnchor, constant: 30).isActive = true
-        
-        setButton.leftAnchor.constraint(equalTo: skipButton.rightAnchor, constant: 45).isActive = true
-        setButton.topAnchor.constraint(equalTo: karaokeView.bottomAnchor, constant: 30).isActive = true
-        
-        changeButton.leftAnchor.constraint(equalTo: skipButton.leftAnchor).isActive = true
-        changeButton.topAnchor.constraint(equalTo: setButton.bottomAnchor, constant: 30).isActive = true
-        
-        quickButton.leftAnchor.constraint(equalTo: setButton.leftAnchor).isActive = true
-        quickButton.topAnchor.constraint(equalTo: setButton.bottomAnchor, constant: 30).isActive = true
-        
-        pauseButton.leftAnchor.constraint(equalTo: skipButton.leftAnchor).isActive = true
-        pauseButton.topAnchor.constraint(equalTo: changeButton.bottomAnchor, constant: 30).isActive = true
-        
-        changePlayModeButton.leftAnchor.constraint(equalTo: quickButton.leftAnchor).isActive = true
-        changePlayModeButton.topAnchor.constraint(equalTo: pauseButton.topAnchor).isActive = true
-        
-        label.centerXAnchor.constraint(equalTo: centerXAnchor).isActive = true
-        label.centerYAnchor.constraint(equalTo: centerYAnchor).isActive = true
-        
-        consoleView.rightAnchor.constraint(equalTo: karaokeView.rightAnchor).isActive = true
-        consoleView.bottomAnchor.constraint(equalTo: karaokeView.bottomAnchor).isActive = true
-        consoleView.heightAnchor.constraint(equalToConstant: 100).isActive = true
-        consoleView.widthAnchor.constraint(equalToConstant: 150).isActive = true
+        titleLabel.font = .preferredFont(forTextStyle: .headline)
+        statusLabel.font = .preferredFont(forTextStyle: .subheadline)
+        resourceLabel.font = .preferredFont(forTextStyle: .footnote)
+        positionLabel.font = .monospacedDigitSystemFont(ofSize: 14, weight: .regular)
+        positionLabel.text = "00:00"
+        for label in [titleLabel, statusLabel, resourceLabel, positionLabel] {
+            label.textColor = .white
+            label.numberOfLines = 0
+            label.lineBreakMode = .byWordWrapping
+            label.adjustsFontForContentSizeCategory = true
+            contentView.addArrangedSubview(label)
+        }
+
+        for button in [quickButton, pauseButton, changeButton, skipButton, changePlayModeButton] {
+            button.backgroundColor = UIColor(red: 0.63, green: 0.13, blue: 0.28, alpha: 1)
+            button.layer.cornerRadius = 8
+            button.titleLabel?.font = .systemFont(ofSize: 15, weight: .medium)
+            button.titleLabel?.adjustsFontSizeToFitWidth = true
+            button.titleLabel?.minimumScaleFactor = 0.75
+            button.setTitleColor(UIColor.white.withAlphaComponent(0.35), for: .disabled)
+            button.heightAnchor.constraint(greaterThanOrEqualToConstant: 44).isActive = true
+        }
+        contentView.addArrangedSubview(controlRow([quickButton, pauseButton, changeButton]))
+        contentView.addArrangedSubview(controlRow([skipButton, changePlayModeButton]))
+        contentView.addArrangedSubview(toggleRow(title: "歌词", control: lyricsSwitch))
+        contentView.addArrangedSubview(toggleRow(title: "评分", control: scoringSwitch))
+        contentView.addArrangedSubview(consoleView)
+        consoleView.isHidden = true
+        setToggles(lyrics: true, scoring: true)
+        titleLabel.text = "请选择歌曲"
+        statusLabel.text = "选择歌曲后开始演唱"
+    }
+
+    private func controlRow(_ buttons: [UIButton]) -> UIStackView {
+        let row = UIStackView(arrangedSubviews: buttons)
+        row.axis = .horizontal
+        row.spacing = 10
+        row.distribution = .fillEqually
+        return row
+    }
+
+    private func toggleRow(title: String, control: UISwitch) -> UIStackView {
+        let label = UILabel()
+        label.text = title
+        label.textColor = .white
+        label.font = .preferredFont(forTextStyle: .body)
+        let row = UIStackView(arrangedSubviews: [label, control])
+        row.axis = .horizontal
+        row.alignment = .center
+        control.accessibilityLabel = title
+        return row
+    }
+
+    func render(title: String, status: String, playing: Bool, ready: Bool,
+                selected: Bool, original: Bool, preparing: Bool = false) {
+        titleLabel.text = title
+        statusLabel.text = status
+        quickButton.setTitle(ready || preparing ? "停止" : "播放", for: .normal)
+        quickButton.isEnabled = selected
+        pauseButton.setTitle(playing ? "暂停" : "继续", for: .normal)
+        pauseButton.isEnabled = ready
+        skipButton.isEnabled = ready
+        changePlayModeButton.isEnabled = ready
+        changePlayModeButton.setTitle(original ? "原唱：开" : "原唱：关", for: .normal)
+    }
+
+    func setResource(_ text: String) {
+        resourceLabel.text = text
+        resourceLabel.isHidden = text.isEmpty
+    }
+
+    func setPlaybackPosition(_ milliseconds: UInt) {
+        let seconds = milliseconds / 1000
+        positionLabel.text = String(format: "%02d:%02d", Int(seconds / 60), Int(seconds % 60))
+        positionLabel.accessibilityLabel = "播放进度 \(positionLabel.text ?? "")"
+    }
+
+    func setToggles(lyrics: Bool, scoring: Bool) {
+        lyricsSwitch.setOn(lyrics, animated: false)
+        scoringSwitch.setOn(scoring, animated: false)
     }
     
     func commonInit() {
@@ -128,6 +180,13 @@ class MainView: UIView {
         quickButton.addTarget(self, action: #selector(buttonTap(_:)), for: .touchUpInside)
         pauseButton.addTarget(self, action: #selector(buttonTap(_:)), for: .touchUpInside)
         changePlayModeButton.addTarget(self, action: #selector(buttonTap(_:)), for: .touchUpInside)
+        lyricsSwitch.addTarget(self, action: #selector(toggleChanged(_:)), for: .valueChanged)
+        scoringSwitch.addTarget(self, action: #selector(toggleChanged(_:)), for: .valueChanged)
+    }
+
+    @objc private func toggleChanged(_ sender: UISwitch) {
+        if sender === lyricsSwitch { onToggleLyrics?(sender.isOn) }
+        if sender === scoringSwitch { onToggleScoring?(sender.isOn) }
     }
     
     func updateView(param: Param) {
@@ -193,6 +252,7 @@ class MainView: UIView {
     
     func setConsoleText(_ text: String) {
         consoleView.set(text: text)
+        consoleView.isHidden = text.isEmpty
     }
 }
 

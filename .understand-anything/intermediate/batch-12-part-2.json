@@ -1,0 +1,1108 @@
+{
+  "nodes": [
+    {
+      "id": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "type": "file",
+      "name": "MccManagerEx.swift",
+      "filePath": "Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "summary": "封装MCCEx初始化、预加载与外部评分，向演唱界面转发原始音高与逐句分数。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Utils/MccManagerEx.swift:MccManagerDelegateEx",
+      "type": "class",
+      "name": "MccManagerDelegateEx",
+      "filePath": "Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "lineRange": [
+        11,
+        26
+      ],
+      "summary": "定义MccManagerDelegateEx的委托事件契约，连接相关业务组件。",
+      "tags": [
+        "Demo",
+        "协议",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift protocol定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Utils/MccManagerEx.swift:MccManagerEx",
+      "type": "class",
+      "name": "MccManagerEx",
+      "filePath": "Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "lineRange": [
+        28,
+        226
+      ],
+      "summary": "封装MCCEx初始化、预加载与外部评分，向演唱界面转发原始音高与逐句分数。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/MccManagerEx.swift:MccManagerEx.joinChannel",
+      "type": "function",
+      "name": "MccManagerEx.joinChannel",
+      "filePath": "Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "lineRange": [
+        54,
+        66
+      ],
+      "summary": "设置RTC角色并加入演示频道。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/MccManagerEx.swift:MccManagerEx.initMccEx",
+      "type": "function",
+      "name": "MccManagerEx.initMccEx",
+      "filePath": "Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "lineRange": [
+        72,
+        100
+      ],
+      "summary": "配置扩展音乐供应商和评分服务并启动初始化。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/MccManagerEx.swift:MccManagerEx.preload",
+      "type": "function",
+      "name": "MccManagerEx.preload",
+      "filePath": "Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "lineRange": [
+        111,
+        120
+      ],
+      "summary": "执行preload，服务于封装MCCEx初始化、预加载与外部评分，向演唱界面转发原始音高与逐句分数。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/MccManagerEx.swift:MccManagerEx.resversePlayMode",
+      "type": "function",
+      "name": "MccManagerEx.resversePlayMode",
+      "filePath": "Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "lineRange": [
+        214,
+        225
+      ],
+      "summary": "在原唱与伴奏播放模式之间切换并检查返回值。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/MccManagerEx.swift:MccManagerEx.onPreLoadEvent(_:)",
+      "type": "function",
+      "name": "MccManagerEx.onPreLoadEvent(_:)",
+      "filePath": "Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "lineRange": [
+        288,
+        319
+      ],
+      "summary": "处理歌曲预加载状态并向当前业务委托报告成功或错误。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "type": "file",
+      "name": "ProgressProvider.swift",
+      "filePath": "Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "summary": "按20ms更新歌曲进度，每秒从播放器读数校准；支持暂停、恢复、定位与停止。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Utils/ProgressProvider.swift:ProgressProviderDelegate",
+      "type": "class",
+      "name": "ProgressProviderDelegate",
+      "filePath": "Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "lineRange": [
+        10,
+        17
+      ],
+      "summary": "定义ProgressProviderDelegate的委托事件契约，连接相关业务组件。",
+      "tags": [
+        "Demo",
+        "协议",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift protocol定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Utils/ProgressProvider.swift:ProgressProvider",
+      "type": "class",
+      "name": "ProgressProvider",
+      "filePath": "Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "lineRange": [
+        20,
+        68
+      ],
+      "summary": "按20ms更新歌曲进度，每秒从播放器读数校准；支持暂停、恢复、定位与停止。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/ProgressProvider.swift:ProgressProvider.start",
+      "type": "function",
+      "name": "ProgressProvider.start",
+      "filePath": "Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "lineRange": [
+        26,
+        47
+      ],
+      "summary": "启动20ms定时更新，每秒读取播放器位置校准并广播新进度。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/Other/Utils/SongSourceProvider.swift",
+      "type": "file",
+      "name": "SongSourceProvider.swift",
+      "filePath": "Demo/Demo/Other/Utils/SongSourceProvider.swift",
+      "summary": "提供旧版MCC和MCCEx演示曲目，循环选择下一首歌曲。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Utils/SongSourceProvider.swift:SongSourceProvider",
+      "type": "class",
+      "name": "SongSourceProvider",
+      "filePath": "Demo/Demo/Other/Utils/SongSourceProvider.swift",
+      "lineRange": [
+        16,
+        59
+      ],
+      "summary": "提供旧版MCC和MCCEx演示曲目，循环选择下一首歌曲。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/SongSourceProvider.swift:SongSourceProvider.genNextIndex",
+      "type": "function",
+      "name": "SongSourceProvider.genNextIndex",
+      "filePath": "Demo/Demo/Other/Utils/SongSourceProvider.swift",
+      "lineRange": [
+        49,
+        58
+      ],
+      "summary": "执行genNextIndex，服务于提供旧版MCC和MCCEx演示曲目，循环选择下一首歌曲。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift",
+      "type": "file",
+      "name": "TMEMicrophonePermissionGate.swift",
+      "filePath": "Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift",
+      "summary": "根据麦克风授权状态放行或请求权限，阻止重复弹窗并用代际编号忽略取消后的回调。",
+      "tags": [
+        "TME",
+        "演唱",
+        "评分"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift:TMEMicrophonePermissionGate",
+      "type": "class",
+      "name": "TMEMicrophonePermissionGate",
+      "filePath": "Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift",
+      "lineRange": [
+        3,
+        44
+      ],
+      "summary": "根据麦克风授权状态放行或请求权限，阻止重复弹窗并用代际编号忽略取消后的回调。",
+      "tags": [
+        "TME",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift:TMEMicrophonePermissionGate.authorize(_:)",
+      "type": "function",
+      "name": "TMEMicrophonePermissionGate.authorize(_:)",
+      "filePath": "Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift",
+      "lineRange": [
+        17,
+        37
+      ],
+      "summary": "已授权或拒绝时直接完成，未确定时请求一次权限并忽略已取消代际的回调。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift:TMEMicrophonePermissionGate.cancel",
+      "type": "function",
+      "name": "TMEMicrophonePermissionGate.cancel",
+      "filePath": "Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift",
+      "lineRange": [
+        39,
+        43
+      ],
+      "summary": "递增授权代际并清除等待状态，后续旧权限回调无法启动RTC。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/Other/Utils/TMEParser.swift",
+      "type": "file",
+      "name": "TMEParser.swift",
+      "filePath": "Demo/Demo/Other/Utils/TMEParser.swift",
+      "summary": "在后台校验TME vendorId、动作、HTTP与业务状态并解码八类响应，主线程分发类型化委托。",
+      "tags": [
+        "TME",
+        "演唱",
+        "评分"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Utils/TMEParser.swift:TMEParserDelegate",
+      "type": "class",
+      "name": "TMEParserDelegate",
+      "filePath": "Demo/Demo/Other/Utils/TMEParser.swift",
+      "lineRange": [
+        11,
+        22
+      ],
+      "summary": "定义TMEParserDelegate的委托事件契约，连接相关业务组件。",
+      "tags": [
+        "TME",
+        "协议",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift protocol定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Utils/TMEParser.swift:TMEParser",
+      "type": "class",
+      "name": "TMEParser",
+      "filePath": "Demo/Demo/Other/Utils/TMEParser.swift",
+      "lineRange": [
+        51,
+        124
+      ],
+      "summary": "在后台校验TME vendorId、动作、HTTP与业务状态并解码八类响应，主线程分发类型化委托。",
+      "tags": [
+        "TME",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/TMEParser.swift:TMEParser.parse",
+      "type": "function",
+      "name": "TMEParser.parse",
+      "filePath": "Demo/Demo/Other/Utils/TMEParser.swift",
+      "lineRange": [
+        55,
+        79
+      ],
+      "summary": "在后台串行队列解码响应，并在主线程向对应类型委托或错误回调派发。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/TMEParser.swift:TMEParser.body(_:)",
+      "type": "function",
+      "name": "TMEParser.body(_:)",
+      "filePath": "Demo/Demo/Other/Utils/TMEParser.swift",
+      "lineRange": [
+        81,
+        94
+      ],
+      "summary": "先检查业务状态code，再解码泛型响应信封，保留业务错误优先级。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/TMEParser.swift:TMEParser.decode",
+      "type": "function",
+      "name": "TMEParser.decode",
+      "filePath": "Demo/Demo/Other/Utils/TMEParser.swift",
+      "lineRange": [
+        96,
+        123
+      ],
+      "summary": "校验vendorId、八类actionType及HTTP状态，再选择对应可解码模型。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "type": "file",
+      "name": "TMEParserModels.swift",
+      "filePath": "Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "summary": "定义TME业务响应信封、歌曲详情、歌词地址、音高地址、分页列表和媒体结果的可解码模型。",
+      "tags": [
+        "TME",
+        "演唱",
+        "评分"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Utils/TMEParserModels.swift:TMESongDetail",
+      "type": "class",
+      "name": "TMESongDetail",
+      "filePath": "Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "lineRange": [
+        40,
+        60
+      ],
+      "summary": "定义TME业务响应信封、歌曲详情、歌词地址、音高地址、分页列表和媒体结果的可解码模型。",
+      "tags": [
+        "TME",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift struct定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "file:Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "type": "file",
+      "name": "TMEPlaybackGate.swift",
+      "filePath": "Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "summary": "等待媒体打开和资料成功或失败两个条件，只触发一次带评分或无评分播放；停止后禁止迟到事件启动。",
+      "tags": [
+        "TME",
+        "演唱",
+        "评分"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate",
+      "type": "class",
+      "name": "TMEPlaybackGate",
+      "filePath": "Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "lineRange": [
+        3,
+        40
+      ],
+      "summary": "等待媒体打开和资料成功或失败两个条件，只触发一次带评分或无评分播放；停止后禁止迟到事件启动。",
+      "tags": [
+        "TME",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate.mediaOpened",
+      "type": "function",
+      "name": "TMEPlaybackGate.mediaOpened",
+      "filePath": "Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "lineRange": [
+        15,
+        18
+      ],
+      "summary": "记录媒体打开完成并尝试与计分资料结果汇合后启动。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate.resourcesReady",
+      "type": "function",
+      "name": "TMEPlaybackGate.resourcesReady",
+      "filePath": "Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "lineRange": [
+        20,
+        23
+      ],
+      "summary": "锁定带评分播放结果并尝试启动，已有结果时保持原决定。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate.resourcesFailed",
+      "type": "function",
+      "name": "TMEPlaybackGate.resourcesFailed",
+      "filePath": "Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "lineRange": [
+        25,
+        28
+      ],
+      "summary": "锁定无评分播放结果并尝试启动，已有结果时保持原决定。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate.stop",
+      "type": "function",
+      "name": "TMEPlaybackGate.stop",
+      "filePath": "Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "lineRange": [
+        30,
+        33
+      ],
+      "summary": "关闭播放门控并清除启动闭包，忽略后续迟到事件。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate.startIfReady",
+      "type": "function",
+      "name": "TMEPlaybackGate.startIfReady",
+      "filePath": "Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "lineRange": [
+        35,
+        39
+      ],
+      "summary": "媒体已打开且资料有结果时只触发一次播放；停止或已触发时拒绝重复启动。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/Other/Utils/TMEResponseTracker.swift",
+      "type": "file",
+      "name": "TMEResponseTracker.swift",
+      "filePath": "Demo/Demo/Other/Utils/TMEResponseTracker.swift",
+      "summary": "关联当前歌曲列表请求ID并消费一次，借助代际检查阻止回调重入后写入旧列表。",
+      "tags": [
+        "TME",
+        "演唱",
+        "评分"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Utils/TMEResponseTracker.swift:TMEResponseTracker",
+      "type": "class",
+      "name": "TMEResponseTracker",
+      "filePath": "Demo/Demo/Other/Utils/TMEResponseTracker.swift",
+      "lineRange": [
+        3,
+        28
+      ],
+      "summary": "关联当前歌曲列表请求ID并消费一次，借助代际检查阻止回调重入后写入旧列表。",
+      "tags": [
+        "TME",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/TMEResponseTracker.swift:TMEResponseTracker.deliverIfCurrent(_:_:)",
+      "type": "function",
+      "name": "TMEResponseTracker.deliverIfCurrent(_:_:)",
+      "filePath": "Demo/Demo/Other/Utils/TMEResponseTracker.swift",
+      "lineRange": [
+        23,
+        27
+      ],
+      "summary": "消费当前请求并向业务提供代际核对闭包，回调重入后旧结果不可继续写入。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "type": "file",
+      "name": "TMEScoringPreparation.swift",
+      "filePath": "Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "summary": "以原始songId发送song-info，匹配目标歌曲和LRC/pitch签名地址，下载到隔离临时目录后解析评分模型；取消任务并隔离旧代际回调。",
+      "tags": [
+        "TME",
+        "演唱",
+        "评分"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation",
+      "type": "class",
+      "name": "TMEScoringPreparation",
+      "filePath": "Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "lineRange": [
+        6,
+        151
+      ],
+      "summary": "以原始songId发送song-info，匹配目标歌曲和LRC/pitch签名地址，下载到隔离临时目录后解析评分模型；取消任务并隔离旧代际回调。",
+      "tags": [
+        "TME",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.prepare",
+      "type": "function",
+      "name": "TMEScoringPreparation.prepare",
+      "filePath": "Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "lineRange": [
+        39,
+        64
+      ],
+      "summary": "取消旧准备任务后用原始字符串songId发送song-info并记录请求代际。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.cancel",
+      "type": "function",
+      "name": "TMEScoringPreparation.cancel",
+      "filePath": "Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "lineRange": [
+        77,
+        94
+      ],
+      "summary": "更换解析器并清除委托，递增代际、取消两个下载、删除本会话临时目录。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.download(_:)",
+      "type": "function",
+      "name": "TMEScoringPreparation.download(_:)",
+      "filePath": "Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "lineRange": [
+        96,
+        136
+      ],
+      "summary": "下载资源并验证HTTP状态，保存临时文件；LRC与pitch齐备后按音高文件在前调用模型解析。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.finish(_:)",
+      "type": "function",
+      "name": "TMEScoringPreparation.finish(_:)",
+      "filePath": "Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "lineRange": [
+        138,
+        150
+      ],
+      "summary": "清除已完成任务状态或取消失败任务，然后统一返回模型或准备错误。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.onSongInfo(_:)",
+      "type": "function",
+      "name": "TMEScoringPreparation.onSongInfo(_:)",
+      "filePath": "Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "lineRange": [
+        154,
+        182
+      ],
+      "summary": "匹配原始songId与非空LRC和pitch地址，验证HTTP URL，创建隔离临时目录并启动下载。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "target": "class:Demo/Demo/Other/Utils/MccManagerEx.swift:MccManagerDelegateEx",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "target": "class:Demo/Demo/Other/Utils/MccManagerEx.swift:MccManagerEx",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "target": "function:Demo/Demo/Other/Utils/MccManagerEx.swift:MccManagerEx.joinChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "target": "function:Demo/Demo/Other/Utils/MccManagerEx.swift:MccManagerEx.initMccEx",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "target": "function:Demo/Demo/Other/Utils/MccManagerEx.swift:MccManagerEx.preload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "target": "function:Demo/Demo/Other/Utils/MccManagerEx.swift:MccManagerEx.resversePlayMode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "target": "function:Demo/Demo/Other/Utils/MccManagerEx.swift:MccManagerEx.onPreLoadEvent(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "target": "class:Demo/Demo/Other/Utils/ProgressProvider.swift:ProgressProviderDelegate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "target": "class:Demo/Demo/Other/Utils/ProgressProvider.swift:ProgressProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "target": "function:Demo/Demo/Other/Utils/ProgressProvider.swift:ProgressProvider.start",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/SongSourceProvider.swift",
+      "target": "class:Demo/Demo/Other/Utils/SongSourceProvider.swift:SongSourceProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/SongSourceProvider.swift",
+      "target": "function:Demo/Demo/Other/Utils/SongSourceProvider.swift:SongSourceProvider.genNextIndex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift",
+      "target": "class:Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift:TMEMicrophonePermissionGate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift",
+      "target": "function:Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift:TMEMicrophonePermissionGate.authorize(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift",
+      "target": "function:Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift:TMEMicrophonePermissionGate.cancel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEParser.swift",
+      "target": "class:Demo/Demo/Other/Utils/TMEParser.swift:TMEParserDelegate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEParser.swift",
+      "target": "class:Demo/Demo/Other/Utils/TMEParser.swift:TMEParser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEParser.swift",
+      "target": "function:Demo/Demo/Other/Utils/TMEParser.swift:TMEParser.parse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEParser.swift",
+      "target": "function:Demo/Demo/Other/Utils/TMEParser.swift:TMEParser.body(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEParser.swift",
+      "target": "function:Demo/Demo/Other/Utils/TMEParser.swift:TMEParser.decode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "target": "class:Demo/Demo/Other/Utils/TMEParserModels.swift:TMESongDetail",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "target": "class:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "target": "function:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate.mediaOpened",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "target": "function:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate.resourcesReady",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "target": "function:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate.resourcesFailed",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "target": "function:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate.stop",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "target": "function:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate.startIfReady",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEResponseTracker.swift",
+      "target": "class:Demo/Demo/Other/Utils/TMEResponseTracker.swift:TMEResponseTracker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEResponseTracker.swift",
+      "target": "function:Demo/Demo/Other/Utils/TMEResponseTracker.swift:TMEResponseTracker.deliverIfCurrent(_:_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "target": "class:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "target": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.prepare",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "target": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.cancel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "target": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.download(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "target": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.finish(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "target": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.onSongInfo(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "target": "file:Demo/Demo/Config.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "target": "file:Demo/Demo/Other/Log/Log.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "target": "file:Demo/Demo/VC/GCDTimer.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEParser.swift",
+      "target": "file:Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "target": "file:AgoraLyricsScore/Class/Model.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "target": "file:Demo/Demo/Other/Utils/TMEParser.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "target": "file:Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:Demo/Demo/Other/Utils/TMEParser.swift:TMEParser.parse",
+      "target": "function:Demo/Demo/Other/Utils/TMEParser.swift:TMEParser.decode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/Other/Utils/TMEParser.swift:TMEParser.body(_:)",
+      "target": "function:Demo/Demo/Other/Utils/TMEParser.swift:TMEParser.decode",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/Other/Utils/TMEParser.swift:TMEParser.decode",
+      "target": "function:Demo/Demo/Other/Utils/TMEParser.swift:TMEParser.body(_:)",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate.mediaOpened",
+      "target": "function:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate.startIfReady",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate.resourcesReady",
+      "target": "function:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate.startIfReady",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate.resourcesFailed",
+      "target": "function:Demo/Demo/Other/Utils/TMEPlaybackGate.swift:TMEPlaybackGate.startIfReady",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.prepare",
+      "target": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.cancel",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.prepare",
+      "target": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.finish(_:)",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.download(_:)",
+      "target": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.finish(_:)",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.finish(_:)",
+      "target": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.cancel",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.onSongInfo(_:)",
+      "target": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.download(_:)",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.onSongInfo(_:)",
+      "target": "function:Demo/Demo/Other/Utils/TMEScoringPreparation.swift:TMEScoringPreparation.finish(_:)",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

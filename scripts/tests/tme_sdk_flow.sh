@@ -9,6 +9,13 @@ if rg -q 'pod .AgoraMccExService.|pod .AgoraRtcEngine_Special_iOS.' Demo/Podfile
     exit 1
 fi
 rg -q 'TME测试' Demo/Demo/ViewController.swift
+rg -Fq 'UINavigationController(rootViewController: MainTestVC())' Demo/Demo/SceneDelegate.swift
+rg -Fq 'let mainView = MainView(frame: .zero)' Demo/Demo/VC/MainVC/MainTestVC.swift
+rg -Fq 'preparation.allowLyricsOnly = true' Demo/Demo/Other/Utils/TmeManager.swift
+rg -Fq 'native?.shutdown(); native = nil' Demo/Demo/VC/MainVC/MainTestVC.swift
+rg -Fq 'tme?.stop(); tme = nil' Demo/Demo/VC/MainVC/MainTestVC.swift
+rg -Fq 'let height = container.bounds.height * 0.8' Demo/Demo/VC/MainVC/SingingSongSheetVC.swift
+rg -Fq 'DemoSingingService.load()' Demo/Demo/VC/MainVC/MainTestVC.swift
 rg -q 'sendExtRequest\(jsonOption:' Demo/Demo/Other/Utils/TmeManager.swift
 rg -q 'func onExtResponse\(' Demo/Demo/Other/Utils/TmeManager.swift
 rg -q 'getInternalSongCode\(songCode: 0, jsonOption:' Demo/Demo/Other/Utils/TmeManager.swift

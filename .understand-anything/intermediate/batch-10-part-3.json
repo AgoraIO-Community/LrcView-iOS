@@ -1,0 +1,1433 @@
+{
+  "nodes": [
+    {
+      "id": "file:AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "type": "file",
+      "name": "TestLyricsView.swift",
+      "filePath": "AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "summary": "验证含音符间隙时的逐词歌词进度计算，检查空隙内返回无进度而有效音符内返回进度。",
+      "tags": [
+        "测试",
+        "回归",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift:TestLyricsView",
+      "type": "class",
+      "name": "TestLyricsView",
+      "filePath": "AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "lineRange": [
+        11,
+        42
+      ],
+      "summary": "TestLyricsView 组织验证含音符间隙时的逐词歌词进度计算，检查空隙内返回无进度而有效音符内返回进度。",
+      "tags": [
+        "测试",
+        "测试组织",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift:testLyricsToneSpace",
+      "type": "function",
+      "name": "testLyricsToneSpace",
+      "filePath": "AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "lineRange": [
+        21,
+        40
+      ],
+      "summary": "针对 XML 中音符间隙，检查逐词进度只在有效音符时段产生。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/TestParser/Extensions.swift",
+      "type": "file",
+      "name": "Extensions.swift",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/Extensions.swift",
+      "summary": "为测试 Bundle 资源定位提供标记类型，并扩展 Data 的闭区间截取。",
+      "tags": [
+        "测试",
+        "回归",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/TestParser/TestLrcParser.swift",
+      "type": "file",
+      "name": "TestLrcParser.swift",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestLrcParser.swift",
+      "summary": "直接验证增强 LRC 的逐词时间标记识别、词段持续时间与旧版时间字符串解析规则。",
+      "tags": [
+        "测试",
+        "回归",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Tests/TestParser/TestLrcParser.swift:TestLrcParser",
+      "type": "class",
+      "name": "TestLrcParser",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestLrcParser.swift",
+      "lineRange": [
+        11,
+        61
+      ],
+      "summary": "TestLrcParser 组织直接验证增强 LRC 的逐词时间标记识别、词段持续时间与旧版时间字符串解析规则。",
+      "tags": [
+        "测试",
+        "测试组织",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestLrcParser.swift:testLrcParseOfEnhancedFormat",
+      "type": "function",
+      "name": "testLrcParseOfEnhancedFormat",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestLrcParser.swift",
+      "lineRange": [
+        13,
+        50
+      ],
+      "summary": "验证逐词时间标记识别、文字拼接和最后词段持续时间。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "type": "file",
+      "name": "TestParser.swift",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "summary": "覆盖统一歌词入口、XML/KRC/LRC 解析、异常时间和空数据、KRC/pitch 合并、增强 LRC 与版权行过滤。",
+      "tags": [
+        "测试",
+        "回归",
+        "swift"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Tests/TestParser/TestParser.swift:TestParser",
+      "type": "class",
+      "name": "TestParser",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        11,
+        371
+      ],
+      "summary": "TestParser 组织覆盖统一歌词入口、XML/KRC/LRC 解析、异常时间和空数据、KRC/pitch 合并、增强 LRC 与版权行过滤。",
+      "tags": [
+        "测试",
+        "测试组织",
+        "swift"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testLrcFile",
+      "type": "function",
+      "name": "testLrcFile",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        21,
+        30
+      ],
+      "summary": "通过公共入口读取普通 LRC，验证歌词行和内容。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testLrcFile2",
+      "type": "function",
+      "name": "testLrcFile2",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        32,
+        41
+      ],
+      "summary": "读取另一份普通 LRC，验证非空歌词及第一行内容。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testXMLFile",
+      "type": "function",
+      "name": "testXMLFile",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        43,
+        58
+      ],
+      "summary": "解析正常 XML，核对元数据、开始时间、总时长、前奏和音高标记。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testTimeIssue2",
+      "type": "function",
+      "name": "testTimeIssue2",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        83,
+        107
+      ],
+      "summary": "解析时间异常 XML，验证 ScoringMachine 展开后的音符不会逆序重叠。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testOneline",
+      "type": "function",
+      "name": "testOneline",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        109,
+        118
+      ],
+      "summary": "验证压成单行的 XML 仍可解析并保留第一句时间。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testNoWordInTone",
+      "type": "function",
+      "name": "testNoWordInTone",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        120,
+        131
+      ],
+      "summary": "验证 XML 音符可以含空文字且保持时间和相邻文字。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testKRCFile",
+      "type": "function",
+      "name": "testKRCFile",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        133,
+        149
+      ],
+      "summary": "解析 KRC 并施加歌词偏移，验证句数、元数据、时长与无音高状态。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testKRCFile2",
+      "type": "function",
+      "name": "testKRCFile2",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        151,
+        167
+      ],
+      "summary": "解析另一首 KRC，验证总句数和末句结束时间。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testKRCFile3",
+      "type": "function",
+      "name": "testKRCFile3",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        169,
+        178
+      ],
+      "summary": "重放历史 KRC 异常模式，验证不崩溃并产生空行列表。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testKRCFile4",
+      "type": "function",
+      "name": "testKRCFile4",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        180,
+        189
+      ],
+      "summary": "解析多句 KRC，验证获得完整歌词行。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testPitchParser",
+      "type": "function",
+      "name": "testPitchParser",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        191,
+        208
+      ],
+      "summary": "解析配套 pitch JSON，核对音高记录数量和首末记录字段。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testKrcPitchMerge",
+      "type": "function",
+      "name": "testKrcPitchMerge",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        210,
+        237
+      ],
+      "summary": "合并 KRC 与 pitch JSON，验证歌词、音高数据和可计分前奏时间。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testKrcEmptyPitchData",
+      "type": "function",
+      "name": "testKrcEmptyPitchData",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        245,
+        260
+      ],
+      "summary": "只解析 KRC 不传音高，验证仍能显示歌词并正确标记无音高。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testLryType",
+      "type": "function",
+      "name": "testLryType",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        262,
+        274
+      ],
+      "summary": "验证公共入口识别 KRC 类型并保留歌曲标题、行数和开始时间。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testEnhancedLrcFile",
+      "type": "function",
+      "name": "testEnhancedLrcFile",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        276,
+        289
+      ],
+      "summary": "验证增强 LRC 的逐词时间及跨行一毫秒间隙，保持无音高展示状态。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testEnhancedLrcFile2",
+      "type": "function",
+      "name": "testEnhancedLrcFile2",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        291,
+        304
+      ],
+      "summary": "验证另一份增强 LRC 的行数、首词时间与行间时长。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testEnhancedLrcFile3",
+      "type": "function",
+      "name": "testEnhancedLrcFile3",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        306,
+        320
+      ],
+      "summary": "验证长时间戳增强 LRC 的行数、单字时间和跨行边界。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testEnhancedLrcFile4",
+      "type": "function",
+      "name": "testEnhancedLrcFile4",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        322,
+        335
+      ],
+      "summary": "验证增强 LRC 的格式变体仍保留行数、逐词时间与无音高状态。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testIncludeCopyrightSentence1",
+      "type": "function",
+      "name": "testIncludeCopyrightSentence1",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        337,
+        348
+      ],
+      "summary": "在 KRC/pitch 合并中关闭版权行，验证过滤数量和首个可唱句。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testIncludeCopyrightSentence2",
+      "type": "function",
+      "name": "testIncludeCopyrightSentence2",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "lineRange": [
+        350,
+        370
+      ],
+      "summary": "对两首 KRC/pitch 样本过滤版权行，验证剩余行数与版权行计数。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "type": "file",
+      "name": "TestTMEToneParser.swift",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "summary": "验证 TME 音高 JSON 与 LRC 合并、音调转频率、跨句截断、无计分行保留、坏记录和最长结束时间。",
+      "tags": [
+        "测试",
+        "回归",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift:TestTMEToneParser",
+      "type": "class",
+      "name": "TestTMEToneParser",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "lineRange": [
+        4,
+        112
+      ],
+      "summary": "TestTMEToneParser 组织验证 TME 音高 JSON 与 LRC 合并、音调转频率、跨句截断、无计分行保留、坏记录和最长结束时间。",
+      "tags": [
+        "测试",
+        "测试组织",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift:testConvertsPitchAndPreservesUnscoredLyrics",
+      "type": "function",
+      "name": "testConvertsPitchAndPreservesUnscoredLyrics",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "lineRange": [
+        5,
+        30
+      ],
+      "summary": "验证音调数值转频率，保留标题署名空行但只提取有效计分行。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift:testCentisecondBoundaryAndCrossingNote",
+      "type": "function",
+      "name": "testCentisecondBoundaryAndCrossingNote",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "lineRange": [
+        32,
+        48
+      ],
+      "summary": "验证二三位小数时间戳换算及跨下一句的音符边界截断。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift:testSkipsInvalidRecordsAndTimedCredits",
+      "type": "function",
+      "name": "testSkipsInvalidRecordsAndTimedCredits",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "lineRange": [
+        50,
+        70
+      ],
+      "summary": "验证坏字段、无效音调和有时间署名被跳过，不污染有效计分行。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift:testLastLineEndsAfterLongestOverlappingNote",
+      "type": "function",
+      "name": "testLastLineEndsAfterLongestOverlappingNote",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "lineRange": [
+        86,
+        96
+      ],
+      "summary": "验证末句持续时间由最晚结束的有效重叠音符决定。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift:parseOptional",
+      "type": "function",
+      "name": "parseOptional",
+      "filePath": "AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "lineRange": [
+        102,
+        111
+      ],
+      "summary": "创建会话临时音高和歌词文件，调用公共 TME 合并入口并自动清理目录。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/TestScoringMachine/LogFileReader.swift",
+      "type": "file",
+      "name": "LogFileReader.swift",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/LogFileReader.swift",
+      "summary": "从实际卡拉 OK 日志读取两首歌曲的播放进度和本地音高事件，为离线打分重放提供有序输入。",
+      "tags": [
+        "测试",
+        "回归",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Tests/TestScoringMachine/LogFileReader.swift:LogFileReader",
+      "type": "class",
+      "name": "LogFileReader",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/LogFileReader.swift",
+      "lineRange": [
+        10,
+        73
+      ],
+      "summary": "LogFileReader 组织从实际卡拉 OK 日志读取两首歌曲的播放进度和本地音高事件，为离线打分重放提供有序输入。",
+      "tags": [
+        "测试",
+        "测试组织",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/LogFileReader.swift:readFromFile",
+      "type": "function",
+      "name": "readFromFile",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/LogFileReader.swift",
+      "lineRange": [
+        16,
+        72
+      ],
+      "summary": "按 setLyricData 分割两首歌日志并按原顺序提取进度和音高事件。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "type": "file",
+      "name": "TestEstimateScore.swift",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "summary": "以 50 毫秒音高记录和歌曲 XML 重放内部打分，核对多份演唱样本的历史累计分结果。",
+      "tags": [
+        "测试",
+        "回归",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift:TestEstimateScore",
+      "type": "class",
+      "name": "TestEstimateScore",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "lineRange": [
+        12,
+        172
+      ],
+      "summary": "TestEstimateScore 组织以 50 毫秒音高记录和歌曲 XML 重放内部打分，核对多份演唱样本的历史累计分结果。",
+      "tags": [
+        "测试",
+        "测试组织",
+        "swift"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift:goTest",
+      "type": "function",
+      "name": "goTest",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "lineRange": [
+        76,
+        105
+      ],
+      "summary": "读取 XML 和音高样本，推进 20 毫秒进度及 50 毫秒音高以重放打分。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift:parse",
+      "type": "function",
+      "name": "parse",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "lineRange": [
+        107,
+        116
+      ],
+      "summary": "兼容 CRLF 和 LF 读取每行浮点音高记录。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift:scoringMachine",
+      "type": "function",
+      "name": "scoringMachine",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "lineRange": [
+        130,
+        171
+      ],
+      "summary": "在逐句结束回调中核验历史累计分并完成对应演唱样本期望。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "target": "class:AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift:TestLyricsView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift:testLyricsToneSpace",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "target": "file:AgoraLyricsScore/Class/Lyrics/LyricMachine.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Lyrics/LyricMachine.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "target": "file:AgoraLyricsScore/Class/Lyrics/LyricCell.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Lyrics/LyricCell.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "target": "config:AgoraLyricsScore/Tests/Resource/153378.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/Extensions.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestLrcParser.swift",
+      "target": "class:AgoraLyricsScore/Tests/TestParser/TestLrcParser.swift:TestLrcParser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestLrcParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestLrcParser.swift:testLrcParseOfEnhancedFormat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestLrcParser.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/TestLrcParser.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "class:AgoraLyricsScore/Tests/TestParser/TestParser.swift:TestParser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testLrcFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testLrcFile2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testXMLFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testTimeIssue2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testOneline",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testNoWordInTone",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testKRCFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testKRCFile2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testKRCFile3",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testKRCFile4",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testPitchParser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testKrcPitchMerge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testKrcEmptyPitchData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testLryType",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testEnhancedLrcFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testEnhancedLrcFile2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testEnhancedLrcFile3",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testEnhancedLrcFile4",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testIncludeCopyrightSentence1",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestParser.swift:testIncludeCopyrightSentence2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/Parser.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Parser.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/PitchParser.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/PitchParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/ScoringMachine/ScoringMachine.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/ScoringMachine/ScoringMachine.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "config:AgoraLyricsScore/Tests/Resource/745012-timeissue2.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "config:AgoraLyricsScore/Tests/Resource/745012.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "config:AgoraLyricsScore/Tests/Resource/810507-oneline.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "config:AgoraLyricsScore/Tests/Resource/CJ1420023417.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "config:AgoraLyricsScore/Tests/Resource/noWordInTone.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "config:AgoraLyricsScore/Tests/Resource/TestLogFile/xml/十年.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/3017502026609527683.krc",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/3017502026609527683.pitch",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/4875936889260991133.krc",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/4875936889260991133.pitch",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/5803512921786982975.krc",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/5803512921786982975.pitch",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/7303315432472546953.krc",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/8141335308133421388.krc",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/CJhd625070.lrc",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/EnhancedLRCformat.lrc",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/EnhancedLRCformat2.lrc",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/EnhancedLRCformat3.lrc",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/EnhancedLRCformat4.lrc",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/krc-error-pattern.krc",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/lrc.lrc",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/Extensions.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "target": "class:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift:TestTMEToneParser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift:testConvertsPitchAndPreservesUnscoredLyrics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift:testCentisecondBoundaryAndCrossingNote",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift:testSkipsInvalidRecordsAndTimedCredits",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift:testLastLineEndsAfterLongestOverlappingNote",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift:parseOptional",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "target": "file:AgoraLyricsScore/Class/Model.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Model.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/LogFileReader.swift",
+      "target": "class:AgoraLyricsScore/Tests/TestScoringMachine/LogFileReader.swift:LogFileReader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/LogFileReader.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/LogFileReader.swift:readFromFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/LogFileReader.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/Extensions.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "class:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift:TestEstimateScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift:goTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift:parse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift:scoringMachine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/ScoringMachine/ScoringMachine.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/ScoringMachine/ScoringMachine.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "config:AgoraLyricsScore/Tests/Resource/660250.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "config:AgoraLyricsScore/Tests/Resource/900318.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "document:AgoraLyricsScore/Tests/Resource/houlai_bad1_50ms_pitch.txt",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "document:AgoraLyricsScore/Tests/Resource/houlai_good1_50ms_pitch.txt",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "document:AgoraLyricsScore/Tests/Resource/houlai_good2_50ms_pitch.txt",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "document:AgoraLyricsScore/Tests/Resource/qilixiang_bad1_50ms_pitch.txt",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "document:AgoraLyricsScore/Tests/Resource/qilixiang_good1_50ms_pitch.txt",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "document:AgoraLyricsScore/Tests/Resource/qilixiang_good2_50ms_pitch.txt",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "document:AgoraLyricsScore/Tests/Resource/qilixiang_good3_50ms_pitch.txt",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "document:AgoraLyricsScore/Tests/Resource/qilixiang_good4_50ms_pitch.txt",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/Extensions.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

@@ -1,0 +1,1396 @@
+{
+  "nodes": [
+    {
+      "id": "file:Demo/Demo/VC/IncentiveVC.swift",
+      "type": "file",
+      "name": "IncentiveVC.swift",
+      "filePath": "Demo/Demo/VC/IncentiveVC.swift",
+      "summary": "演示评分激励动画效果和触摸触发。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:Demo/Demo/VC/IncentiveVC.swift:IncentiveVC",
+      "type": "class",
+      "name": "IncentiveVC",
+      "filePath": "Demo/Demo/VC/IncentiveVC.swift",
+      "lineRange": [
+        13,
+        44
+      ],
+      "summary": "演示评分激励动画效果和触摸触发。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/VC/IncentiveVC.swift:IncentiveVC.viewDidLoad",
+      "type": "function",
+      "name": "IncentiveVC.viewDidLoad",
+      "filePath": "Demo/Demo/VC/IncentiveVC.swift",
+      "lineRange": [
+        21,
+        39
+      ],
+      "summary": "初始化页面并连接演示数据和委托。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/VC/LyricLabelVC.swift",
+      "type": "file",
+      "name": "LyricLabelVC.swift",
+      "filePath": "Demo/Demo/VC/LyricLabelVC.swift",
+      "summary": "演示歌词文字填充与高亮标签效果。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:Demo/Demo/VC/LyricLabelVC.swift:LyricLabelVC",
+      "type": "class",
+      "name": "LyricLabelVC",
+      "filePath": "Demo/Demo/VC/LyricLabelVC.swift",
+      "lineRange": [
+        11,
+        48
+      ],
+      "summary": "演示歌词文字填充与高亮标签效果。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/VC/LyricLabelVC.swift:LyricLabelVC.viewDidLoad",
+      "type": "function",
+      "name": "LyricLabelVC.viewDidLoad",
+      "filePath": "Demo/Demo/VC/LyricLabelVC.swift",
+      "lineRange": [
+        14,
+        27
+      ],
+      "summary": "初始化页面并连接演示数据和委托。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/LyricLabelVC.swift:LyricLabelVC.touchesBegan(_:with:)",
+      "type": "function",
+      "name": "LyricLabelVC.touchesBegan(_:with:)",
+      "filePath": "Demo/Demo/VC/LyricLabelVC.swift",
+      "lineRange": [
+        29,
+        45
+      ],
+      "summary": "根据触摸操作推进样本进度或展示评分效果。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/VC/LyricsTestVC.swift",
+      "type": "file",
+      "name": "LyricsTestVC.swift",
+      "filePath": "Demo/Demo/VC/LyricsTestVC.swift",
+      "summary": "连接旧版RTC/MCC，下载歌词并持续输入进度与音高，展示歌词和评分。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC",
+      "type": "class",
+      "name": "LyricsTestVC",
+      "filePath": "Demo/Demo/VC/LyricsTestVC.swift",
+      "lineRange": [
+        14,
+        167
+      ],
+      "summary": "连接旧版RTC/MCC，下载歌词并持续输入进度与音高，展示歌词和评分。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.setupUI",
+      "type": "function",
+      "name": "LyricsTestVC.setupUI",
+      "filePath": "Demo/Demo/VC/LyricsTestVC.swift",
+      "lineRange": [
+        32,
+        66
+      ],
+      "summary": "创建并布局当前页面的展示控件。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.commonInit",
+      "type": "function",
+      "name": "LyricsTestVC.commonInit",
+      "filePath": "Demo/Demo/VC/LyricsTestVC.swift",
+      "lineRange": [
+        68,
+        78
+      ],
+      "summary": "连接界面事件、组件委托与播放资源。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.joinChannel",
+      "type": "function",
+      "name": "LyricsTestVC.joinChannel",
+      "filePath": "Demo/Demo/VC/LyricsTestVC.swift",
+      "lineRange": [
+        88,
+        98
+      ],
+      "summary": "设置RTC角色并加入演示频道。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.initMCC",
+      "type": "function",
+      "name": "LyricsTestVC.initMCC",
+      "filePath": "Demo/Demo/VC/LyricsTestVC.swift",
+      "lineRange": [
+        100,
+        109
+      ],
+      "summary": "绑定RTC引擎初始化音乐内容中心并注册播放器回调。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.mccPlay",
+      "type": "function",
+      "name": "LyricsTestVC.mccPlay",
+      "filePath": "Demo/Demo/VC/LyricsTestVC.swift",
+      "lineRange": [
+        130,
+        157
+      ],
+      "summary": "开始音乐播放并以定时器持续驱动歌词进度。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.onLyricResult(_:reason:)",
+      "type": "function",
+      "name": "LyricsTestVC.onLyricResult(_:reason:)",
+      "filePath": "Demo/Demo/VC/LyricsTestVC.swift",
+      "lineRange": [
+        201,
+        212
+      ],
+      "summary": "检查歌词资源地址并启动后续下载或解析。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.onPreLoadEvent(_:state:reason:)",
+      "type": "function",
+      "name": "LyricsTestVC.onPreLoadEvent(_:state:reason:)",
+      "filePath": "Demo/Demo/VC/LyricsTestVC.swift",
+      "lineRange": [
+        218,
+        228
+      ],
+      "summary": "处理歌曲预加载状态并向当前业务委托报告成功或错误。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "type": "file",
+      "name": "MainTestVC.swift",
+      "filePath": "Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "summary": "旧版MCC演唱入口，协调歌曲来源、歌词下载、播放、进度补偿与内部评分，支持切歌和参数设置。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC",
+      "type": "class",
+      "name": "MainTestVC",
+      "filePath": "Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "lineRange": [
+        22,
+        112
+      ],
+      "summary": "旧版MCC演唱入口，协调歌曲来源、歌词下载、播放、进度补偿与内部评分，支持切歌和参数设置。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.commonInit",
+      "type": "function",
+      "name": "MainTestVC.commonInit",
+      "filePath": "Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "lineRange": [
+        57,
+        74
+      ],
+      "summary": "连接界面事件、组件委托与播放资源。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.showInitializationError(_:)",
+      "type": "function",
+      "name": "MainTestVC.showInitializationError(_:)",
+      "filePath": "Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "lineRange": [
+        76,
+        85
+      ],
+      "summary": "主线程提示RTC或音乐中心初始化失败。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.setLyricToView",
+      "type": "function",
+      "name": "MainTestVC.setLyricToView",
+      "filePath": "Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "lineRange": [
+        87,
+        104
+      ],
+      "summary": "将准备好的歌词模型设置到演唱视图。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.mainView(_:)",
+      "type": "function",
+      "name": "MainTestVC.mainView(_:)",
+      "filePath": "Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "lineRange": [
+        116,
+        160
+      ],
+      "summary": "处理播放、暂停、切歌、定位及参数设置。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.onKaraokeView(didFinishLineWith:)",
+      "type": "function",
+      "name": "MainTestVC.onKaraokeView(didFinishLineWith:)",
+      "filePath": "Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "lineRange": [
+        171,
+        181
+      ],
+      "summary": "处理歌词行结束或定位事件并更新分数和播放进度。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.onLyricsFileDownloadCompleted",
+      "type": "function",
+      "name": "MainTestVC.onLyricsFileDownloadCompleted",
+      "filePath": "Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "lineRange": [
+        215,
+        234
+      ],
+      "summary": "检查下载结果并解析模型，更新歌词显示和后续播放流程。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "type": "file",
+      "name": "TmeSingingVC.swift",
+      "filePath": "Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "summary": "显示TME歌词、资料状态和分数；将本地音高送入KaraokeView，用20ms进度及Demo的250ms对齐驱动内部评分。",
+      "tags": [
+        "TME",
+        "演唱",
+        "评分"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC",
+      "type": "class",
+      "name": "TmeSingingVC",
+      "filePath": "Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "lineRange": [
+        4,
+        112
+      ],
+      "summary": "显示TME歌词、资料状态和分数；将本地音高送入KaraokeView，用20ms进度及Demo的250ms对齐驱动内部评分。",
+      "tags": [
+        "TME",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.viewDidLoad",
+      "type": "function",
+      "name": "TmeSingingVC.viewDidLoad",
+      "filePath": "Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "lineRange": [
+        30,
+        98
+      ],
+      "summary": "初始化页面并连接演示数据和委托。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.viewWillDisappear(_:)",
+      "type": "function",
+      "name": "TmeSingingVC.viewWillDisappear(_:)",
+      "filePath": "Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "lineRange": [
+        102,
+        109
+      ],
+      "summary": "退出时停止进度、重置歌词和评分视图，并停止当前歌曲资源。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.tmeManager(_:didChangePlayback:)",
+      "type": "function",
+      "name": "TmeSingingVC.tmeManager(_:didChangePlayback:)",
+      "filePath": "Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "lineRange": [
+        133,
+        146
+      ],
+      "summary": "播放时启动或恢复平滑进度，暂停时暂停进度，更新播放按钮。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.tmeManager(_:didUpdateResource:)@148",
+      "type": "function",
+      "name": "TmeSingingVC.tmeManager(_:didUpdateResource:)@148",
+      "filePath": "Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "lineRange": [
+        148,
+        158
+      ],
+      "summary": "按请求、歌词下载、音高下载与解析阶段更新界面状态。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.tmeManager(_:didPrepare:)@160",
+      "type": "function",
+      "name": "TmeSingingVC.tmeManager(_:didPrepare:)@160",
+      "filePath": "Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "lineRange": [
+        160,
+        180
+      ],
+      "summary": "模型成功时启用KaraokeView内部评分；失败时停止进度并隐藏歌词与分数显示。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.tmeManager(_:didFailPreparation:)@182",
+      "type": "function",
+      "name": "TmeSingingVC.tmeManager(_:didFailPreparation:)@182",
+      "filePath": "Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "lineRange": [
+        182,
+        202
+      ],
+      "summary": "显示请求、资料、URL、下载或解析失败原因并标明无评分播放状态。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.tmeManager(_:didReceivePitch:)@204",
+      "type": "function",
+      "name": "TmeSingingVC.tmeManager(_:didReceivePitch:)@204",
+      "filePath": "Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "lineRange": [
+        204,
+        207
+      ],
+      "summary": "有模型且正在播放时，将本地演唱音高送入KaraokeView，progressInMs为0表示使用内部当前进度。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.progressProviderGetPlayerPosition(_:)",
+      "type": "function",
+      "name": "TmeSingingVC.progressProviderGetPlayerPosition(_:)",
+      "filePath": "Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "lineRange": [
+        211,
+        213
+      ],
+      "summary": "读取TME音乐播放器的毫秒位置，供进度提供器每秒校准。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.progressProvider(_:didUpdate:)",
+      "type": "function",
+      "name": "TmeSingingVC.progressProvider(_:didUpdate:)",
+      "filePath": "Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "lineRange": [
+        217,
+        220
+      ],
+      "summary": "仅在有模型且播放中输入歌词进度；Demo在大于250ms时减去250ms进行对齐。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.onKaraokeView(didFinishLineWith:)",
+      "type": "function",
+      "name": "TmeSingingVC.onKaraokeView(didFinishLineWith:)",
+      "filePath": "Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "lineRange": [
+        224,
+        228
+      ],
+      "summary": "接收逐句分数与累计分数，展示当前句得分和可评分句数乘100的总分。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "type": "file",
+      "name": "TmeTestVC.swift",
+      "filePath": "Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "summary": "TME歌曲列表入口，启动管理器获取曲目，选歌后切换到演唱界面并绑定播放会话。",
+      "tags": [
+        "TME",
+        "演唱",
+        "评分"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC",
+      "type": "class",
+      "name": "TmeTestVC",
+      "filePath": "Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "lineRange": [
+        3,
+        92
+      ],
+      "summary": "TME歌曲列表入口，启动管理器获取曲目，选歌后切换到演唱界面并绑定播放会话。",
+      "tags": [
+        "TME",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC.viewDidLoad",
+      "type": "function",
+      "name": "TmeTestVC.viewDidLoad",
+      "filePath": "Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "lineRange": [
+        15,
+        23
+      ],
+      "summary": "配置歌曲列表界面并绑定管理器，开始权限、入会和歌曲获取流程。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC.viewWillAppear(_:)",
+      "type": "function",
+      "name": "TmeTestVC.viewWillAppear(_:)",
+      "filePath": "Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "lineRange": [
+        30,
+        40
+      ],
+      "summary": "执行viewWillAppear，服务于TME歌曲列表入口，启动管理器获取曲目，选歌后切换到演唱界面并绑定播放会话。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC.setupViews",
+      "type": "function",
+      "name": "TmeTestVC.setupViews",
+      "filePath": "Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "lineRange": [
+        42,
+        81
+      ],
+      "summary": "创建歌曲列表与播放操作界面。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC.tableView(_:cellForRowAt:)",
+      "type": "function",
+      "name": "TmeTestVC.tableView(_:cellForRowAt:)",
+      "filePath": "Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "lineRange": [
+        99,
+        109
+      ],
+      "summary": "根据列表索引呈现数据或处理选中项。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC.tableView(_:didSelectRowAt:)@111",
+      "type": "function",
+      "name": "TmeTestVC.tableView(_:didSelectRowAt:)@111",
+      "filePath": "Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "lineRange": [
+        111,
+        120
+      ],
+      "summary": "选择曲目后创建TmeSingingVC，转移管理器委托并按原始TME曲目开始预加载。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC.tmeManager(_:didUpdate:)",
+      "type": "function",
+      "name": "TmeTestVC.tmeManager(_:didUpdate:)",
+      "filePath": "Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "lineRange": [
+        132,
+        141
+      ],
+      "summary": "接收TME状态、模型或音高并同步演唱界面。",
+      "tags": [
+        "TME",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx+Debug.swift",
+      "type": "file",
+      "name": "MainTestVCEx+Debug.swift",
+      "filePath": "Demo/Demo/VC/MainVCEx/MainTestVCEx+Debug.swift",
+      "summary": "记录MCCEx音高回调时间间隔、进度变化和非法音高，辅助排查同步问题。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx+Debug.swift:MainTestVCEx.logOnPitchInvokeGap_debug",
+      "type": "function",
+      "name": "MainTestVCEx.logOnPitchInvokeGap_debug",
+      "filePath": "Demo/Demo/VC/MainVCEx/MainTestVCEx+Debug.swift",
+      "lineRange": [
+        26,
+        36
+      ],
+      "summary": "记录音高回调的时间间隔供同步问题排查。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:Demo/Demo/VC/IncentiveVC.swift",
+      "target": "class:Demo/Demo/VC/IncentiveVC.swift:IncentiveVC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/IncentiveVC.swift",
+      "target": "function:Demo/Demo/VC/IncentiveVC.swift:IncentiveVC.viewDidLoad",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/LyricLabelVC.swift",
+      "target": "class:Demo/Demo/VC/LyricLabelVC.swift:LyricLabelVC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/LyricLabelVC.swift",
+      "target": "function:Demo/Demo/VC/LyricLabelVC.swift:LyricLabelVC.viewDidLoad",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/LyricLabelVC.swift",
+      "target": "function:Demo/Demo/VC/LyricLabelVC.swift:LyricLabelVC.touchesBegan(_:with:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/LyricsTestVC.swift",
+      "target": "class:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/LyricsTestVC.swift",
+      "target": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.setupUI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/LyricsTestVC.swift",
+      "target": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.commonInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/LyricsTestVC.swift",
+      "target": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.joinChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/LyricsTestVC.swift",
+      "target": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.initMCC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/LyricsTestVC.swift",
+      "target": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.mccPlay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/LyricsTestVC.swift",
+      "target": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.onLyricResult(_:reason:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/LyricsTestVC.swift",
+      "target": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.onPreLoadEvent(_:state:reason:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "class:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.commonInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.showInitializationError(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.setLyricToView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.mainView(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.onKaraokeView(didFinishLineWith:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.onLyricsFileDownloadCompleted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "class:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.viewDidLoad",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.viewWillDisappear(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.tmeManager(_:didChangePlayback:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.tmeManager(_:didUpdateResource:)@148",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.tmeManager(_:didPrepare:)@160",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.tmeManager(_:didFailPreparation:)@182",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.tmeManager(_:didReceivePitch:)@204",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.progressProviderGetPlayerPosition(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.progressProvider(_:didUpdate:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.onKaraokeView(didFinishLineWith:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "target": "class:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC.viewDidLoad",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC.viewWillAppear(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC.setupViews",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC.tableView(_:cellForRowAt:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC.tableView(_:didSelectRowAt:)@111",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "target": "function:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC.tmeManager(_:didUpdate:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx+Debug.swift",
+      "target": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx+Debug.swift:MainTestVCEx.logOnPitchInvokeGap_debug",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/IncentiveVC.swift",
+      "target": "file:Demo/Demo/VC/GCDTimer.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/LyricsTestVC.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/LyricsTestVC.swift",
+      "target": "file:Demo/Demo/Config.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/LyricsTestVC.swift",
+      "target": "file:Demo/Demo/VC/GCDTimer.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/LyricsTestVC.swift",
+      "target": "file:AgoraLyricsScore/Class/Events.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/LyricsFileDownloader.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "file:Demo/Demo/Other/Utils/SongSourceProvider.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "file:Demo/Demo/VC/GCDTimer.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "file:Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "file:Demo/Demo/View/MainView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "file:Demo/Demo/Other/Log/Log.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "file:AgoraLyricsScore/Class/Events.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "file:Demo/Demo/Other/Utils/TmeManager.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "file:Demo/Demo/Other/Utils/TmeSongCatalog.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "file:AgoraLyricsScore/Class/Events.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "target": "file:Demo/Demo/Other/Utils/TmeManager.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "target": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "target": "file:Demo/Demo/Other/Utils/TmeSongCatalog.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx+Debug.swift",
+      "target": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx+Debug.swift",
+      "target": "file:Demo/Demo/Other/Log/Log.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.commonInit",
+      "target": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.joinChannel",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.commonInit",
+      "target": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.initMCC",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.mccPlay",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.onLyricResult(_:reason:)",
+      "target": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.mccPlay",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/LyricsTestVC.swift:LyricsTestVC.onLyricResult(_:reason:)",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.commonInit",
+      "target": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.showInitializationError(_:)",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.commonInit",
+      "target": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.setLyricToView",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.mainView(_:)",
+      "target": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.mainView(_:)",
+      "target": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.onLyricsFileDownloadCompleted",
+      "target": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.setLyricToView",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.onLyricsFileDownloadCompleted",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/MainTestVC.swift:MainTestVC.onLyricsFileDownloadCompleted",
+      "target": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.viewWillDisappear(_:)",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.viewWillDisappear(_:)",
+      "target": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.viewWillDisappear(_:)",
+      "target": "file:Demo/Demo/Other/Utils/TmeManager.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.tmeManager(_:didChangePlayback:)",
+      "target": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.tmeManager(_:didPrepare:)@160",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.tmeManager(_:didPrepare:)@160",
+      "target": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.tmeManager(_:didReceivePitch:)@204",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.progressProviderGetPlayerPosition(_:)",
+      "target": "file:Demo/Demo/Other/Utils/TmeManager.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/TmeSingingVC.swift:TmeSingingVC.progressProvider(_:didUpdate:)",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC.viewDidLoad",
+      "target": "function:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC.setupViews",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC.viewDidLoad",
+      "target": "file:Demo/Demo/Other/Utils/TmeManager.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVC/TmeTestVC.swift:TmeTestVC.tableView(_:didSelectRowAt:)@111",
+      "target": "file:Demo/Demo/Other/Utils/TmeManager.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

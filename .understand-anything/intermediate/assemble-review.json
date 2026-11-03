@@ -1,0 +1,16 @@
+{
+  "fixedSectionOk": true,
+  "nodesRecovered": 0,
+  "edgesRestored": 80,
+  "crossBatchEdgesAdded": 0,
+  "typesRemapped": 0,
+  "complexityRemapped": 0,
+  "notes": [
+    "253 个扫描文件均有实际存在的文件级节点；852 个节点无需 ID、类型或复杂度修复，无悬空端点。",
+    "合并器测试路径识别器不支持 Swift/.sh，故将 85 条真实文件级 tested_by 误判为生产↔生产；按已有测试分析恢复 80 条生产 Swift→测试文件关系，新增 tested 标签。",
+    "其余 5 条工程或公开配置示例→shell 检查关系已有反向测试脚本→配置 depends_on，保留并去重，不作为运行时代码覆盖；没有测试↔测试、外部或虚构节点需要恢复。",
+    "按 importMap 验证跨批次导入，补加 0 条，Swift 同模块隐式引用已有语义 depends_on/calls，不虚构 importMap 条目。",
+    "经源码核对移除 2 条伪递归 calls：TMEParser.body 内调用的是 JSONDecoder.decode；TmeManager.stopSong 内 stop 接收者是播放器和播放门控，非 TmeManager.stop。",
+    "TME 请求→业务响应解析→资料准备→TMEToneParser→KaraokeView→ScoringMachine→逐句得分主链节点与依赖已存在；累计评分来自 ScoringMachine.lineScores，LineScoreRecorder 是独立工具。未读取排除目录或本地账号配置。"
+  ]
+}

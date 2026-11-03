@@ -12,4 +12,4 @@ if rg -q 'joinChannel\(byToken: nil,' Demo/Demo/Other/Utils/MccManager.swift; th
     exit 1
 fi
 rg -q 'guard let center = AgoraMusicContentCenter\.sharedContentCenter\(config: config\)' Demo/Demo/Other/Utils/MccManager.swift
-rg -q 'guard mccManager\.initMCC\(\) else' Demo/Demo/VC/MainVC/MainTestVC.swift
+rg -Fq 'guard manager.joinChannel(), manager.initMCC() else' Demo/Demo/VC/MainVC/MainTestVC.swift

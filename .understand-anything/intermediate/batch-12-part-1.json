@@ -1,0 +1,655 @@
+{
+  "nodes": [
+    {
+      "id": "file:Demo/Demo/Base.lproj/Main.storyboard",
+      "type": "file",
+      "name": "Main.storyboard",
+      "filePath": "Demo/Demo/Base.lproj/Main.storyboard",
+      "summary": "配置Demo主控制器与导航入口。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:Demo/Demo/Config.swift",
+      "type": "file",
+      "name": "Config.swift",
+      "filePath": "Demo/Demo/Config.swift",
+      "summary": "提供RTC/MCC配置包装和频道标识；账号字段委托给被排除的本地配置文件。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:Demo/Demo/Config.swift:Config",
+      "type": "class",
+      "name": "Config",
+      "filePath": "Demo/Demo/Config.swift",
+      "lineRange": [
+        10,
+        33
+      ],
+      "summary": "提供RTC/MCC配置包装和频道标识；账号字段委托给被排除的本地配置文件。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift struct定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "file:Demo/Demo/Demo-Bridging-Header.h",
+      "type": "file",
+      "name": "Demo-Bridging-Header.h",
+      "filePath": "Demo/Demo/Demo-Bridging-Header.h",
+      "summary": "通过导入OCVC.h向Swift Demo暴露Objective-C演示控制器。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:Demo/Demo/Info.plist",
+      "type": "config",
+      "name": "Info.plist",
+      "filePath": "Demo/Demo/Info.plist",
+      "summary": "配置应用身份、场景生命周期和麦克风访问提示。",
+      "tags": [
+        "配置",
+        "界面资源",
+        "iOS"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/Other/Extensions.swift",
+      "type": "file",
+      "name": "Extensions.swift",
+      "filePath": "Demo/Demo/Other/Extensions.swift",
+      "summary": "扩展音频SDK状态描述、歌词文件类型和浮点保留位数，用于Demo显示与日志。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:Demo/Demo/Other/Log/Log.swift",
+      "type": "file",
+      "name": "Log.swift",
+      "filePath": "Demo/Demo/Other/Log/Log.swift",
+      "summary": "封装文件与控制台日志，统一Demo调试信息输出。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Log/Log.swift:Log",
+      "type": "class",
+      "name": "Log",
+      "filePath": "Demo/Demo/Other/Log/Log.swift",
+      "lineRange": [
+        11,
+        50
+      ],
+      "summary": "封装文件与控制台日志，统一Demo调试信息输出。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Log/Log.swift:Log.setupLogger",
+      "type": "function",
+      "name": "Log.setupLogger",
+      "filePath": "Demo/Demo/Other/Log/Log.swift",
+      "lineRange": [
+        15,
+        24
+      ],
+      "summary": "执行setupLogger，服务于封装文件与控制台日志，统一Demo调试信息输出。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/Other/Utils/AccessProvider.swift",
+      "type": "file",
+      "name": "AccessProvider.swift",
+      "filePath": "Demo/Demo/Other/Utils/AccessProvider.swift",
+      "summary": "向配置的访问服务请求扩展音乐服务凭证，解析用户标识和令牌供MCCEx初始化。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Utils/AccessProvider.swift:AccessProvider",
+      "type": "class",
+      "name": "AccessProvider",
+      "filePath": "Demo/Demo/Other/Utils/AccessProvider.swift",
+      "lineRange": [
+        11,
+        47
+      ],
+      "summary": "向配置的访问服务请求扩展音乐服务凭证，解析用户标识和令牌供MCCEx初始化。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/AccessProvider.swift:AccessProvider.fetchAccessData",
+      "type": "function",
+      "name": "AccessProvider.fetchAccessData",
+      "filePath": "Demo/Demo/Other/Utils/AccessProvider.swift",
+      "lineRange": [
+        16,
+        46
+      ],
+      "summary": "请求访问服务并校验JSON错误码，缓存扩展服务用户ID和令牌。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/Other/Utils/LyricsCutter.swift",
+      "type": "file",
+      "name": "LyricsCutter.swift",
+      "filePath": "Demo/Demo/Other/Utils/LyricsCutter.swift",
+      "summary": "把副歌时间对齐到歌词行边界，并裁剪歌词与音高数据生成片段模型。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Utils/LyricsCutter.swift:LyricsCutter",
+      "type": "class",
+      "name": "LyricsCutter",
+      "filePath": "Demo/Demo/Other/Utils/LyricsCutter.swift",
+      "lineRange": [
+        11,
+        136
+      ],
+      "summary": "把副歌时间对齐到歌词行边界，并裁剪歌词与音高数据生成片段模型。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/LyricsCutter.swift:LyricsCutter.handleFixTime",
+      "type": "function",
+      "name": "LyricsCutter.handleFixTime",
+      "filePath": "Demo/Demo/Other/Utils/LyricsCutter.swift",
+      "lineRange": [
+        27,
+        98
+      ],
+      "summary": "检查副歌范围并寻找最接近的歌词起止边界，返回可裁剪区间。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/LyricsCutter.swift:LyricsCutter.cut",
+      "type": "function",
+      "name": "LyricsCutter.cut",
+      "filePath": "Demo/Demo/Other/Utils/LyricsCutter.swift",
+      "lineRange": [
+        106,
+        135
+      ],
+      "summary": "按起止行裁剪歌词和区间内音高，更新模型前奏与总时长。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "type": "file",
+      "name": "MccManager.swift",
+      "filePath": "Demo/Demo/Other/Utils/MccManager.swift",
+      "summary": "封装旧版RTC/MCC入会、预加载、歌词获取及音乐播放，通过委托传递本地音高和播放状态。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Utils/MccManager.swift:MccManagerDelegate",
+      "type": "class",
+      "name": "MccManagerDelegate",
+      "filePath": "Demo/Demo/Other/Utils/MccManager.swift",
+      "lineRange": [
+        12,
+        18
+      ],
+      "summary": "定义MccManagerDelegate的委托事件契约，连接相关业务组件。",
+      "tags": [
+        "Demo",
+        "协议",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift protocol定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "class:Demo/Demo/Other/Utils/MccManager.swift:MccManager",
+      "type": "class",
+      "name": "MccManager",
+      "filePath": "Demo/Demo/Other/Utils/MccManager.swift",
+      "lineRange": [
+        20,
+        218
+      ],
+      "summary": "封装旧版RTC/MCC入会、预加载、歌词获取及音乐播放，通过委托传递本地音高和播放状态。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.initEngine",
+      "type": "function",
+      "name": "MccManager.initEngine",
+      "filePath": "Demo/Demo/Other/Utils/MccManager.swift",
+      "lineRange": [
+        49,
+        59
+      ],
+      "summary": "创建用于演示音频和音高输入的RTC引擎。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.joinChannel",
+      "type": "function",
+      "name": "MccManager.joinChannel",
+      "filePath": "Demo/Demo/Other/Utils/MccManager.swift",
+      "lineRange": [
+        61,
+        85
+      ],
+      "summary": "设置RTC角色并加入演示频道。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.initMCC",
+      "type": "function",
+      "name": "MccManager.initMCC",
+      "filePath": "Demo/Demo/Other/Utils/MccManager.swift",
+      "lineRange": [
+        100,
+        132
+      ],
+      "summary": "绑定RTC引擎初始化音乐内容中心并注册播放器回调。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.pauseMusic",
+      "type": "function",
+      "name": "MccManager.pauseMusic",
+      "filePath": "Demo/Demo/Other/Utils/MccManager.swift",
+      "lineRange": [
+        164,
+        173
+      ],
+      "summary": "执行pauseMusic，服务于封装旧版RTC/MCC入会、预加载、歌词获取及音乐播放，通过委托传递本地音高和播放状态。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.resumeMusic",
+      "type": "function",
+      "name": "MccManager.resumeMusic",
+      "filePath": "Demo/Demo/Other/Utils/MccManager.swift",
+      "lineRange": [
+        175,
+        184
+      ],
+      "summary": "执行resumeMusic，服务于封装旧版RTC/MCC入会、预加载、歌词获取及音乐播放，通过委托传递本地音高和播放状态。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.stopMusic",
+      "type": "function",
+      "name": "MccManager.stopMusic",
+      "filePath": "Demo/Demo/Other/Utils/MccManager.swift",
+      "lineRange": [
+        186,
+        195
+      ],
+      "summary": "执行stopMusic，服务于封装旧版RTC/MCC入会、预加载、歌词获取及音乐播放，通过委托传递本地音高和播放状态。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.resversePlayMode",
+      "type": "function",
+      "name": "MccManager.resversePlayMode",
+      "filePath": "Demo/Demo/Other/Utils/MccManager.swift",
+      "lineRange": [
+        206,
+        217
+      ],
+      "summary": "在原唱与伴奏播放模式之间切换并检查返回值。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.onPreLoadEvent(_:state:reason:)",
+      "type": "function",
+      "name": "MccManager.onPreLoadEvent(_:state:reason:)",
+      "filePath": "Demo/Demo/Other/Utils/MccManager.swift",
+      "lineRange": [
+        262,
+        281
+      ],
+      "summary": "处理歌曲预加载状态并向当前业务委托报告成功或错误。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.invokeOnPreloadMusic(_:)",
+      "type": "function",
+      "name": "MccManager.invokeOnPreloadMusic(_:)",
+      "filePath": "Demo/Demo/Other/Utils/MccManager.swift",
+      "lineRange": [
+        316,
+        325
+      ],
+      "summary": "执行invokeOnPreloadMusic，服务于封装旧版RTC/MCC入会、预加载、歌词获取及音乐播放，通过委托传递本地音高和播放状态。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:Demo/Demo/Config.swift",
+      "target": "class:Demo/Demo/Config.swift:Config",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Log/Log.swift",
+      "target": "class:Demo/Demo/Other/Log/Log.swift:Log",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Log/Log.swift",
+      "target": "function:Demo/Demo/Other/Log/Log.swift:Log.setupLogger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/AccessProvider.swift",
+      "target": "class:Demo/Demo/Other/Utils/AccessProvider.swift:AccessProvider",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/AccessProvider.swift",
+      "target": "function:Demo/Demo/Other/Utils/AccessProvider.swift:AccessProvider.fetchAccessData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/LyricsCutter.swift",
+      "target": "class:Demo/Demo/Other/Utils/LyricsCutter.swift:LyricsCutter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/LyricsCutter.swift",
+      "target": "function:Demo/Demo/Other/Utils/LyricsCutter.swift:LyricsCutter.handleFixTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/LyricsCutter.swift",
+      "target": "function:Demo/Demo/Other/Utils/LyricsCutter.swift:LyricsCutter.cut",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "target": "class:Demo/Demo/Other/Utils/MccManager.swift:MccManagerDelegate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "target": "class:Demo/Demo/Other/Utils/MccManager.swift:MccManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "target": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.initEngine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "target": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.joinChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "target": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.initMCC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "target": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.pauseMusic",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "target": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.resumeMusic",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "target": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.stopMusic",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "target": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.resversePlayMode",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "target": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.onPreLoadEvent(_:state:reason:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "target": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.invokeOnPreloadMusic(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/AccessProvider.swift",
+      "target": "file:Demo/Demo/Config.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "target": "file:Demo/Demo/Config.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "target": "file:Demo/Demo/Other/Log/Log.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.onPreLoadEvent(_:state:reason:)",
+      "target": "function:Demo/Demo/Other/Utils/MccManager.swift:MccManager.invokeOnPreloadMusic(_:)",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:Demo/Demo/Config.swift",
+      "target": "file:Demo/Demo/Other/Utils/TmeManager.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Config.swift",
+      "target": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Config.swift",
+      "target": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Config.swift",
+      "target": "file:Demo/Demo/Other/Utils/AccessProvider.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:Demo/Demo/Info.plist",
+      "target": "file:Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Demo-Bridging-Header.h",
+      "target": "file:Demo/Demo/VC/OCVC.h",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

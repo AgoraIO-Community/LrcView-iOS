@@ -1,0 +1,1320 @@
+{
+  "nodes": [
+    {
+      "id": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "type": "file",
+      "name": "MainTestVCEx.swift",
+      "filePath": "Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "summary": "MCCEx演唱入口，使用外部评分回调与LineScoreRecorder汇总分数，协调播放、偏移、定位与参数设置。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx",
+      "type": "class",
+      "name": "MainTestVCEx",
+      "filePath": "Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "lineRange": [
+        14,
+        122
+      ],
+      "summary": "MCCEx演唱入口，使用外部评分回调与LineScoreRecorder汇总分数，协调播放、偏移、定位与参数设置。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.viewDidLoad",
+      "type": "function",
+      "name": "MainTestVCEx.viewDidLoad",
+      "filePath": "Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "lineRange": [
+        48,
+        77
+      ],
+      "summary": "初始化页面并连接演示数据和委托。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.showAlertVC",
+      "type": "function",
+      "name": "MainTestVCEx.showAlertVC",
+      "filePath": "Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "lineRange": [
+        109,
+        120
+      ],
+      "summary": "提示初始化或权限获取失败并提供返回操作。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.onMccExInitialize(_:)",
+      "type": "function",
+      "name": "MainTestVCEx.onMccExInitialize(_:)",
+      "filePath": "Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "lineRange": [
+        126,
+        141
+      ],
+      "summary": "执行onMccExInitialize，服务于MCCEx演唱入口，使用外部评分回调与LineScoreRecorder汇总分数，协调播放、偏移、定位与参数设置。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.onPreloadMusic(_:)",
+      "type": "function",
+      "name": "MainTestVCEx.onPreloadMusic(_:)",
+      "filePath": "Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "lineRange": [
+        143,
+        170
+      ],
+      "summary": "检查预加载资料并设置歌词或继续媒体准备。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.onPitch(_:)",
+      "type": "function",
+      "name": "MainTestVCEx.onPitch(_:)",
+      "filePath": "Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "lineRange": [
+        185,
+        212
+      ],
+      "summary": "把音高输入转交歌词评分组件。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.onLineScore(_:)",
+      "type": "function",
+      "name": "MainTestVCEx.onLineScore(_:)",
+      "filePath": "Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "lineRange": [
+        214,
+        227
+      ],
+      "summary": "接收外部逐句分数并更新累计分数显示。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.mainView(_:)",
+      "type": "function",
+      "name": "MainTestVCEx.mainView(_:)",
+      "filePath": "Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "lineRange": [
+        248,
+        297
+      ],
+      "summary": "处理播放、暂停、切歌、定位及参数设置。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.onKaraokeView(didDragTo:)",
+      "type": "function",
+      "name": "MainTestVCEx.onKaraokeView(didDragTo:)",
+      "filePath": "Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "lineRange": [
+        299,
+        308
+      ],
+      "summary": "处理歌词行结束或定位事件并更新分数和播放进度。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.didSetParam",
+      "type": "function",
+      "name": "MainTestVCEx.didSetParam",
+      "filePath": "Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "lineRange": [
+        313,
+        326
+      ],
+      "summary": "执行didSetParam，服务于MCCEx演唱入口，使用外部评分回调与LineScoreRecorder汇总分数，协调播放、偏移、定位与参数设置。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "type": "file",
+      "name": "MiniSizeVC.swift",
+      "filePath": "Demo/Demo/VC/MiniSizeVC.swift",
+      "summary": "演示紧凑布局下的歌词与评分，支持播放控制、参数设置和动态界面更新。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC",
+      "type": "class",
+      "name": "MiniSizeVC",
+      "filePath": "Demo/Demo/VC/MiniSizeVC.swift",
+      "lineRange": [
+        21,
+        388
+      ],
+      "summary": "演示紧凑布局下的歌词与评分，支持播放控制、参数设置和动态界面更新。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.setupUI",
+      "type": "function",
+      "name": "MiniSizeVC.setupUI",
+      "filePath": "Demo/Demo/VC/MiniSizeVC.swift",
+      "lineRange": [
+        66,
+        155
+      ],
+      "summary": "创建并布局当前页面的展示控件。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.commonInit",
+      "type": "function",
+      "name": "MiniSizeVC.commonInit",
+      "filePath": "Demo/Demo/VC/MiniSizeVC.swift",
+      "lineRange": [
+        157,
+        173
+      ],
+      "summary": "连接界面事件、组件委托与播放资源。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.joinChannel",
+      "type": "function",
+      "name": "MiniSizeVC.joinChannel",
+      "filePath": "Demo/Demo/VC/MiniSizeVC.swift",
+      "lineRange": [
+        183,
+        194
+      ],
+      "summary": "设置RTC角色并加入演示频道。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.initMCC",
+      "type": "function",
+      "name": "MiniSizeVC.initMCC",
+      "filePath": "Demo/Demo/VC/MiniSizeVC.swift",
+      "lineRange": [
+        205,
+        214
+      ],
+      "summary": "绑定RTC引擎初始化音乐内容中心并注册播放器回调。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.mccPlay",
+      "type": "function",
+      "name": "MiniSizeVC.mccPlay",
+      "filePath": "Demo/Demo/VC/MiniSizeVC.swift",
+      "lineRange": [
+        235,
+        268
+      ],
+      "summary": "开始音乐播放并以定时器持续驱动歌词进度。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.buttonTap(_:)",
+      "type": "function",
+      "name": "MiniSizeVC.buttonTap(_:)",
+      "filePath": "Demo/Demo/VC/MiniSizeVC.swift",
+      "lineRange": [
+        275,
+        332
+      ],
+      "summary": "处理按钮动作并更新演示状态或转交委托。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.updateView",
+      "type": "function",
+      "name": "MiniSizeVC.updateView",
+      "filePath": "Demo/Demo/VC/MiniSizeVC.swift",
+      "lineRange": [
+        354,
+        387
+      ],
+      "summary": "将设置参数应用到歌词、评分与布局。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.rtcEngine(_:reportAudioVolumeIndicationOfSpeakers:)",
+      "type": "function",
+      "name": "MiniSizeVC.rtcEngine(_:reportAudioVolumeIndicationOfSpeakers:)",
+      "filePath": "Demo/Demo/VC/MiniSizeVC.swift",
+      "lineRange": [
+        404,
+        413
+      ],
+      "summary": "处理RTC事件并向演示界面转发音高或频道状态。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.onLyricResult(_:reason:)",
+      "type": "function",
+      "name": "MiniSizeVC.onLyricResult(_:reason:)",
+      "filePath": "Demo/Demo/VC/MiniSizeVC.swift",
+      "lineRange": [
+        427,
+        463
+      ],
+      "summary": "检查歌词资源地址并启动后续下载或解析。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.onPreLoadEvent(_:state:reason:)",
+      "type": "function",
+      "name": "MiniSizeVC.onPreLoadEvent(_:state:reason:)",
+      "filePath": "Demo/Demo/VC/MiniSizeVC.swift",
+      "lineRange": [
+        469,
+        479
+      ],
+      "summary": "处理歌曲预加载状态并向当前业务委托报告成功或错误。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.onKaraokeView(didFinishLineWith:)",
+      "type": "function",
+      "name": "MiniSizeVC.onKaraokeView(didFinishLineWith:)",
+      "filePath": "Demo/Demo/VC/MiniSizeVC.swift",
+      "lineRange": [
+        503,
+        513
+      ],
+      "summary": "处理歌词行结束或定位事件并更新分数和播放进度。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.didSetParam",
+      "type": "function",
+      "name": "MiniSizeVC.didSetParam",
+      "filePath": "Demo/Demo/VC/MiniSizeVC.swift",
+      "lineRange": [
+        517,
+        527
+      ],
+      "summary": "执行didSetParam，服务于演示紧凑布局下的歌词与评分，支持播放控制、参数设置和动态界面更新。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.onLyricsFileDownloadCompleted",
+      "type": "function",
+      "name": "MiniSizeVC.onLyricsFileDownloadCompleted",
+      "filePath": "Demo/Demo/VC/MiniSizeVC.swift",
+      "lineRange": [
+        535,
+        567
+      ],
+      "summary": "检查下载结果并解析模型，更新歌词显示和后续播放流程。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:Demo/Demo/VC/NoLyricsTestVC.swift",
+      "type": "file",
+      "name": "NoLyricsTestVC.swift",
+      "filePath": "Demo/Demo/VC/NoLyricsTestVC.swift",
+      "summary": "演示无歌词模型时KaraokeView的占位提示。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:Demo/Demo/VC/NoLyricsTestVC.swift:NoLyricsTestVC",
+      "type": "class",
+      "name": "NoLyricsTestVC",
+      "filePath": "Demo/Demo/VC/NoLyricsTestVC.swift",
+      "lineRange": [
+        11,
+        39
+      ],
+      "summary": "演示无歌词模型时KaraokeView的占位提示。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/VC/NoLyricsTestVC.swift:NoLyricsTestVC.setupUI",
+      "type": "function",
+      "name": "NoLyricsTestVC.setupUI",
+      "filePath": "Demo/Demo/VC/NoLyricsTestVC.swift",
+      "lineRange": [
+        24,
+        33
+      ],
+      "summary": "创建并布局当前页面的展示控件。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/VC/OCVC.h",
+      "type": "file",
+      "name": "OCVC.h",
+      "filePath": "Demo/Demo/VC/OCVC.h",
+      "summary": "声明Objective-C演示控制器，提供Swift组件的混合语言接入入口。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/VC/OCVC.m",
+      "type": "file",
+      "name": "OCVC.m",
+      "filePath": "Demo/Demo/VC/OCVC.m",
+      "summary": "从Objective-C使用KaraokeView与评分效果UI，验证跨语言展示和委托接口。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "type": "file",
+      "name": "ParamSetVC.swift",
+      "filePath": "Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "summary": "提供歌词、评分和布局参数选择界面，将修改结果通过委托交回演唱页面。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC",
+      "type": "class",
+      "name": "ParamSetVC",
+      "filePath": "Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "lineRange": [
+        15,
+        413
+      ],
+      "summary": "提供歌词、评分和布局参数选择界面，将修改结果通过委托交回演唱页面。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "complex",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.createData",
+      "type": "function",
+      "name": "ParamSetVC.createData",
+      "filePath": "Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "lineRange": [
+        32,
+        66
+      ],
+      "summary": "构建当前界面的选项和演示数据。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.setupUI",
+      "type": "function",
+      "name": "ParamSetVC.setupUI",
+      "filePath": "Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "lineRange": [
+        68,
+        97
+      ],
+      "summary": "创建并布局当前页面的展示控件。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.buttonTap(_:)",
+      "type": "function",
+      "name": "ParamSetVC.buttonTap(_:)",
+      "filePath": "Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "lineRange": [
+        109,
+        125
+      ],
+      "summary": "处理按钮动作并更新演示状态或转交委托。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.configCell",
+      "type": "function",
+      "name": "ParamSetVC.configCell",
+      "filePath": "Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "lineRange": [
+        127,
+        256
+      ],
+      "summary": "按参数类型配置列表单元格文字和当前数值。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.update",
+      "type": "function",
+      "name": "ParamSetVC.update",
+      "filePath": "Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "lineRange": [
+        258,
+        393
+      ],
+      "summary": "按列表项循环更新歌词、评分或布局参数。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.genValue",
+      "type": "function",
+      "name": "ParamSetVC.genValue",
+      "filePath": "Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "lineRange": [
+        395,
+        412
+      ],
+      "summary": "在可选参数值中循环选择下一项。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.tableView(_:cellForRowAt:)",
+      "type": "function",
+      "name": "ParamSetVC.tableView(_:cellForRowAt:)",
+      "filePath": "Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "lineRange": [
+        429,
+        439
+      ],
+      "summary": "根据列表索引呈现数据或处理选中项。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift",
+      "type": "file",
+      "name": "ParamSetVC+Info.swift",
+      "filePath": "Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift",
+      "summary": "定义歌词和评分界面的参数模型，以及十六进制颜色转换辅助方法。",
+      "tags": [
+        "Demo",
+        "iOS",
+        "歌词"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift:LyricViewParam",
+      "type": "class",
+      "name": "LyricViewParam",
+      "filePath": "Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift",
+      "lineRange": [
+        46,
+        71
+      ],
+      "summary": "定义歌词和评分界面的参数模型，以及十六进制颜色转换辅助方法。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "class:Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift:ScoringViewParam",
+      "type": "class",
+      "name": "ScoringViewParam",
+      "filePath": "Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift",
+      "lineRange": [
+        73,
+        96
+      ],
+      "summary": "定义歌词和评分界面的参数模型，以及十六进制颜色转换辅助方法。",
+      "tags": [
+        "Demo",
+        "类型定义",
+        "业务组件"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift class定义；由源码补充结构，行号对应当前工作区。"
+    },
+    {
+      "id": "function:Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift:UIColor.colorWithHex",
+      "type": "function",
+      "name": "UIColor.colorWithHex",
+      "filePath": "Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift",
+      "lineRange": [
+        114,
+        148
+      ],
+      "summary": "将十六进制颜色和透明度转换为UIColor。",
+      "tags": [
+        "Demo",
+        "函数",
+        "业务流程"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "class:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.viewDidLoad",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.showAlertVC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.onMccExInitialize(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.onPreloadMusic(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.onPitch(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.onLineScore(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.mainView(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.onKaraokeView(didDragTo:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.didSetParam",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "class:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.setupUI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.commonInit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.joinChannel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.initMCC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.mccPlay",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.buttonTap(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.updateView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.rtcEngine(_:reportAudioVolumeIndicationOfSpeakers:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.onLyricResult(_:reason:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.onPreLoadEvent(_:state:reason:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.onKaraokeView(didFinishLineWith:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.didSetParam",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.onLyricsFileDownloadCompleted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/NoLyricsTestVC.swift",
+      "target": "class:Demo/Demo/VC/NoLyricsTestVC.swift:NoLyricsTestVC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/NoLyricsTestVC.swift",
+      "target": "function:Demo/Demo/VC/NoLyricsTestVC.swift:NoLyricsTestVC.setupUI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "target": "class:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "target": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.createData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "target": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.setupUI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "target": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.buttonTap(_:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "target": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.configCell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "target": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.update",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "target": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.genValue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "target": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.tableView(_:cellForRowAt:)",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift",
+      "target": "class:Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift:LyricViewParam",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift",
+      "target": "class:Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift:ScoringViewParam",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift",
+      "target": "function:Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift:UIColor.colorWithHex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "file:Demo/Demo/Config.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "file:Demo/Demo/Other/Utils/AccessProvider.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "file:Demo/Demo/Other/Utils/SongSourceProvider.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "file:Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "file:Demo/Demo/View/MainView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "file:Demo/Demo/Other/Log/Log.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "target": "file:AgoraLyricsScore/Class/Events.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/LyricsFileDownloader.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "file:Demo/Demo/Config.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "file:Demo/Demo/VC/GCDTimer.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "file:Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "file:Demo/Demo/Other/Log/Log.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "target": "file:AgoraLyricsScore/Class/Events.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/NoLyricsTestVC.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.viewDidLoad",
+      "target": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.showAlertVC",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.viewDidLoad",
+      "target": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.onMccExInitialize(_:)",
+      "target": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.onPreloadMusic(_:)",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.onPitch(_:)",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.onPitch(_:)",
+      "target": "file:Demo/Demo/View/MainView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.mainView(_:)",
+      "target": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.mainView(_:)",
+      "target": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.onKaraokeView(didDragTo:)",
+      "target": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.onKaraokeView(didDragTo:)",
+      "target": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.didSetParam",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.didSetParam",
+      "target": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.didSetParam",
+      "target": "file:Demo/Demo/View/MainView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MainVCEx/MainTestVCEx.swift:MainTestVCEx.didSetParam",
+      "target": "file:Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.commonInit",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.joinChannel",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.commonInit",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.initMCC",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.commonInit",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.buttonTap(_:)",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.mccPlay",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.buttonTap(_:)",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.updateView",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.rtcEngine(_:reportAudioVolumeIndicationOfSpeakers:)",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.onLyricResult(_:reason:)",
+      "target": "file:AgoraLyricsScore/Class/Downloader/LyricsFileDownloader.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.didSetParam",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.updateView",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.didSetParam",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.onLyricsFileDownloadCompleted",
+      "target": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.mccPlay",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/MiniSizeVC.swift:MiniSizeVC.onLyricsFileDownloadCompleted",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.update",
+      "target": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.genValue",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.tableView(_:cellForRowAt:)",
+      "target": "function:Demo/Demo/VC/ParamVC/ParamSetVC.swift:ParamSetVC.configCell",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

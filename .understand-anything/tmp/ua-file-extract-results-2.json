@@ -1,0 +1,127 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 15,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/倒带.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1295,
+      "nonEmptyLines": 1295,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/十年.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 978,
+      "nonEmptyLines": 978,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/好久不见.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 843,
+      "nonEmptyLines": 843,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/容易受伤的女人.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1274,
+      "nonEmptyLines": 1274,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/日不落.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1395,
+      "nonEmptyLines": 1395,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/晴天.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1602,
+      "nonEmptyLines": 1602,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/海盗.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1330,
+      "nonEmptyLines": 1330,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/爱你.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1663,
+      "nonEmptyLines": 1663,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/痴心绝对.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1398,
+      "nonEmptyLines": 1398,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/稻香.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1429,
+      "nonEmptyLines": 1429,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/荷塘月色.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1221,
+      "nonEmptyLines": 1221,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/说爱你.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1302,
+      "nonEmptyLines": 1302,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/迷宫.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 898,
+      "nonEmptyLines": 898,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/遇见.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 773,
+      "nonEmptyLines": 773,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/魔鬼中的天使.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1263,
+      "nonEmptyLines": 1263,
+      "metrics": {}
+    }
+  ]
+}

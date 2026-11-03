@@ -38,7 +38,21 @@ class ScoringMachineEx: ScoringMachineProtocol {
     let logTag = "ScoringMachineEx"
     
     // MARK: - Internal
-    
+
+    func updateConfiguration(_ configuration: ScoringMachineConfiguration) {
+        queue.async { [weak self] in
+            guard let self = self else { return }
+            self.defaultPitchCursorX = configuration.defaultPitchCursorX
+            self.standardPitchStickViewHeight = configuration.standardPitchStickViewHeight
+            self.movingSpeedFactor = configuration.movingSpeedFactor
+            self.hitScoreThreshold = configuration.hitScoreThreshold
+            self.scoreLevel = configuration.scoreLevel
+            self.scoreCompensationOffset = configuration.scoreCompensationOffset
+            self.canvasViewSize = configuration.canvasSize
+            self.handleProgress()
+        }
+    }
+
     func setLyricData(data: LyricModel?) {
         guard let lyricData = data else { return }
         guard let size = delegate?.sizeOfCanvasView(self) else { fatalError("sizeOfCanvasView has not been implemented") }
@@ -75,6 +89,12 @@ class ScoringMachineEx: ScoringMachineProtocol {
     func dragDidEnd(position: UInt) {
         queue.async { [weak self] in
             self?._dragDidEnd(position: position)
+        }
+    }
+
+    func dragDidCancel() {
+        queue.async { [weak self] in
+            self?.isDragging = false
         }
     }
     

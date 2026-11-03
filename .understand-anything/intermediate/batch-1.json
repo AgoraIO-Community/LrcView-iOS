@@ -1,0 +1,285 @@
+{
+  "nodes": [
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/147383.xml",
+      "type": "config",
+      "name": "147383.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/147383.xml",
+      "summary": "歌曲“光辉岁月”的 XML 歌词和音高测试素材，包含句子、音符时间与文字；覆盖后半段零音高场景。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/153378.xml",
+      "type": "config",
+      "name": "153378.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/153378.xml",
+      "summary": "歌曲“晴天”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/660250.xml",
+      "type": "config",
+      "name": "660250.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/660250.xml",
+      "summary": "歌曲“七里香”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/745012-new.xml",
+      "type": "config",
+      "name": "745012-new.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/745012-new.xml",
+      "summary": "歌曲“十年”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/745012-timeissue2.xml",
+      "type": "config",
+      "name": "745012-timeissue2.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/745012-timeissue2.xml",
+      "summary": "歌曲“十年”的 XML 歌词和音高测试素材，包含句子、音符时间与文字；覆盖音符时间异常场景。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/745012.xml",
+      "type": "config",
+      "name": "745012.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/745012.xml",
+      "summary": "歌曲“十年”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/810507-oneline.xml",
+      "type": "config",
+      "name": "810507-oneline.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/810507-oneline.xml",
+      "summary": "歌曲“慢慢”的 XML 歌词和音高测试素材，包含句子、音符时间与文字；覆盖压成单行格式场景。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/825003.xml",
+      "type": "config",
+      "name": "825003.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/825003.xml",
+      "summary": "歌曲“净化空间”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/872957.xml",
+      "type": "config",
+      "name": "872957.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/872957.xml",
+      "summary": "歌曲“爱是一本书”的 XML 歌词和音高测试素材，包含句子、音符时间与文字；覆盖历史异常音符崩溃场景。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/900318.xml",
+      "type": "config",
+      "name": "900318.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/900318.xml",
+      "summary": "歌曲“后来”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/CJ1420023417.xml",
+      "type": "config",
+      "name": "CJ1420023417.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/CJ1420023417.xml",
+      "summary": "歌曲“CJ1420023417”的 XML 歌词和音高测试素材，包含句子、音符时间与文字；覆盖明显时间错误场景。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "document:AgoraLyricsScore/Tests/Resource/houlai_bad1_50ms_pitch.txt",
+      "type": "document",
+      "name": "houlai_bad1_50ms_pitch.txt",
+      "filePath": "AgoraLyricsScore/Tests/Resource/houlai_bad1_50ms_pitch.txt",
+      "summary": "逐行浮点音高记录，后来演唱样本按 50 毫秒采样，供 TestEstimateScore 重放计分。",
+      "tags": [
+        "测试样本",
+        "音高记录",
+        "打分回归"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "document:AgoraLyricsScore/Tests/Resource/houlai_good1_50ms_pitch.txt",
+      "type": "document",
+      "name": "houlai_good1_50ms_pitch.txt",
+      "filePath": "AgoraLyricsScore/Tests/Resource/houlai_good1_50ms_pitch.txt",
+      "summary": "逐行浮点音高记录，后来演唱样本按 50 毫秒采样，供 TestEstimateScore 重放计分。",
+      "tags": [
+        "测试样本",
+        "音高记录",
+        "打分回归"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "document:AgoraLyricsScore/Tests/Resource/houlai_good2_50ms_pitch.txt",
+      "type": "document",
+      "name": "houlai_good2_50ms_pitch.txt",
+      "filePath": "AgoraLyricsScore/Tests/Resource/houlai_good2_50ms_pitch.txt",
+      "summary": "逐行浮点音高记录，后来演唱样本按 50 毫秒采样，供 TestEstimateScore 重放计分。",
+      "tags": [
+        "测试样本",
+        "音高记录",
+        "打分回归"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/noWordInTone.xml",
+      "type": "config",
+      "name": "noWordInTone.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/noWordInTone.xml",
+      "summary": "歌曲“光辉岁月”的 XML 歌词和音高测试素材，包含句子、音符时间与文字；覆盖音符文字为空场景。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "document:AgoraLyricsScore/Tests/Resource/qilixiang_bad1_50ms_pitch.txt",
+      "type": "document",
+      "name": "qilixiang_bad1_50ms_pitch.txt",
+      "filePath": "AgoraLyricsScore/Tests/Resource/qilixiang_bad1_50ms_pitch.txt",
+      "summary": "逐行浮点音高记录，七里香演唱样本按 50 毫秒采样，供 TestEstimateScore 重放计分。",
+      "tags": [
+        "测试样本",
+        "音高记录",
+        "打分回归"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "document:AgoraLyricsScore/Tests/Resource/qilixiang_good1_50ms_pitch.txt",
+      "type": "document",
+      "name": "qilixiang_good1_50ms_pitch.txt",
+      "filePath": "AgoraLyricsScore/Tests/Resource/qilixiang_good1_50ms_pitch.txt",
+      "summary": "逐行浮点音高记录，七里香演唱样本按 50 毫秒采样，供 TestEstimateScore 重放计分。",
+      "tags": [
+        "测试样本",
+        "音高记录",
+        "打分回归"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "document:AgoraLyricsScore/Tests/Resource/qilixiang_good2_50ms_pitch.txt",
+      "type": "document",
+      "name": "qilixiang_good2_50ms_pitch.txt",
+      "filePath": "AgoraLyricsScore/Tests/Resource/qilixiang_good2_50ms_pitch.txt",
+      "summary": "逐行浮点音高记录，七里香演唱样本按 50 毫秒采样，供 TestEstimateScore 重放计分。",
+      "tags": [
+        "测试样本",
+        "音高记录",
+        "打分回归"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "document:AgoraLyricsScore/Tests/Resource/qilixiang_good3_50ms_pitch.txt",
+      "type": "document",
+      "name": "qilixiang_good3_50ms_pitch.txt",
+      "filePath": "AgoraLyricsScore/Tests/Resource/qilixiang_good3_50ms_pitch.txt",
+      "summary": "逐行浮点音高记录，七里香演唱样本按 50 毫秒采样，供 TestEstimateScore 重放计分。",
+      "tags": [
+        "测试样本",
+        "音高记录",
+        "打分回归"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "document:AgoraLyricsScore/Tests/Resource/qilixiang_good4_50ms_pitch.txt",
+      "type": "document",
+      "name": "qilixiang_good4_50ms_pitch.txt",
+      "filePath": "AgoraLyricsScore/Tests/Resource/qilixiang_good4_50ms_pitch.txt",
+      "summary": "逐行浮点音高记录，七里香演唱样本按 50 毫秒采样，供 TestEstimateScore 重放计分。",
+      "tags": [
+        "测试样本",
+        "音高记录",
+        "打分回归"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    }
+  ],
+  "edges": []
+}

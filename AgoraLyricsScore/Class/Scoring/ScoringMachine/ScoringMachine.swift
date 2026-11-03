@@ -40,10 +40,29 @@ class ScoringMachine: ScoringMachineProtocol {
     fileprivate var isDragging = false
     fileprivate var voiceChanger = VoicePitchChanger()
     fileprivate let queue = DispatchQueue(label: "ScoringMachine")
+    private let queueKey = DispatchSpecificKey<Void>()
     let logTag = "ScoringMachine"
+
+    init() {
+        queue.setSpecific(key: queueKey, value: ())
+    }
     
     // MARK: - Internal
-    
+
+    func updateConfiguration(_ configuration: ScoringMachineConfiguration) {
+        queue.async { [weak self] in
+            guard let self = self else { return }
+            self.defaultPitchCursorX = configuration.defaultPitchCursorX
+            self.standardPitchStickViewHeight = configuration.standardPitchStickViewHeight
+            self.movingSpeedFactor = configuration.movingSpeedFactor
+            self.hitScoreThreshold = configuration.hitScoreThreshold
+            self.scoreLevel = configuration.scoreLevel
+            self.scoreCompensationOffset = configuration.scoreCompensationOffset
+            self.canvasViewSize = configuration.canvasSize
+            self.handleProgress()
+        }
+    }
+
     func setLyricData(data: LyricModel?) {
         guard let lyricData = data else { return }
         guard let size = delegate?.sizeOfCanvasView(self) else { fatalError("sizeOfCanvasView has not been implemented") }
@@ -77,10 +96,18 @@ class ScoringMachine: ScoringMachineProtocol {
             self?._dragDidEnd(position: position)
         }
     }
+
+    func dragDidCancel() {
+        queue.async { [weak self] in
+            self?.isDragging = false
+        }
+    }
     
     func getCumulativeScore() -> Int {
-        Log.debug(text: "== getCumulativeScore cumulativeScore:\(cumulativeScore)", tag: "drag")
-        return cumulativeScore
+        if DispatchQueue.getSpecific(key: queueKey) != nil {
+            return cumulativeScore
+        }
+        return queue.sync { cumulativeScore }
     }
     
     func setScoreAlgorithm(algorithm: IScoreAlgorithm) {
@@ -228,6 +255,7 @@ class ScoringMachine: ScoringMachineProtocol {
     }
     
     private func _dragDidEnd(position: UInt) {
+        isDragging = false
         guard let index = findCurrentIndexOfLine(progress: position, lineEndTimes: lineEndTimes) else {
             return
         }
@@ -244,8 +272,8 @@ class ScoringMachine: ScoringMachineProtocol {
         }
         
         progress = position
+        currentIndexOfLine = index
         currentHighlightInfos = []
-        isDragging = false
     }
     
     private func resetToneScores(position: UInt) {

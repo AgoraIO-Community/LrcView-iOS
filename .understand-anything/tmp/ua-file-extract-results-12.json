@@ -1,0 +1,212 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "Demo/Demo/Base.lproj/Main.storyboard",
+      "language": "storyboard",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 52,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Config.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 33,
+      "nonEmptyLines": 28,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Demo-Bridging-Header.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 5,
+      "nonEmptyLines": 4,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "Demo/Demo/Info.plist",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 31,
+      "nonEmptyLines": 31,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/localConfig.example.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 12,
+      "nonEmptyLines": 11,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Other/Extensions.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 70,
+      "nonEmptyLines": 63,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Other/Log/Log.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 50,
+      "nonEmptyLines": 42,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/AccessProvider.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 47,
+      "nonEmptyLines": 39,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/LyricsCutter.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 136,
+      "nonEmptyLines": 118,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/MccManager.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 326,
+      "nonEmptyLines": 292,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 384,
+      "nonEmptyLines": 337,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 68,
+      "nonEmptyLines": 57,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/SongSourceProvider.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 66,
+      "nonEmptyLines": 58,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TmeManager.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 452,
+      "nonEmptyLines": 420,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 44,
+      "nonEmptyLines": 39,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEParser.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 124,
+      "nonEmptyLines": 115,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 110,
+      "nonEmptyLines": 93,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 40,
+      "nonEmptyLines": 32,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEResponseTracker.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 28,
+      "nonEmptyLines": 23,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 189,
+      "nonEmptyLines": 177,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TmeSongCatalog.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 36,
+      "nonEmptyLines": 33,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Resource/lrc.lrc",
+      "language": "lrc",
+      "fileCategory": "code",
+      "totalLines": 80,
+      "nonEmptyLines": 80,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/SceneDelegate.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 39,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/AudienceVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 205,
+      "nonEmptyLines": 177,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/AVPlayerTestVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 73,
+      "nonEmptyLines": 61,
+      "metrics": {}
+    }
+  ]
+}

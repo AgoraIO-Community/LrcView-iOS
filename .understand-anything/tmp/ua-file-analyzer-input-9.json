@@ -1,0 +1,183 @@
+{
+  "projectRoot": "/Users/weihognqin/Documents/work/KLyrics/LrcView-iOS",
+  "batchFiles": [
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/bg_scoring_left.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/Contents.json",
+      "language": "json",
+      "sizeLines": 6,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/icon_trangle.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/icon_vertical_line.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star1.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star2.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star3.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star4.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star5.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star6.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star7.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star8.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/3017502026609527683.krc",
+      "language": "krc",
+      "sizeLines": 66,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/3017502026609527683.pitch",
+      "language": "pitch",
+      "sizeLines": 2283,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/4875936889260991133.krc",
+      "language": "krc",
+      "sizeLines": 55,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/4875936889260991133.pitch",
+      "language": "pitch",
+      "sizeLines": 1474,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/5803512921786982975.krc",
+      "language": "krc",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/5803512921786982975.pitch",
+      "language": "pitch",
+      "sizeLines": 2213,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/7303315432472546953.krc",
+      "language": "krc",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/8141335308133421388.krc",
+      "language": "krc",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/CJhd625070.lrc",
+      "language": "lrc",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat.lrc",
+      "language": "lrc",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat2.lrc",
+      "language": "lrc",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat3.lrc",
+      "language": "lrc",
+      "sizeLines": 8,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat4.lrc",
+      "language": "lrc",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "AgoraLyricsScore/Resources/Media.xcassets/bg_scoring_left.imageset/Contents.json": [],
+    "AgoraLyricsScore/Resources/Media.xcassets/Contents.json": [],
+    "AgoraLyricsScore/Resources/Media.xcassets/icon_trangle.imageset/Contents.json": [],
+    "AgoraLyricsScore/Resources/Media.xcassets/icon_vertical_line.imageset/Contents.json": [],
+    "AgoraLyricsScore/Resources/Media.xcassets/star1.imageset/Contents.json": [],
+    "AgoraLyricsScore/Resources/Media.xcassets/star2.imageset/Contents.json": [],
+    "AgoraLyricsScore/Resources/Media.xcassets/star3.imageset/Contents.json": [],
+    "AgoraLyricsScore/Resources/Media.xcassets/star4.imageset/Contents.json": [],
+    "AgoraLyricsScore/Resources/Media.xcassets/star5.imageset/Contents.json": [],
+    "AgoraLyricsScore/Resources/Media.xcassets/star6.imageset/Contents.json": [],
+    "AgoraLyricsScore/Resources/Media.xcassets/star7.imageset/Contents.json": [],
+    "AgoraLyricsScore/Resources/Media.xcassets/star8.imageset/Contents.json": [],
+    "AgoraLyricsScore/Tests/Resource/3017502026609527683.krc": [],
+    "AgoraLyricsScore/Tests/Resource/3017502026609527683.pitch": [],
+    "AgoraLyricsScore/Tests/Resource/4875936889260991133.krc": [],
+    "AgoraLyricsScore/Tests/Resource/4875936889260991133.pitch": [],
+    "AgoraLyricsScore/Tests/Resource/5803512921786982975.krc": [],
+    "AgoraLyricsScore/Tests/Resource/5803512921786982975.pitch": [],
+    "AgoraLyricsScore/Tests/Resource/7303315432472546953.krc": [],
+    "AgoraLyricsScore/Tests/Resource/8141335308133421388.krc": [],
+    "AgoraLyricsScore/Tests/Resource/CJhd625070.lrc": [],
+    "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat.lrc": [],
+    "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat2.lrc": [],
+    "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat3.lrc": [],
+    "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat4.lrc": []
+  },
+  "neighborMap": {}
+}

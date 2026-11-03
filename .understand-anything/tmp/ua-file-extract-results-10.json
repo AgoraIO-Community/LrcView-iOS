@@ -1,0 +1,207 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/kj5396d18ebe5811ed9efdb2f16c44e48f.lrc",
+      "language": "lrc",
+      "fileCategory": "code",
+      "totalLines": 24,
+      "nonEmptyLines": 24,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/krc-error-pattern.krc",
+      "language": "krc",
+      "fileCategory": "code",
+      "totalLines": 1,
+      "nonEmptyLines": 1,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/lrc.lrc",
+      "language": "lrc",
+      "fileCategory": "code",
+      "totalLines": 80,
+      "nonEmptyLines": 80,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/readme.txt",
+      "language": "txt",
+      "fileCategory": "docs",
+      "totalLines": 10,
+      "nonEmptyLines": 8,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/testissue60022.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 37,
+      "nonEmptyLines": 37,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/程紫薇-十年-稻香.txt",
+      "language": "txt",
+      "fileCategory": "docs",
+      "totalLines": 28536,
+      "nonEmptyLines": 28536,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 158,
+      "nonEmptyLines": 139,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 70,
+      "nonEmptyLines": 57,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 135,
+      "nonEmptyLines": 117,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadForFakeUrl.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 106,
+      "nonEmptyLines": 89,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadLifecycle.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 126,
+      "nonEmptyLines": 101,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadMuti.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 69,
+      "nonEmptyLines": 59,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadMutiThread.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 127,
+      "nonEmptyLines": 111,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadTemporaryFile.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 102,
+      "nonEmptyLines": 81,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestFileCache.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 101,
+      "nonEmptyLines": 79,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestLyricsArchiveContent.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 82,
+      "nonEmptyLines": 65,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestLineScoreRecorder/TestLineScoreRecorder.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 102,
+      "nonEmptyLines": 86,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestLyricsView/TestKaraokeView.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 37,
+      "nonEmptyLines": 32,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 34,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestParser/Extensions.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 25,
+      "nonEmptyLines": 19,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestParser/TestLrcParser.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 61,
+      "nonEmptyLines": 51,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 371,
+      "nonEmptyLines": 328,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 112,
+      "nonEmptyLines": 100,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestScoringMachine/LogFileReader.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 74,
+      "nonEmptyLines": 66,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 172,
+      "nonEmptyLines": 149,
+      "metrics": {}
+    }
+  ]
+}

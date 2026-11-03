@@ -1,0 +1,341 @@
+{
+  "nodes": [
+    {
+      "id": "document:docs/superpowers/specs/2026-09-10-download-temp-file-safety-design.md",
+      "type": "document",
+      "name": "2026-09-10-download-temp-file-safety-design.md",
+      "filePath": "docs/superpowers/specs/2026-09-10-download-temp-file-safety-design.md",
+      "summary": "历史设计文档：记录下载临时文件的独立目录、截断、成功消费和失败取消清理、缓存映射及重试。运行时行为以当前源码为准。",
+      "tags": [
+        "文档",
+        "历史设计",
+        "实施计划"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/superpowers/specs/2026-09-23-iphone-online-karaoke-design.md",
+      "type": "document",
+      "name": "2026-09-23-iphone-online-karaoke-design.md",
+      "filePath": "docs/superpowers/specs/2026-09-23-iphone-online-karaoke-design.md",
+      "summary": "历史设计文档：记录曾经规划的独立 iPhone 在线卡拉 OK 应用、凭证服务、会话状态和页面流程；部分方案后来被旧版 Demo 恢复取代。运行时行为以当前源码为准。",
+      "tags": [
+        "文档",
+        "历史设计",
+        "实施计划"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "document:docs/superpowers/specs/2026-09-24-restore-legacy-demo-design.md",
+      "type": "document",
+      "name": "2026-09-24-restore-legacy-demo-design.md",
+      "filePath": "docs/superpowers/specs/2026-09-24-restore-legacy-demo-design.md",
+      "summary": "历史设计文档：记录通过回退历史合并恢复旧版 Demo、依赖安装及模拟器验证。运行时行为以当前源码为准。",
+      "tags": [
+        "文档",
+        "历史设计",
+        "实施计划"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/superpowers/specs/2026-09-28-local-mcc-config-design.md",
+      "type": "document",
+      "name": "2026-09-28-local-mcc-config-design.md",
+      "filePath": "docs/superpowers/specs/2026-09-28-local-mcc-config-design.md",
+      "summary": "历史设计文档：记录本地 MCC 凭证隔离、配置引用、忽略规则和编译登记。运行时行为以当前源码为准。",
+      "tags": [
+        "文档",
+        "历史设计",
+        "实施计划"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/superpowers/specs/2026-09-29-tme-response-parser-design.md",
+      "type": "document",
+      "name": "2026-09-29-tme-response-parser-design.md",
+      "filePath": "docs/superpowers/specs/2026-09-29-tme-response-parser-design.md",
+      "summary": "历史设计文档：记录TME 八类业务响应的类型模型、后台解析、主线程回调和旧请求过滤。运行时行为以当前源码为准。",
+      "tags": [
+        "文档",
+        "历史设计",
+        "实施计划"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/superpowers/specs/2026-09-29-tme-tone-data-design.md",
+      "type": "document",
+      "name": "2026-09-29-tme-tone-data-design.md",
+      "filePath": "docs/superpowers/specs/2026-09-29-tme-tone-data-design.md",
+      "summary": "历史设计文档：记录TME 音高 JSON/LRC 合并、可计分行筛选及现有逐句计分兼容。运行时行为以当前源码为准。",
+      "tags": [
+        "文档",
+        "历史设计",
+        "实施计划"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/superpowers/specs/2026-09-30-tme-demo-scoring-design.md",
+      "type": "document",
+      "name": "2026-09-30-tme-demo-scoring-design.md",
+      "filePath": "docs/superpowers/specs/2026-09-30-tme-demo-scoring-design.md",
+      "summary": "历史设计文档：记录计分资料准备、媒体与资料播放门槛、RTC 音高和进度输入及独立演唱页。运行时行为以当前源码为准。",
+      "tags": [
+        "文档",
+        "历史设计",
+        "实施计划"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "document:docs/superpowers/specs/2026-09-30-tme-microphone-permission-design.md",
+      "type": "document",
+      "name": "2026-09-30-tme-microphone-permission-design.md",
+      "filePath": "docs/superpowers/specs/2026-09-30-tme-microphone-permission-design.md",
+      "summary": "历史设计文档：记录TME 启动前麦克风授权、重复请求抑制及退出后迟到回调取消。运行时行为以当前源码为准。",
+      "tags": [
+        "文档",
+        "历史设计",
+        "实施计划"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:docs/superpowers/specs/2026-09-10-download-temp-file-safety-design.md",
+      "target": "file:AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-10-download-temp-file-safety-design.md",
+      "target": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-10-download-temp-file-safety-design.md",
+      "target": "file:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-10-download-temp-file-safety-design.md",
+      "target": "file:AgoraLyricsScore/Class/Downloader/DownloadedLyricsFile.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-10-download-temp-file-safety-design.md",
+      "target": "file:AgoraLyricsScore/Class/Downloader/LyricsFileDownloader.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-10-download-temp-file-safety-design.md",
+      "target": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadLifecycle.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-28-local-mcc-config-design.md",
+      "target": "file:Demo/Demo/Config.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-28-local-mcc-config-design.md",
+      "target": "file:Demo/Demo/localConfig.example.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-28-local-mcc-config-design.md",
+      "target": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-28-local-mcc-config-design.md",
+      "target": "file:scripts/tests/local_mcc_config.sh",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-29-tme-response-parser-design.md",
+      "target": "file:Demo/Demo/Other/Utils/TMEParser.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-29-tme-response-parser-design.md",
+      "target": "file:Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-29-tme-response-parser-design.md",
+      "target": "file:Demo/Demo/Other/Utils/TMEResponseTracker.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-29-tme-response-parser-design.md",
+      "target": "file:Demo/Demo/Other/Utils/TmeSongCatalog.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-29-tme-response-parser-design.md",
+      "target": "file:Demo/Demo/Other/Utils/TmeManager.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-29-tme-response-parser-design.md",
+      "target": "file:scripts/tests/TMEParserTests.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-29-tme-tone-data-design.md",
+      "target": "file:AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-29-tme-tone-data-design.md",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-29-tme-tone-data-design.md",
+      "target": "file:AgoraLyricsScore/Class/Model.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-29-tme-tone-data-design.md",
+      "target": "file:AgoraLyricsScore/Class/Scoring/ScoringMachine/ScoringMachine.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-29-tme-tone-data-design.md",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-29-tme-tone-data-design.md",
+      "target": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-30-tme-demo-scoring-design.md",
+      "target": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-30-tme-demo-scoring-design.md",
+      "target": "file:Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-30-tme-demo-scoring-design.md",
+      "target": "file:Demo/Demo/Other/Utils/TmeManager.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-30-tme-demo-scoring-design.md",
+      "target": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-30-tme-demo-scoring-design.md",
+      "target": "document:Demo/TME_SCORING.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-30-tme-demo-scoring-design.md",
+      "target": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-30-tme-microphone-permission-design.md",
+      "target": "file:Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-30-tme-microphone-permission-design.md",
+      "target": "file:Demo/Demo/Other/Utils/TmeManager.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-30-tme-microphone-permission-design.md",
+      "target": "file:Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-30-tme-microphone-permission-design.md",
+      "target": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:docs/superpowers/specs/2026-09-30-tme-microphone-permission-design.md",
+      "target": "file:scripts/tests/TMEMicrophonePermissionGateTests.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

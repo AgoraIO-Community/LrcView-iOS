@@ -62,6 +62,8 @@
 		A0C000000000000000000014 /* TmeSingingVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0C000000000000000000013 /* TmeSingingVC.swift */; };
 		A0C000000000000000000016 /* TMEMicrophonePermissionGate.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0C000000000000000000015 /* TMEMicrophonePermissionGate.swift */; };
 		A0C000000000000000000018 /* KaraokePanelView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0C000000000000000000017 /* KaraokePanelView.swift */; };
+		A0C00000000000000000001A /* DemoSingingState.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0C000000000000000000019 /* DemoSingingState.swift */; };
+		A0C00000000000000000001C /* SingingSongSheetVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = A0C00000000000000000001B /* SingingSongSheetVC.swift */; };
 		F88793560A341F9CBCF66020 /* Pods_Demo.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 474DFADEE3894C5A8A1B3BC4 /* Pods_Demo.framework */; };
 /* End PBXBuildFile section */
 
@@ -133,6 +135,8 @@
 		A0C000000000000000000013 /* TmeSingingVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TmeSingingVC.swift; sourceTree = "<group>"; };
 		A0C000000000000000000015 /* TMEMicrophonePermissionGate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = TMEMicrophonePermissionGate.swift; sourceTree = "<group>"; };
 		A0C000000000000000000017 /* KaraokePanelView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = KaraokePanelView.swift; sourceTree = "<group>"; };
+		A0C000000000000000000019 /* DemoSingingState.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = DemoSingingState.swift; sourceTree = "<group>"; };
+		A0C00000000000000000001B /* SingingSongSheetVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SingingSongSheetVC.swift; sourceTree = "<group>"; };
 		B11BABF3447B1F591F0171BB /* Pods-Demo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-Demo.release.xcconfig"; path = "Target Support Files/Pods-Demo/Pods-Demo.release.xcconfig"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
@@ -236,6 +240,7 @@
 				266717B92C100E7000C88D79 /* MccManagerEx.swift */,
 				A0C000000000000000000004 /* TmeSongCatalog.swift */,
 				A0C000000000000000000006 /* TmeManager.swift */,
+				A0C000000000000000000019 /* DemoSingingState.swift */,
 				A0C000000000000000000011 /* TMEPlaybackGate.swift */,
 				A0C000000000000000000015 /* TMEMicrophonePermissionGate.swift */,
 				26E314462CCA2FFE00ABC389 /* LyricsCutter.swift */,
@@ -251,6 +256,7 @@
 				2689ED432987CD2D0012BC4D /* MainTestVC.swift */,
 				A0C000000000000000000008 /* TmeTestVC.swift */,
 				A0C000000000000000000013 /* TmeSingingVC.swift */,
+				A0C00000000000000000001B /* SingingSongSheetVC.swift */,
 			);
 			path = MainVC;
 			sourceTree = "<group>";
@@ -474,6 +480,8 @@
 				26C762B42C0F0DF9008560BC /* Log.swift in Sources */,
 				266717BE2C100FF500C88D79 /* MainView.swift in Sources */,
 				A0C000000000000000000018 /* KaraokePanelView.swift in Sources */,
+				A0C00000000000000000001A /* DemoSingingState.swift in Sources */,
+				A0C00000000000000000001C /* SingingSongSheetVC.swift in Sources */,
 				260942D72952B5050022A50D /* AppDelegate.swift in Sources */,
 				26C5452E2955B370009E0F37 /* AVPlayerTestVC.swift in Sources */,
 				2689ED3E298654C90012BC4D /* IncentiveVC.swift in Sources */,

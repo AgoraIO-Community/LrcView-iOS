@@ -1,0 +1,113 @@
+{
+  "projectRoot": "/Users/weihognqin/Documents/work/KLyrics/LrcView-iOS",
+  "batchFiles": [
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/倒带.xml",
+      "language": "xml",
+      "sizeLines": 1294,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/十年.xml",
+      "language": "xml",
+      "sizeLines": 977,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/好久不见.xml",
+      "language": "xml",
+      "sizeLines": 842,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/容易受伤的女人.xml",
+      "language": "xml",
+      "sizeLines": 1273,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/日不落.xml",
+      "language": "xml",
+      "sizeLines": 1394,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/晴天.xml",
+      "language": "xml",
+      "sizeLines": 1601,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/海盗.xml",
+      "language": "xml",
+      "sizeLines": 1329,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/爱你.xml",
+      "language": "xml",
+      "sizeLines": 1662,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/痴心绝对.xml",
+      "language": "xml",
+      "sizeLines": 1397,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/稻香.xml",
+      "language": "xml",
+      "sizeLines": 1428,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/荷塘月色.xml",
+      "language": "xml",
+      "sizeLines": 1220,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/说爱你.xml",
+      "language": "xml",
+      "sizeLines": 1301,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/迷宫.xml",
+      "language": "xml",
+      "sizeLines": 897,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/遇见.xml",
+      "language": "xml",
+      "sizeLines": 772,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/魔鬼中的天使.xml",
+      "language": "xml",
+      "sizeLines": 1262,
+      "fileCategory": "config"
+    }
+  ],
+  "batchImportData": {
+    "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/倒带.xml": [],
+    "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/十年.xml": [],
+    "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/好久不见.xml": [],
+    "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/容易受伤的女人.xml": [],
+    "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/日不落.xml": [],
+    "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/晴天.xml": [],
+    "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/海盗.xml": [],
+    "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/爱你.xml": [],
+    "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/痴心绝对.xml": [],
+    "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/稻香.xml": [],
+    "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/荷塘月色.xml": [],
+    "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/说爱你.xml": [],
+    "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/迷宫.xml": [],
+    "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/遇见.xml": [],
+    "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/魔鬼中的天使.xml": []
+  },
+  "neighborMap": {}
+}

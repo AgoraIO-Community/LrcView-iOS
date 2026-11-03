@@ -92,6 +92,16 @@ public class LyricsView: UIView {
         guard !isDragging else { return }
         lyricMachine.setProgress(progress: progress)
     }
+
+    func finishDrag(at progress: UInt) {
+        isDragging = false
+        lyricMachine.setDragEnd()
+        lyricMachine.setProgress(progress: progress)
+        guard !dataList.isEmpty else { return }
+        let index = dataList.firstIndex(where: { progress < $0.endTime }) ?? dataList.count - 1
+        tableView.scrollToRow(at: IndexPath(row: index, section: 0),
+                              at: activeLinePosition, animated: false)
+    }
     
     private func dragCellHandler(scrollView: UIScrollView) {
         guard !dataList.isEmpty else {
@@ -237,18 +247,18 @@ extension LyricsView: UITableViewDataSource, UITableViewDelegate {
     public func scrollViewDidEndDragging(_ scrollView: UIScrollView, willDecelerate decelerate: Bool) {
         Log.info(text: "scrollViewDidEndDragging decelerate \(decelerate)", tag: logTag)
         if isDragging {
-            dragCellHandler(scrollView: scrollView)
             lyricMachine.setDragEnd()
             isDragging = false
+            dragCellHandler(scrollView: scrollView)
         }
     }
     
     public func scrollViewDidEndDecelerating(_ scrollView: UIScrollView) {
         Log.info(text: "scrollViewDidEndDecelerating", tag: logTag)
         if isDragging {
-            dragCellHandler(scrollView: scrollView)
             lyricMachine.setDragEnd()
             isDragging = false
+            dragCellHandler(scrollView: scrollView)
         }
     }
 }

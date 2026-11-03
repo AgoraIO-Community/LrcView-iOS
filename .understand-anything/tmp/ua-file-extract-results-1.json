@@ -1,0 +1,167 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 20,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/147383.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1107,
+      "nonEmptyLines": 1107,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/153378.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1602,
+      "nonEmptyLines": 1602,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/660250.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1330,
+      "nonEmptyLines": 1330,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/745012-new.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 978,
+      "nonEmptyLines": 978,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/745012-timeissue2.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 978,
+      "nonEmptyLines": 978,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/745012.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 978,
+      "nonEmptyLines": 978,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/810507-oneline.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 2,
+      "nonEmptyLines": 1,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/825003.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 786,
+      "nonEmptyLines": 786,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/872957.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1309,
+      "nonEmptyLines": 1309,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/900318.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1355,
+      "nonEmptyLines": 1355,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/CJ1420023417.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1749,
+      "nonEmptyLines": 1749,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/houlai_bad1_50ms_pitch.txt",
+      "language": "txt",
+      "fileCategory": "docs",
+      "totalLines": 3841,
+      "nonEmptyLines": 3841,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/houlai_good1_50ms_pitch.txt",
+      "language": "txt",
+      "fileCategory": "docs",
+      "totalLines": 4119,
+      "nonEmptyLines": 4119,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/houlai_good2_50ms_pitch.txt",
+      "language": "txt",
+      "fileCategory": "docs",
+      "totalLines": 3803,
+      "nonEmptyLines": 3803,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/noWordInTone.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1106,
+      "nonEmptyLines": 1106,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/qilixiang_bad1_50ms_pitch.txt",
+      "language": "txt",
+      "fileCategory": "docs",
+      "totalLines": 2787,
+      "nonEmptyLines": 2787,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/qilixiang_good1_50ms_pitch.txt",
+      "language": "txt",
+      "fileCategory": "docs",
+      "totalLines": 2248,
+      "nonEmptyLines": 2248,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/qilixiang_good2_50ms_pitch.txt",
+      "language": "txt",
+      "fileCategory": "docs",
+      "totalLines": 1148,
+      "nonEmptyLines": 1148,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/qilixiang_good3_50ms_pitch.txt",
+      "language": "txt",
+      "fileCategory": "docs",
+      "totalLines": 2869,
+      "nonEmptyLines": 2869,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/qilixiang_good4_50ms_pitch.txt",
+      "language": "txt",
+      "fileCategory": "docs",
+      "totalLines": 2796,
+      "nonEmptyLines": 2796,
+      "metrics": {}
+    }
+  ]
+}

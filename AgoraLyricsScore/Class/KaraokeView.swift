@@ -34,6 +34,7 @@ public class KaraokeView: UIView {
     fileprivate let progressChecker = ProgressChecker()
     fileprivate var pitchIsZeroCount = 0
     fileprivate var isStart = false
+    fileprivate var currentProgress: UInt = 0
     fileprivate let logTag = "KaraokeView"
     /// use for debug
     fileprivate var lastProgress: UInt = 0
@@ -132,6 +133,7 @@ extension KaraokeView {
         progressChecker.reset()
         isStart = false
         pitchIsZeroCount = 0
+        currentProgress = 0
         lastProgress = 0
         progressPrintCount = 0
         lyricsView.reset()
@@ -173,6 +175,7 @@ extension KaraokeView {
             Log.error(error: "invoke setProgress not isMainThread ", tag: logTag)
         }
         guard isStart else { return }
+        currentProgress = progress
         logProgressIfNeed(progress: progress)
         lyricsView.setProgress(progress: progress)
         if scoringEnabled {
@@ -180,7 +183,32 @@ extension KaraokeView {
         }
         progressChecker.set(progress: progress)
     }
-    
+
+    /// 请求跳转。仅在代理允许跳转后更新歌词和分数，并触发 didDragTo 回调。
+    /// - Returns: 已加载歌词且代理接受时返回 true；拒绝时保留已有分数并恢复歌词位置。
+    @discardableResult @objc public func seek(to position: UInt) -> Bool {
+        guard isStart, lyricData != nil else { return false }
+        guard delegate?.onKaraokeView?(view: self, shouldSeekTo: position) ?? true else {
+            scoringView.dragDidCancel()
+            lyricsView.finishDrag(at: currentProgress)
+            if scoringEnabled {
+                scoringView.progress = currentProgress
+            }
+            return false
+        }
+        scoringView.dragDidEnd(position: position)
+        lyricsView.finishDrag(at: position)
+        setProgress(progress: position)
+        delegate?.onKaraokeView?(view: self, didDragTo: position)
+        return true
+    }
+
+    /// 将当前评分配置和布局应用到现有评分器，保留歌词、播放进度和已有分数。
+    @objc public func refreshScoringConfiguration() {
+        layoutIfNeeded()
+        scoringView.refreshConfiguration()
+    }
+
     /// 设置自定义分数计算对象
     /// - Note: 如果不调用此方法，则内部使用默认计分规则
     /// - Parameter algorithm: 遵循`IScoreAlgorithm`协议实现的对象
@@ -286,8 +314,7 @@ extension KaraokeView: LyricsViewDelegate {
     
     func onLyricsView(view: LyricsView, didDragTo position: UInt) {
         Log.debug(text: "=== didDragTo \(position)", tag: "drag")
-        scoringView.dragDidEnd(position: position)
-        delegate?.onKaraokeView?(view: self, didDragTo: position)
+        seek(to: position)
     }
 }
 

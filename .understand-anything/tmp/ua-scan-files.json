@@ -1,0 +1,1554 @@
+{
+  "scriptCompleted": true,
+  "files": [
+    {
+      "path": "745012-new.xml",
+      "language": "xml",
+      "sizeLines": 977,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore.podspec",
+      "language": "podspec",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Al/Algorithm.c",
+      "language": "c",
+      "sizeLines": 100,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Al/Algorithm.h",
+      "language": "c",
+      "sizeLines": 18,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/DownloadedLyricsFile.swift",
+      "language": "swift",
+      "sizeLines": 29,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "language": "swift",
+      "sizeLines": 188,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/DownloaderManager.swift",
+      "language": "swift",
+      "sizeLines": 84,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift",
+      "language": "swift",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/Extentions.swift",
+      "language": "swift",
+      "sizeLines": 93,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/FileCache.swift",
+      "language": "swift",
+      "sizeLines": 142,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/LyricsArchiveContent.swift",
+      "language": "swift",
+      "sizeLines": 56,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/LyricsFileDownloader.swift",
+      "language": "swift",
+      "sizeLines": 415,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/LyricsFileDownloader+Info.swift",
+      "language": "swift",
+      "sizeLines": 15,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/LyricsFileDownloaderProtocol.swift",
+      "language": "swift",
+      "sizeLines": 97,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Events.swift",
+      "language": "swift",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/KaraokeView.swift",
+      "language": "swift",
+      "sizeLines": 334,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Lyrics/FirstToneHintView.swift",
+      "language": "swift",
+      "sizeLines": 118,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Lyrics/LyricCell.swift",
+      "language": "swift",
+      "sizeLines": 185,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Lyrics/LyricLabel.swift",
+      "language": "swift",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Lyrics/LyricMachine.swift",
+      "language": "swift",
+      "sizeLines": 179,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Lyrics/LyricMachine+Events.swift",
+      "language": "swift",
+      "sizeLines": 99,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Lyrics/LyricsView.swift",
+      "language": "swift",
+      "sizeLines": 300,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Model.swift",
+      "language": "swift",
+      "sizeLines": 158,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Other/DataStructs.swift",
+      "language": "swift",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Other/Extensions.swift",
+      "language": "swift",
+      "sizeLines": 116,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "language": "swift",
+      "sizeLines": 190,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "language": "swift",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Other/Log.swift",
+      "language": "swift",
+      "sizeLines": 118,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Other/Logger.swift",
+      "language": "swift",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "language": "swift",
+      "sizeLines": 178,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Other/Parser.swift",
+      "language": "swift",
+      "sizeLines": 89,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Other/PitchParser.swift",
+      "language": "swift",
+      "sizeLines": 71,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Other/ProgressChecker.swift",
+      "language": "swift",
+      "sizeLines": 112,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "language": "swift",
+      "sizeLines": 144,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Other/XmlParser.swift",
+      "language": "swift",
+      "sizeLines": 284,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Scoring/Other/ScoreAlgorithm.swift",
+      "language": "swift",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Scoring/Other/ToneCalculator.swift",
+      "language": "swift",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Scoring/Other/VoicePitchChanger.swift",
+      "language": "swift",
+      "sizeLines": 73,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Scoring/ScoringMachine/ScoringMachine.swift",
+      "language": "swift",
+      "sizeLines": 333,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Scoring/ScoringMachine/ScoringMachine+DataHandle.swift",
+      "language": "swift",
+      "sizeLines": 282,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Scoring/ScoringMachineEx/ScoringMachineEx.swift",
+      "language": "swift",
+      "sizeLines": 251,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Scoring/ScoringMachineEx/ScoringMachineEx+DataHandle.swift",
+      "language": "swift",
+      "sizeLines": 287,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol.swift",
+      "language": "swift",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol+Events.swift",
+      "language": "swift",
+      "sizeLines": 72,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol+Infos.swift",
+      "language": "swift",
+      "sizeLines": 65,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Scoring/View/ConsoleView.swift",
+      "language": "swift",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "language": "swift",
+      "sizeLines": 214,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift",
+      "language": "swift",
+      "sizeLines": 104,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "language": "swift",
+      "sizeLines": 223,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Scoring/View/ScoringView+Events.swift",
+      "language": "swift",
+      "sizeLines": 21,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/bg_scoring_left.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/Contents.json",
+      "language": "json",
+      "sizeLines": 6,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/icon_trangle.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/icon_vertical_line.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star1.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star2.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star3.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star4.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star5.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star6.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star7.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star8.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 23,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/147383.xml",
+      "language": "xml",
+      "sizeLines": 1106,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/153378.xml",
+      "language": "xml",
+      "sizeLines": 1601,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/3017502026609527683.krc",
+      "language": "krc",
+      "sizeLines": 66,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/3017502026609527683.pitch",
+      "language": "pitch",
+      "sizeLines": 2283,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/4875936889260991133.krc",
+      "language": "krc",
+      "sizeLines": 55,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/4875936889260991133.pitch",
+      "language": "pitch",
+      "sizeLines": 1474,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/5803512921786982975.krc",
+      "language": "krc",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/5803512921786982975.pitch",
+      "language": "pitch",
+      "sizeLines": 2213,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/660250.xml",
+      "language": "xml",
+      "sizeLines": 1329,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/7303315432472546953.krc",
+      "language": "krc",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/745012-new.xml",
+      "language": "xml",
+      "sizeLines": 977,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/745012-timeissue2.xml",
+      "language": "xml",
+      "sizeLines": 978,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/745012.xml",
+      "language": "xml",
+      "sizeLines": 977,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/810507-oneline.xml",
+      "language": "xml",
+      "sizeLines": 2,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/8141335308133421388.krc",
+      "language": "krc",
+      "sizeLines": 90,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/825003.xml",
+      "language": "xml",
+      "sizeLines": 785,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/872957.xml",
+      "language": "xml",
+      "sizeLines": 1309,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/900318.xml",
+      "language": "xml",
+      "sizeLines": 1354,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/CJ1420023417.xml",
+      "language": "xml",
+      "sizeLines": 1749,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/CJhd625070.lrc",
+      "language": "lrc",
+      "sizeLines": 34,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat.lrc",
+      "language": "lrc",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat2.lrc",
+      "language": "lrc",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat3.lrc",
+      "language": "lrc",
+      "sizeLines": 8,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat4.lrc",
+      "language": "lrc",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/houlai_bad1_50ms_pitch.txt",
+      "language": "txt",
+      "sizeLines": 3841,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/houlai_good1_50ms_pitch.txt",
+      "language": "txt",
+      "sizeLines": 4119,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/houlai_good2_50ms_pitch.txt",
+      "language": "txt",
+      "sizeLines": 3803,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/kj5396d18ebe5811ed9efdb2f16c44e48f.lrc",
+      "language": "lrc",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/krc-error-pattern.krc",
+      "language": "krc",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/lrc.lrc",
+      "language": "lrc",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/noWordInTone.xml",
+      "language": "xml",
+      "sizeLines": 1106,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/qilixiang_bad1_50ms_pitch.txt",
+      "language": "txt",
+      "sizeLines": 2787,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/qilixiang_good1_50ms_pitch.txt",
+      "language": "txt",
+      "sizeLines": 2248,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/qilixiang_good2_50ms_pitch.txt",
+      "language": "txt",
+      "sizeLines": 1148,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/qilixiang_good3_50ms_pitch.txt",
+      "language": "txt",
+      "sizeLines": 2869,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/qilixiang_good4_50ms_pitch.txt",
+      "language": "txt",
+      "sizeLines": 2796,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/readme.txt",
+      "language": "txt",
+      "sizeLines": 9,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/testissue60022.xml",
+      "language": "xml",
+      "sizeLines": 37,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/倒带.xml",
+      "language": "xml",
+      "sizeLines": 1294,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/十年.xml",
+      "language": "xml",
+      "sizeLines": 977,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/好久不见.xml",
+      "language": "xml",
+      "sizeLines": 842,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/容易受伤的女人.xml",
+      "language": "xml",
+      "sizeLines": 1273,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/日不落.xml",
+      "language": "xml",
+      "sizeLines": 1394,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/晴天.xml",
+      "language": "xml",
+      "sizeLines": 1601,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/海盗.xml",
+      "language": "xml",
+      "sizeLines": 1329,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/爱你.xml",
+      "language": "xml",
+      "sizeLines": 1662,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/痴心绝对.xml",
+      "language": "xml",
+      "sizeLines": 1397,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/稻香.xml",
+      "language": "xml",
+      "sizeLines": 1428,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/荷塘月色.xml",
+      "language": "xml",
+      "sizeLines": 1220,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/说爱你.xml",
+      "language": "xml",
+      "sizeLines": 1301,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/迷宫.xml",
+      "language": "xml",
+      "sizeLines": 897,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/遇见.xml",
+      "language": "xml",
+      "sizeLines": 772,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/魔鬼中的天使.xml",
+      "language": "xml",
+      "sizeLines": 1262,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/程紫薇-十年-稻香.txt",
+      "language": "txt",
+      "sizeLines": 28536,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "language": "swift",
+      "sizeLines": 158,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift",
+      "language": "swift",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "language": "swift",
+      "sizeLines": 135,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadForFakeUrl.swift",
+      "language": "swift",
+      "sizeLines": 106,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadLifecycle.swift",
+      "language": "swift",
+      "sizeLines": 126,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadMuti.swift",
+      "language": "swift",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadMutiThread.swift",
+      "language": "swift",
+      "sizeLines": 127,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadTemporaryFile.swift",
+      "language": "swift",
+      "sizeLines": 102,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestFileCache.swift",
+      "language": "swift",
+      "sizeLines": 101,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestLyricsArchiveContent.swift",
+      "language": "swift",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestLineScoreRecorder/TestLineScoreRecorder.swift",
+      "language": "swift",
+      "sizeLines": 102,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestLyricsView/TestKaraokeView.swift",
+      "language": "swift",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "language": "swift",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestParser/Extensions.swift",
+      "language": "swift",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestParser/TestLrcParser.swift",
+      "language": "swift",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "language": "swift",
+      "sizeLines": 371,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "language": "swift",
+      "sizeLines": 112,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestScoringMachine/LogFileReader.swift",
+      "language": "swift",
+      "sizeLines": 74,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "language": "swift",
+      "sizeLines": 172,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "language": "swift",
+      "sizeLines": 110,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "language": "swift",
+      "sizeLines": 141,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "language": "swift",
+      "sizeLines": 157,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "language": "swift",
+      "sizeLines": 189,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "language": "swift",
+      "sizeLines": 122,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo.xcodeproj/project.pbxproj",
+      "language": "pbxproj",
+      "sizeLines": 751,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+      "language": "xcworkspacedata",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo.xcodeproj/xcshareddata/xcschemes/Demo.xcscheme",
+      "language": "xcscheme",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo.xcworkspace/contents.xcworkspacedata",
+      "language": "xcworkspacedata",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/AppDelegate.swift",
+      "language": "swift",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/AccentColor.colorset/Contents.json",
+      "language": "json",
+      "sizeLines": 11,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/AppIcon.appiconset/Contents.json",
+      "language": "json",
+      "sizeLines": 62,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/backgroundImage.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 21,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/Contents.json",
+      "language": "json",
+      "sizeLines": 6,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/ktv_top_bgIcon.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/star1.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/star2.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/star3.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/star4.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/star5.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/star6.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/star7.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/star8.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/t1.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 21,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Base.lproj/LaunchScreen.storyboard",
+      "language": "storyboard",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Base.lproj/Main.storyboard",
+      "language": "storyboard",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Config.swift",
+      "language": "swift",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Demo-Bridging-Header.h",
+      "language": "c",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Info.plist",
+      "language": "xml",
+      "sizeLines": 31,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/localConfig.example.swift",
+      "language": "swift",
+      "sizeLines": 12,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Extensions.swift",
+      "language": "swift",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Log/Log.swift",
+      "language": "swift",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/AccessProvider.swift",
+      "language": "swift",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/LyricsCutter.swift",
+      "language": "swift",
+      "sizeLines": 136,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/MccManager.swift",
+      "language": "swift",
+      "sizeLines": 326,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "language": "swift",
+      "sizeLines": 384,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "language": "swift",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/SongSourceProvider.swift",
+      "language": "swift",
+      "sizeLines": 66,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TmeManager.swift",
+      "language": "swift",
+      "sizeLines": 452,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift",
+      "language": "swift",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEParser.swift",
+      "language": "swift",
+      "sizeLines": 124,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "language": "swift",
+      "sizeLines": 110,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "language": "swift",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEResponseTracker.swift",
+      "language": "swift",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "language": "swift",
+      "sizeLines": 189,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TmeSongCatalog.swift",
+      "language": "swift",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Resource/105780.xml",
+      "language": "xml",
+      "sizeLines": 900,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Resource/123602.xml",
+      "language": "xml",
+      "sizeLines": 1325,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Resource/146807.xml",
+      "language": "xml",
+      "sizeLines": 961,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Resource/235653.xml",
+      "language": "xml",
+      "sizeLines": 1119,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Resource/745012.xml",
+      "language": "xml",
+      "sizeLines": 978,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Resource/lrc.lrc",
+      "language": "lrc",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/SceneDelegate.swift",
+      "language": "swift",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/AudienceVC.swift",
+      "language": "swift",
+      "sizeLines": 205,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/AVPlayerTestVC.swift",
+      "language": "swift",
+      "sizeLines": 73,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/CheckLyric/CheckLyricVC.swift",
+      "language": "swift",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/CheckLyric/SelectedLyricVC.swift",
+      "language": "swift",
+      "sizeLines": 145,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/DownloadVC.swift",
+      "language": "swift",
+      "sizeLines": 99,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/EmitterVC.swift",
+      "language": "swift",
+      "sizeLines": 132,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/FirstToneHintViewTestVC.swift",
+      "language": "swift",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/GCDTimer.swift",
+      "language": "swift",
+      "sizeLines": 114,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/HostVC.swift",
+      "language": "swift",
+      "sizeLines": 319,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/IncentiveVC.swift",
+      "language": "swift",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/LyricLabelVC.swift",
+      "language": "swift",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/LyricsTestVC.swift",
+      "language": "swift",
+      "sizeLines": 261,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "language": "swift",
+      "sizeLines": 271,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "language": "swift",
+      "sizeLines": 229,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "language": "swift",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "language": "swift",
+      "sizeLines": 327,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/MainVCEx/MainTestVCEx+Debug.swift",
+      "language": "swift",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/MiniSizeVC.swift",
+      "language": "swift",
+      "sizeLines": 568,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/NoLyricsTestVC.swift",
+      "language": "swift",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/OCVC.h",
+      "language": "c",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/OCVC.m",
+      "language": "m",
+      "sizeLines": 75,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "language": "swift",
+      "sizeLines": 446,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift",
+      "language": "swift",
+      "sizeLines": 149,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/ProfileVC.swift",
+      "language": "swift",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/QiangChangVC.swift",
+      "language": "swift",
+      "sizeLines": 559,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/ScoreAniVC.swift",
+      "language": "swift",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/SearchVC.swift",
+      "language": "swift",
+      "sizeLines": 106,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/SongListVC.swift",
+      "language": "swift",
+      "sizeLines": 66,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/ViewTestVC.swift",
+      "language": "swift",
+      "sizeLines": 208,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/View/DownloadView.swift",
+      "language": "swift",
+      "sizeLines": 175,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/View/KTVView.swift",
+      "language": "swift",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/View/LyricsFileCheckView.swift",
+      "language": "swift",
+      "sizeLines": 185,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/View/MainView.swift",
+      "language": "swift",
+      "sizeLines": 247,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/ViewController.swift",
+      "language": "swift",
+      "sizeLines": 194,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Podfile",
+      "language": "unknown",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/TME_SCORING.md",
+      "language": "markdown",
+      "sizeLines": 54,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-10-download-temp-file-safety.md",
+      "language": "markdown",
+      "sizeLines": 495,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-15-zip-single-entry-extraction.md",
+      "language": "markdown",
+      "sizeLines": 139,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-23-iphone-online-karaoke.md",
+      "language": "markdown",
+      "sizeLines": 789,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-24-restore-legacy-demo.md",
+      "language": "markdown",
+      "sizeLines": 117,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-28-local-mcc-config.md",
+      "language": "markdown",
+      "sizeLines": 91,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-29-tme-response-parser.md",
+      "language": "markdown",
+      "sizeLines": 586,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-29-tme-tone-data.md",
+      "language": "markdown",
+      "sizeLines": 109,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-30-tme-demo-scoring.md",
+      "language": "markdown",
+      "sizeLines": 99,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-30-tme-microphone-permission.md",
+      "language": "markdown",
+      "sizeLines": 176,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-10-download-temp-file-safety-design.md",
+      "language": "markdown",
+      "sizeLines": 84,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-23-iphone-online-karaoke-design.md",
+      "language": "markdown",
+      "sizeLines": 147,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-24-restore-legacy-demo-design.md",
+      "language": "markdown",
+      "sizeLines": 28,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-28-local-mcc-config-design.md",
+      "language": "markdown",
+      "sizeLines": 30,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-29-tme-response-parser-design.md",
+      "language": "markdown",
+      "sizeLines": 50,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-29-tme-tone-data-design.md",
+      "language": "markdown",
+      "sizeLines": 25,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-30-tme-demo-scoring-design.md",
+      "language": "markdown",
+      "sizeLines": 41,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-30-tme-microphone-permission-design.md",
+      "language": "markdown",
+      "sizeLines": 21,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 560,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scripts/tests/DownloaderManagerBehavior.swift",
+      "language": "swift",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "language": "swift",
+      "sizeLines": 271,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/tests/internal_scoring_rtc_token.sh",
+      "language": "shell",
+      "sizeLines": 15,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/tests/local_mcc_config.sh",
+      "language": "shell",
+      "sizeLines": 25,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/tests/tme_sdk_flow.sh",
+      "language": "shell",
+      "sizeLines": 43,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/tests/TMEMicrophonePermissionGateTests.swift",
+      "language": "swift",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/tests/TMEParserTests.swift",
+      "language": "swift",
+      "sizeLines": 145,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/tests/TMEPlaybackGateTests.swift",
+      "language": "swift",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/tests/TMEResponseTrackerTests.swift",
+      "language": "swift",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/tests/TMEScoringPreparationTests.swift",
+      "language": "swift",
+      "sizeLines": 276,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/tests/TmeSongCatalogTests.swift",
+      "language": "swift",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    }
+  ],
+  "totalFiles": 253,
+  "filteredByIgnore": 2,
+  "estimatedComplexity": "large",
+  "stats": {
+    "filesScanned": 253,
+    "byCategory": {
+      "config": 61,
+      "code": 160,
+      "docs": 29,
+      "script": 3
+    },
+    "byLanguage": {
+      "xml": 35,
+      "podspec": 1,
+      "c": 4,
+      "swift": 130,
+      "json": 26,
+      "krc": 6,
+      "pitch": 3,
+      "lrc": 8,
+      "txt": 10,
+      "pbxproj": 1,
+      "xcworkspacedata": 2,
+      "xcscheme": 1,
+      "storyboard": 2,
+      "m": 1,
+      "unknown": 1,
+      "markdown": 19,
+      "shell": 3
+    }
+  }
+}

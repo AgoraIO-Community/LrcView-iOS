@@ -1,0 +1,557 @@
+{
+  "nodes": [
+    {
+      "id": "file:AgoraLyricsScore/Tests/Resource/kj5396d18ebe5811ed9efdb2f16c44e48f.lrc",
+      "type": "file",
+      "name": "kj5396d18ebe5811ed9efdb2f16c44e48f.lrc",
+      "filePath": "AgoraLyricsScore/Tests/Resource/kj5396d18ebe5811ed9efdb2f16c44e48f.lrc",
+      "summary": "普通 LRC 时间行样本，验证歌词格式识别和逐行显示，素材自身不携带音高。",
+      "tags": [
+        "测试样本",
+        "lrc",
+        "时间戳"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/Resource/krc-error-pattern.krc",
+      "type": "file",
+      "name": "krc-error-pattern.krc",
+      "filePath": "AgoraLyricsScore/Tests/Resource/krc-error-pattern.krc",
+      "summary": "历史异常 KRC 单行模式，验证解析不会崩溃并返回空歌词列表。",
+      "tags": [
+        "测试样本",
+        "krc",
+        "解析回归"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/Resource/lrc.lrc",
+      "type": "file",
+      "name": "lrc.lrc",
+      "filePath": "AgoraLyricsScore/Tests/Resource/lrc.lrc",
+      "summary": "普通 LRC 时间行样本，验证歌词格式识别和逐行显示，素材自身不携带音高。",
+      "tags": [
+        "测试样本",
+        "lrc",
+        "时间戳"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "document:AgoraLyricsScore/Tests/Resource/readme.txt",
+      "type": "document",
+      "name": "readme.txt",
+      "filePath": "AgoraLyricsScore/Tests/Resource/readme.txt",
+      "summary": "说明歌词测试样本的正常格式、零音高和明显时间错误案例，对应解析回归素材。",
+      "tags": [
+        "文档",
+        "测试样本",
+        "格式说明"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/testissue60022.xml",
+      "type": "config",
+      "name": "testissue60022.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/testissue60022.xml",
+      "summary": "歌曲“晴天”的 XML 歌词和音高测试素材，包含句子、音符时间与文字；覆盖历史长进度与计分回归场景。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "document:AgoraLyricsScore/Tests/Resource/TestLogFile/程紫薇-十年-稻香.txt",
+      "type": "document",
+      "name": "程紫薇-十年-稻香.txt",
+      "filePath": "AgoraLyricsScore/Tests/Resource/TestLogFile/程紫薇-十年-稻香.txt",
+      "summary": "实际卡拉 OK 调试日志，含两首歌的歌词加载、进度和本地音高事件，用于离线重放历史打分流程。",
+      "tags": [
+        "测试样本",
+        "调试日志",
+        "打分重放"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "type": "file",
+      "name": "TestDownload.swift",
+      "filePath": "AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "summary": "验证歌词 ZIP/XML 与 LRC 下载、进度、缓存命中、重复请求及清理后重新下载；这些用例依赖真实测试服务。",
+      "tags": [
+        "测试",
+        "回归",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift:TestDownload",
+      "type": "class",
+      "name": "TestDownload",
+      "filePath": "AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "lineRange": [
+        11,
+        158
+      ],
+      "summary": "TestDownload 组织验证歌词 ZIP/XML 与 LRC 下载、进度、缓存命中、重复请求及清理后重新下载；这些用例依赖真实测试服务。",
+      "tags": [
+        "测试",
+        "测试组织",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift:testNormalXMLSucess",
+      "type": "function",
+      "name": "testNormalXMLSucess",
+      "filePath": "AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "lineRange": [
+        45,
+        59
+      ],
+      "summary": "下载 ZIP/XML 并再次请求，分别检查网络完成、进度与缓存命中。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift:testNormalLRCSucess",
+      "type": "function",
+      "name": "testNormalLRCSucess",
+      "filePath": "AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "lineRange": [
+        61,
+        76
+      ],
+      "summary": "下载普通 LRC 并再次请求，验证进度、字节数和本地缓存路径。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift:testUrlRepeatFail",
+      "type": "function",
+      "name": "testUrlRepeatFail",
+      "filePath": "AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "lineRange": [
+        78,
+        89
+      ],
+      "summary": "同时提交相同 URL，验证正在下载的重复请求被拒绝。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift:testSame",
+      "type": "function",
+      "name": "testSame",
+      "filePath": "AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "lineRange": [
+        93,
+        108
+      ],
+      "summary": "成功下载、清空缓存后再次下载相同 URL，验证状态释放。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift:onLyricsFileDownloadCompleted",
+      "type": "function",
+      "name": "onLyricsFileDownloadCompleted",
+      "filePath": "AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "lineRange": [
+        119,
+        157
+      ],
+      "summary": "按当前用例检查下载数据、缓存或错误并满足异步测试期望。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift",
+      "type": "file",
+      "name": "TestDownloadCancle.swift",
+      "filePath": "AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift",
+      "summary": "启动多文件网络下载并取消指定请求，检查回调数及缓存文件数，覆盖取消行为。",
+      "tags": [
+        "测试",
+        "回归",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift:TestDownloadCancle",
+      "type": "class",
+      "name": "TestDownloadCancle",
+      "filePath": "AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift",
+      "lineRange": [
+        11,
+        70
+      ],
+      "summary": "TestDownloadCancle 组织启动多文件网络下载并取消指定请求，检查回调数及缓存文件数，覆盖取消行为。",
+      "tags": [
+        "测试",
+        "测试组织",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift:testExample",
+      "type": "function",
+      "name": "testExample",
+      "filePath": "AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift",
+      "lineRange": [
+        37,
+        56
+      ],
+      "summary": "执行文件所属回归场景，通过期望和委托核对完成行为。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "type": "file",
+      "name": "TestDownloadFile.swift",
+      "filePath": "AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "summary": "验证歌词下载缓存数量上限、已有文件命中及缓存年龄配置的行为，使用网络服务和委托回调。",
+      "tags": [
+        "测试",
+        "回归",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift:TestDownloadFile",
+      "type": "class",
+      "name": "TestDownloadFile",
+      "filePath": "AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "lineRange": [
+        11,
+        135
+      ],
+      "summary": "TestDownloadFile 组织验证歌词下载缓存数量上限、已有文件命中及缓存年龄配置的行为，使用网络服务和委托回调。",
+      "tags": [
+        "测试",
+        "测试组织",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift:testMaxFile",
+      "type": "function",
+      "name": "testMaxFile",
+      "filePath": "AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "lineRange": [
+        36,
+        70
+      ],
+      "summary": "验证超出缓存数量上限时按旧文件顺序删除，且重复命中不增加条目。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift:testMaxAge",
+      "type": "function",
+      "name": "testMaxAge",
+      "filePath": "AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "lineRange": [
+        72,
+        90
+      ],
+      "summary": "配置缓存年龄并重复下载，验证对应进度和完成回调。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift:onLyricsFileDownloadCompleted",
+      "type": "function",
+      "name": "onLyricsFileDownloadCompleted",
+      "filePath": "AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "lineRange": [
+        98,
+        127
+      ],
+      "summary": "按当前用例检查下载数据、缓存或错误并满足异步测试期望。",
+      "tags": [
+        "测试",
+        "行为校验",
+        "swift"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "target": "class:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift:TestDownload",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift:testNormalXMLSucess",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift:testNormalLRCSucess",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift:testUrlRepeatFail",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift:testSame",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift:onLyricsFileDownloadCompleted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/LyricsFileDownloader.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/LyricsFileDownloader.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/FileCache.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/FileCache.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift",
+      "target": "class:AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift:TestDownloadCancle",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift:testExample",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/LyricsFileDownloader.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/LyricsFileDownloader.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/FileCache.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/FileCache.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "target": "class:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift:TestDownloadFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift:testMaxFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift:testMaxAge",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift:onLyricsFileDownloadCompleted",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/LyricsFileDownloader.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/LyricsFileDownloader.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/FileCache.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/FileCache.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

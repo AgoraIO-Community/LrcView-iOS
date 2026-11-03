@@ -1,0 +1,421 @@
+{
+  "nodes": [
+    {
+      "id": "config:AgoraLyricsScore/Resources/Media.xcassets/bg_scoring_left.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "AgoraLyricsScore/Resources/Media.xcassets/bg_scoring_left.imageset/Contents.json",
+      "summary": "配置 bg_scoring_left.imageset 图像资源的文件名、设备类型和分辨率槽位，供音准视图绘制。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "音准视图"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Resources/Media.xcassets/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "AgoraLyricsScore/Resources/Media.xcassets/Contents.json",
+      "summary": "库内图像资源目录的 Xcode 元数据。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "音准视图"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Resources/Media.xcassets/icon_trangle.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "AgoraLyricsScore/Resources/Media.xcassets/icon_trangle.imageset/Contents.json",
+      "summary": "配置 icon_trangle.imageset 图像资源的文件名、设备类型和分辨率槽位，供音准视图绘制。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "音准视图"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Resources/Media.xcassets/icon_vertical_line.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "AgoraLyricsScore/Resources/Media.xcassets/icon_vertical_line.imageset/Contents.json",
+      "summary": "配置 icon_vertical_line.imageset 图像资源的文件名、设备类型和分辨率槽位，供音准视图绘制。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "音准视图"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Resources/Media.xcassets/star1.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "AgoraLyricsScore/Resources/Media.xcassets/star1.imageset/Contents.json",
+      "summary": "配置 star1.imageset 图像资源的文件名、设备类型和分辨率槽位，供音准视图绘制。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "音准视图"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Resources/Media.xcassets/star2.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "AgoraLyricsScore/Resources/Media.xcassets/star2.imageset/Contents.json",
+      "summary": "配置 star2.imageset 图像资源的文件名、设备类型和分辨率槽位，供音准视图绘制。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "音准视图"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Resources/Media.xcassets/star3.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "AgoraLyricsScore/Resources/Media.xcassets/star3.imageset/Contents.json",
+      "summary": "配置 star3.imageset 图像资源的文件名、设备类型和分辨率槽位，供音准视图绘制。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "音准视图"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Resources/Media.xcassets/star4.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "AgoraLyricsScore/Resources/Media.xcassets/star4.imageset/Contents.json",
+      "summary": "配置 star4.imageset 图像资源的文件名、设备类型和分辨率槽位，供音准视图绘制。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "音准视图"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Resources/Media.xcassets/star5.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "AgoraLyricsScore/Resources/Media.xcassets/star5.imageset/Contents.json",
+      "summary": "配置 star5.imageset 图像资源的文件名、设备类型和分辨率槽位，供音准视图绘制。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "音准视图"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Resources/Media.xcassets/star6.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "AgoraLyricsScore/Resources/Media.xcassets/star6.imageset/Contents.json",
+      "summary": "配置 star6.imageset 图像资源的文件名、设备类型和分辨率槽位，供音准视图绘制。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "音准视图"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Resources/Media.xcassets/star7.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "AgoraLyricsScore/Resources/Media.xcassets/star7.imageset/Contents.json",
+      "summary": "配置 star7.imageset 图像资源的文件名、设备类型和分辨率槽位，供音准视图绘制。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "音准视图"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Resources/Media.xcassets/star8.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "AgoraLyricsScore/Resources/Media.xcassets/star8.imageset/Contents.json",
+      "summary": "配置 star8.imageset 图像资源的文件名、设备类型和分辨率槽位，供音准视图绘制。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "音准视图"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/Resource/3017502026609527683.krc",
+      "type": "file",
+      "name": "3017502026609527683.krc",
+      "filePath": "AgoraLyricsScore/Tests/Resource/3017502026609527683.krc",
+      "summary": "KRC 歌词文本样本，包含歌曲元数据、句起点和逐词偏移时长，用于格式识别、版权行过滤及配套音高合并回归。",
+      "tags": [
+        "测试样本",
+        "krc",
+        "解析回归"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/Resource/3017502026609527683.pitch",
+      "type": "file",
+      "name": "3017502026609527683.pitch",
+      "filePath": "AgoraLyricsScore/Tests/Resource/3017502026609527683.pitch",
+      "summary": "KRC 配套音高 JSON，pitchDatas 保存 pitch、startTime 与 duration，供统一解析器合并成可计分歌词模型。",
+      "tags": [
+        "测试样本",
+        "音高数据",
+        "krc合并"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/Resource/4875936889260991133.krc",
+      "type": "file",
+      "name": "4875936889260991133.krc",
+      "filePath": "AgoraLyricsScore/Tests/Resource/4875936889260991133.krc",
+      "summary": "KRC 歌词文本样本，包含歌曲元数据、句起点和逐词偏移时长，用于格式识别、版权行过滤及配套音高合并回归。",
+      "tags": [
+        "测试样本",
+        "krc",
+        "解析回归"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/Resource/4875936889260991133.pitch",
+      "type": "file",
+      "name": "4875936889260991133.pitch",
+      "filePath": "AgoraLyricsScore/Tests/Resource/4875936889260991133.pitch",
+      "summary": "KRC 配套音高 JSON，pitchDatas 保存 pitch、startTime 与 duration，供统一解析器合并成可计分歌词模型。",
+      "tags": [
+        "测试样本",
+        "音高数据",
+        "krc合并"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/Resource/5803512921786982975.krc",
+      "type": "file",
+      "name": "5803512921786982975.krc",
+      "filePath": "AgoraLyricsScore/Tests/Resource/5803512921786982975.krc",
+      "summary": "KRC 歌词文本样本，包含歌曲元数据、句起点和逐词偏移时长，用于格式识别、版权行过滤及配套音高合并回归。",
+      "tags": [
+        "测试样本",
+        "krc",
+        "解析回归"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/Resource/5803512921786982975.pitch",
+      "type": "file",
+      "name": "5803512921786982975.pitch",
+      "filePath": "AgoraLyricsScore/Tests/Resource/5803512921786982975.pitch",
+      "summary": "KRC 配套音高 JSON，pitchDatas 保存 pitch、startTime 与 duration，供统一解析器合并成可计分歌词模型。",
+      "tags": [
+        "测试样本",
+        "音高数据",
+        "krc合并"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/Resource/7303315432472546953.krc",
+      "type": "file",
+      "name": "7303315432472546953.krc",
+      "filePath": "AgoraLyricsScore/Tests/Resource/7303315432472546953.krc",
+      "summary": "KRC 歌词文本样本，包含歌曲元数据、句起点和逐词偏移时长，用于格式识别、版权行过滤及配套音高合并回归。",
+      "tags": [
+        "测试样本",
+        "krc",
+        "解析回归"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/Resource/8141335308133421388.krc",
+      "type": "file",
+      "name": "8141335308133421388.krc",
+      "filePath": "AgoraLyricsScore/Tests/Resource/8141335308133421388.krc",
+      "summary": "KRC 歌词文本样本，包含歌曲元数据、句起点和逐词偏移时长，用于格式识别、版权行过滤及配套音高合并回归。",
+      "tags": [
+        "测试样本",
+        "krc",
+        "解析回归"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/Resource/CJhd625070.lrc",
+      "type": "file",
+      "name": "CJhd625070.lrc",
+      "filePath": "AgoraLyricsScore/Tests/Resource/CJhd625070.lrc",
+      "summary": "普通 LRC 时间行样本，验证歌词格式识别和逐行显示，素材自身不携带音高。",
+      "tags": [
+        "测试样本",
+        "lrc",
+        "时间戳"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/Resource/EnhancedLRCformat.lrc",
+      "type": "file",
+      "name": "EnhancedLRCformat.lrc",
+      "filePath": "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat.lrc",
+      "summary": "增强 LRC 逐词时间戳样本，验证行时间、词段时长和行间边界，素材自身不携带音高。",
+      "tags": [
+        "测试样本",
+        "lrc",
+        "时间戳"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/Resource/EnhancedLRCformat2.lrc",
+      "type": "file",
+      "name": "EnhancedLRCformat2.lrc",
+      "filePath": "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat2.lrc",
+      "summary": "增强 LRC 逐词时间戳样本，验证行时间、词段时长和行间边界，素材自身不携带音高。",
+      "tags": [
+        "测试样本",
+        "lrc",
+        "时间戳"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/Resource/EnhancedLRCformat3.lrc",
+      "type": "file",
+      "name": "EnhancedLRCformat3.lrc",
+      "filePath": "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat3.lrc",
+      "summary": "增强 LRC 逐词时间戳样本，验证行时间、词段时长和行间边界，素材自身不携带音高。",
+      "tags": [
+        "测试样本",
+        "lrc",
+        "时间戳"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/Resource/EnhancedLRCformat4.lrc",
+      "type": "file",
+      "name": "EnhancedLRCformat4.lrc",
+      "filePath": "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat4.lrc",
+      "summary": "增强 LRC 逐词时间戳样本，验证行时间、词段时长和行间边界，素材自身不携带音高。",
+      "tags": [
+        "测试样本",
+        "lrc",
+        "时间戳"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    }
+  ],
+  "edges": [
+    {
+      "source": "config:AgoraLyricsScore/Resources/Media.xcassets/bg_scoring_left.imageset/Contents.json",
+      "target": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:AgoraLyricsScore/Resources/Media.xcassets/icon_trangle.imageset/Contents.json",
+      "target": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:AgoraLyricsScore/Resources/Media.xcassets/icon_vertical_line.imageset/Contents.json",
+      "target": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:AgoraLyricsScore/Resources/Media.xcassets/star1.imageset/Contents.json",
+      "target": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:AgoraLyricsScore/Resources/Media.xcassets/star2.imageset/Contents.json",
+      "target": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:AgoraLyricsScore/Resources/Media.xcassets/star3.imageset/Contents.json",
+      "target": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:AgoraLyricsScore/Resources/Media.xcassets/star4.imageset/Contents.json",
+      "target": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:AgoraLyricsScore/Resources/Media.xcassets/star5.imageset/Contents.json",
+      "target": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:AgoraLyricsScore/Resources/Media.xcassets/star6.imageset/Contents.json",
+      "target": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:AgoraLyricsScore/Resources/Media.xcassets/star7.imageset/Contents.json",
+      "target": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "config:AgoraLyricsScore/Resources/Media.xcassets/star8.imageset/Contents.json",
+      "target": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "projectRoot": "/Users/weihognqin/Documents/work/KLyrics/LrcView-iOS",
+  "batchFiles": [
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/147383.xml",
+      "language": "xml",
+      "sizeLines": 1106,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/153378.xml",
+      "language": "xml",
+      "sizeLines": 1601,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/660250.xml",
+      "language": "xml",
+      "sizeLines": 1329,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/745012-new.xml",
+      "language": "xml",
+      "sizeLines": 977,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/745012-timeissue2.xml",
+      "language": "xml",
+      "sizeLines": 978,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/745012.xml",
+      "language": "xml",
+      "sizeLines": 977,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/810507-oneline.xml",
+      "language": "xml",
+      "sizeLines": 2,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/825003.xml",
+      "language": "xml",
+      "sizeLines": 785,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/872957.xml",
+      "language": "xml",
+      "sizeLines": 1309,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/900318.xml",
+      "language": "xml",
+      "sizeLines": 1354,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/CJ1420023417.xml",
+      "language": "xml",
+      "sizeLines": 1749,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/houlai_bad1_50ms_pitch.txt",
+      "language": "txt",
+      "sizeLines": 3841,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/houlai_good1_50ms_pitch.txt",
+      "language": "txt",
+      "sizeLines": 4119,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/houlai_good2_50ms_pitch.txt",
+      "language": "txt",
+      "sizeLines": 3803,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/noWordInTone.xml",
+      "language": "xml",
+      "sizeLines": 1106,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/qilixiang_bad1_50ms_pitch.txt",
+      "language": "txt",
+      "sizeLines": 2787,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/qilixiang_good1_50ms_pitch.txt",
+      "language": "txt",
+      "sizeLines": 2248,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/qilixiang_good2_50ms_pitch.txt",
+      "language": "txt",
+      "sizeLines": 1148,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/qilixiang_good3_50ms_pitch.txt",
+      "language": "txt",
+      "sizeLines": 2869,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/qilixiang_good4_50ms_pitch.txt",
+      "language": "txt",
+      "sizeLines": 2796,
+      "fileCategory": "docs"
+    }
+  ],
+  "batchImportData": {
+    "AgoraLyricsScore/Tests/Resource/147383.xml": [],
+    "AgoraLyricsScore/Tests/Resource/153378.xml": [],
+    "AgoraLyricsScore/Tests/Resource/660250.xml": [],
+    "AgoraLyricsScore/Tests/Resource/745012-new.xml": [],
+    "AgoraLyricsScore/Tests/Resource/745012-timeissue2.xml": [],
+    "AgoraLyricsScore/Tests/Resource/745012.xml": [],
+    "AgoraLyricsScore/Tests/Resource/810507-oneline.xml": [],
+    "AgoraLyricsScore/Tests/Resource/825003.xml": [],
+    "AgoraLyricsScore/Tests/Resource/872957.xml": [],
+    "AgoraLyricsScore/Tests/Resource/900318.xml": [],
+    "AgoraLyricsScore/Tests/Resource/CJ1420023417.xml": [],
+    "AgoraLyricsScore/Tests/Resource/houlai_bad1_50ms_pitch.txt": [],
+    "AgoraLyricsScore/Tests/Resource/houlai_good1_50ms_pitch.txt": [],
+    "AgoraLyricsScore/Tests/Resource/houlai_good2_50ms_pitch.txt": [],
+    "AgoraLyricsScore/Tests/Resource/noWordInTone.xml": [],
+    "AgoraLyricsScore/Tests/Resource/qilixiang_bad1_50ms_pitch.txt": [],
+    "AgoraLyricsScore/Tests/Resource/qilixiang_good1_50ms_pitch.txt": [],
+    "AgoraLyricsScore/Tests/Resource/qilixiang_good2_50ms_pitch.txt": [],
+    "AgoraLyricsScore/Tests/Resource/qilixiang_good3_50ms_pitch.txt": [],
+    "AgoraLyricsScore/Tests/Resource/qilixiang_good4_50ms_pitch.txt": []
+  },
+  "neighborMap": {}
+}

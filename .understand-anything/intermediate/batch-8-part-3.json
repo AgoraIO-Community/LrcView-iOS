@@ -1,0 +1,810 @@
+{
+  "nodes": [
+    {
+      "id": "file:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol.swift",
+      "type": "file",
+      "name": "ScoringMachineProtocol.swift",
+      "filePath": "AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol.swift",
+      "summary": "统一内部与外部评分引擎接口、布局参数、进度/音高输入和重置，同时声明绘图、游标及句末结果委托。",
+      "tags": [
+        "计分协议",
+        "引擎接口",
+        "界面回调"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol.swift:ScoringMachineProtocol",
+      "type": "class",
+      "name": "ScoringMachineProtocol",
+      "filePath": "AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol.swift",
+      "lineRange": [
+        10,
+        38
+      ],
+      "summary": "由内部 Hz 评分和外部归一化音高显示共同实现的接口。",
+      "tags": [
+        "计分协议",
+        "引擎接口",
+        "类型定义"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol.swift:ScoringMachineDelegate",
+      "type": "class",
+      "name": "ScoringMachineDelegate",
+      "filePath": "AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol.swift",
+      "lineRange": [
+        40,
+        61
+      ],
+      "summary": "提供画布尺寸并接收参考线、游标和句末评分事件的协议。",
+      "tags": [
+        "计分协议",
+        "引擎接口",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol+Infos.swift",
+      "type": "file",
+      "name": "ScoringMachineProtocol+Infos.swift",
+      "filePath": "AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol+Infos.swift",
+      "summary": "定义引擎内部的标准音符时间与绘图时间、参考音高以及绘图矩形和调试信息，在计算与 UIKit 之间传递。",
+      "tags": [
+        "计分模型",
+        "绘图数据",
+        "毫秒"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol+Infos.swift:ScoringMachineInfo",
+      "type": "class",
+      "name": "ScoringMachineInfo",
+      "filePath": "AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol+Infos.swift",
+      "lineRange": [
+        10,
+        52
+      ],
+      "summary": "保存参考音符与绘制片段的不同起止时间，支持构造 LyricToneModel。",
+      "tags": [
+        "计分模型",
+        "绘图数据",
+        "类型定义"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Scoring/View/ConsoleView.swift",
+      "type": "file",
+      "name": "ConsoleView.swift",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ConsoleView.swift",
+      "summary": "用于开发调试的半透明多行文本面板，显示实时音高、进度或歌词状态，不参与计分运算。",
+      "tags": [
+        "调试界面",
+        "文本显示",
+        "开发工具"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Scoring/View/ConsoleView.swift:ConsoleView",
+      "type": "class",
+      "name": "ConsoleView",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ConsoleView.swift",
+      "lineRange": [
+        11,
+        36
+      ],
+      "summary": "简单调试 UILabel 容器，供歌词和评分视图显示诊断文本。",
+      "tags": [
+        "调试界面",
+        "文本显示",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "type": "file",
+      "name": "LocalPitchView.swift",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "summary": "渲染实时人声音高游标、垂直参考线和命中粒子效果，依据评分结果启停动画，使用组件资源包或自定义图片。",
+      "tags": [
+        "音高游标",
+        "粒子动画",
+        "资源加载"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift:LocalPitchView",
+      "type": "class",
+      "name": "LocalPitchView",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "lineRange": [
+        10,
+        108
+      ],
+      "summary": "将实时音高 Y 值映射到三角游标和粒子发射位置的视图。",
+      "tags": [
+        "音高游标",
+        "粒子动画",
+        "类型定义"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift:Emitter",
+      "type": "class",
+      "name": "Emitter",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "lineRange": [
+        110,
+        214
+      ],
+      "summary": "管理 CAEmitterLayer 及粒子资源、启停与周期重建的动画辅助对象。",
+      "tags": [
+        "音高游标",
+        "粒子动画",
+        "类型定义"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift:LocalPitchView.setupUI",
+      "type": "function",
+      "name": "LocalPitchView.setupUI",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "lineRange": [
+        45,
+        74
+      ],
+      "summary": "加载评分背景与游标图片，创建约束并附加粒子层。",
+      "tags": [
+        "音高游标",
+        "粒子动画",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift:LocalPitchView.setIndicatedViewY",
+      "type": "function",
+      "name": "LocalPitchView.setIndicatedViewY",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "lineRange": [
+        83,
+        92
+      ],
+      "summary": "按上下移动方向设置动画时长，更新游标约束和粒子发射点。",
+      "tags": [
+        "音高游标",
+        "粒子动画",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift:Emitter.updateLayer",
+      "type": "function",
+      "name": "Emitter.updateLayer",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "lineRange": [
+        138,
+        155
+      ],
+      "summary": "替换粒子层，保留发射点并以默认或自定义图片创建粒子单元。",
+      "tags": [
+        "音高游标",
+        "粒子动画",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift:Emitter.createEmitterCell",
+      "type": "function",
+      "name": "Emitter.createEmitterCell",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "lineRange": [
+        185,
+        213
+      ],
+      "summary": "配置粒子的速度、尺寸、角度、寿命、透明度及图片内容。",
+      "tags": [
+        "音高游标",
+        "粒子动画",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift",
+      "type": "file",
+      "name": "ScoringCanvasView.swift",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift",
+      "summary": "绘制参考音高短棒、命中高亮和谱线背景，由评分引擎提供矩形列表；重置时清空绘图数据。",
+      "tags": [
+        "音准画布",
+        "参考线",
+        "命中高亮"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift:ScoringCanvasView",
+      "type": "class",
+      "name": "ScoringCanvasView",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift",
+      "lineRange": [
+        10,
+        53
+      ],
+      "summary": "按引擎绘图数据绘制音准标准线与命中区域的 UIKit 画布。",
+      "tags": [
+        "音准画布",
+        "参考线",
+        "类型定义"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift:ScoringCanvasView.drawStaff",
+      "type": "function",
+      "name": "ScoringCanvasView.drawStaff",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift",
+      "lineRange": [
+        58,
+        71
+      ],
+      "summary": "绘制弱透明度的谱线背景。",
+      "tags": [
+        "音准画布",
+        "参考线",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift:ScoringCanvasView.drawInfosStandrad",
+      "type": "function",
+      "name": "ScoringCanvasView.drawInfosStandrad",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift",
+      "lineRange": [
+        92,
+        99
+      ],
+      "summary": "以当前颜色绘制音高短棒圆角矩形。",
+      "tags": [
+        "音准画布",
+        "参考线",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift:ScoringCanvasView.drawInfosHighlight",
+      "type": "function",
+      "name": "ScoringCanvasView.drawInfosHighlight",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift",
+      "lineRange": [
+        81,
+        90
+      ],
+      "summary": "保留的渐变高亮绘制辅助方法，为每个音符添加渐变层。",
+      "tags": [
+        "音准画布",
+        "参考线",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "type": "file",
+      "name": "ScoringView.swift",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "summary": "公共音准视图根据 usingInternalScoring 选择 ScoringMachine 或 ScoringMachineEx，配置引擎参数、展示参考线与游标，并向 KaraokeView 转发句末结果。",
+      "tags": [
+        "计分界面",
+        "引擎选择",
+        "结果转发"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView",
+      "type": "class",
+      "name": "ScoringView",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "lineRange": [
+        10,
+        183
+      ],
+      "summary": "组合音准画布与本地游标，承接实时音高和毫秒进度并连接评分引擎。",
+      "tags": [
+        "计分界面",
+        "引擎选择",
+        "类型定义"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.setLyricData",
+      "type": "function",
+      "name": "ScoringView.setLyricData",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "lineRange": [
+        76,
+        99
+      ],
+      "summary": "TME 内部计分选择 ScoringMachine，外部分支选择 ScoringMachineEx，配置参数与委托后提交模型。",
+      "tags": [
+        "计分界面",
+        "引擎选择",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.setupUI",
+      "type": "function",
+      "name": "ScoringView.setupUI",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "lineRange": [
+        129,
+        148
+      ],
+      "summary": "为参考画布和本地游标建立位置与大小约束。",
+      "tags": [
+        "计分界面",
+        "引擎选择",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.updateUI",
+      "type": "function",
+      "name": "ScoringView.updateUI",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "lineRange": [
+        150,
+        182
+      ],
+      "summary": "同步音准线、游标、粒子资源和画布布局，按需显示调试面板。",
+      "tags": [
+        "计分界面",
+        "引擎选择",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.scoringMachine.didUpdateCursor",
+      "type": "function",
+      "name": "ScoringView.scoringMachine.didUpdateCursor",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "lineRange": [
+        198,
+        208
+      ],
+      "summary": "更新实时音高游标与命中粒子动画，并可输出音高诊断文本。",
+      "tags": [
+        "计分界面",
+        "引擎选择",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.scoringMachine.didFinishLine",
+      "type": "function",
+      "name": "ScoringView.scoringMachine.didFinishLine",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "lineRange": [
+        210,
+        222
+      ],
+      "summary": "将内部计分引擎的句分、累计分和计分行数传递给 ScoringViewDelegate。",
+      "tags": [
+        "计分界面",
+        "引擎选择",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.getCumulativeScore",
+      "type": "function",
+      "name": "ScoringView.getCumulativeScore",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "lineRange": [
+        67,
+        69
+      ],
+      "summary": "返回当前选定评分引擎维护的累计分数。",
+      "tags": [
+        "计分界面",
+        "引擎选择",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.forceStopIndicatorAnimationWhenReachingContinuousZeros",
+      "type": "function",
+      "name": "ScoringView.forceStopIndicatorAnimationWhenReachingContinuousZeros",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "lineRange": [
+        72,
+        74
+      ],
+      "summary": "重置游标并停止粒子动画，用于进度暂停或连续零音高。",
+      "tags": [
+        "计分界面",
+        "引擎选择",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView+Events.swift",
+      "type": "file",
+      "name": "ScoringView+Events.swift",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ScoringView+Events.swift",
+      "summary": "声明音准视图向上层组合视图发送布局更新及句末计分结果的内部委托。",
+      "tags": [
+        "计分回调",
+        "视图协议",
+        "句分"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Scoring/View/ScoringView+Events.swift:ScoringViewDelegate",
+      "type": "class",
+      "name": "ScoringViewDelegate",
+      "filePath": "AgoraLyricsScore/Class/Scoring/View/ScoringView+Events.swift",
+      "lineRange": [
+        10,
+        21
+      ],
+      "summary": "在音准视图和 KaraokeView 之间传递布局与句末评分信息的协议。",
+      "tags": [
+        "计分回调",
+        "视图协议",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol.swift",
+      "target": "class:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol.swift:ScoringMachineProtocol",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol.swift",
+      "target": "class:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol.swift:ScoringMachineDelegate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol.swift",
+      "target": "file:AgoraLyricsScore/Class/Model.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol.swift",
+      "target": "file:AgoraLyricsScore/Class/Events.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol+Infos.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol+Infos.swift",
+      "target": "class:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol+Infos.swift:ScoringMachineInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol+Infos.swift",
+      "target": "file:AgoraLyricsScore/Class/Model.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ConsoleView.swift",
+      "target": "class:AgoraLyricsScore/Class/Scoring/View/ConsoleView.swift:ConsoleView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "target": "class:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift:LocalPitchView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "target": "class:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift:Emitter",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "target": "function:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift:LocalPitchView.setupUI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "target": "function:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift:LocalPitchView.setIndicatedViewY",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "target": "function:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift:Emitter.updateLayer",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "target": "function:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift:Emitter.createEmitterCell",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/Extensions.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift",
+      "target": "class:AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift:ScoringCanvasView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift",
+      "target": "function:AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift:ScoringCanvasView.drawStaff",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift",
+      "target": "function:AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift:ScoringCanvasView.drawInfosStandrad",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift",
+      "target": "function:AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift:ScoringCanvasView.drawInfosHighlight",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol+Infos.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "class:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "class:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.setLyricData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.setupUI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.updateUI",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.scoringMachine.didUpdateCursor",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.scoringMachine.didFinishLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.getCumulativeScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.getCumulativeScore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.forceStopIndicatorAnimationWhenReachingContinuousZeros",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.forceStopIndicatorAnimationWhenReachingContinuousZeros",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "file:AgoraLyricsScore/Class/Model.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "file:AgoraLyricsScore/Class/Events.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/ScoringMachine/ScoringMachine.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/ScoringMachineEx/ScoringMachineEx.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol+Events.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView+Events.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/View/LocalPitchView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/View/ScoringCanvasView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/View/ConsoleView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView+Events.swift",
+      "target": "class:AgoraLyricsScore/Class/Scoring/View/ScoringView+Events.swift:ScoringViewDelegate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView+Events.swift",
+      "target": "file:AgoraLyricsScore/Class/Model.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView.scoringMachine.didFinishLine",
+      "target": "function:AgoraLyricsScore/Class/KaraokeView.swift:KaraokeView.scoringView.didFinishLine",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift:ScoringView",
+      "target": "class:AgoraLyricsScore/Class/Scoring/ScoringMachineProtocol.swift:ScoringMachineDelegate",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

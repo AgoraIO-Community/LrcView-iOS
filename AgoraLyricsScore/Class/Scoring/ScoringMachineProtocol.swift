@@ -7,6 +7,16 @@
 
 import Foundation
 
+struct ScoringMachineConfiguration {
+    let defaultPitchCursorX: CGFloat
+    let standardPitchStickViewHeight: CGFloat
+    let movingSpeedFactor: CGFloat
+    let hitScoreThreshold: Float
+    let scoreLevel: Int
+    let scoreCompensationOffset: Int
+    let canvasSize: CGSize
+}
+
 protocol ScoringMachineProtocol {
     typealias Info = ScoringMachineInfo
     typealias DrawInfo = ScoringMachineDrawInfo
@@ -25,10 +35,12 @@ protocol ScoringMachineProtocol {
     var scoreCompensationOffset: Int { get set }
     
     func setLyricData(data: LyricModel?)
+    func updateConfiguration(_ configuration: ScoringMachineConfiguration)
     func setProgress(progress: UInt)
     func setPitch(speakerPitch: Double,
                   progressInMs: UInt)
     func dragBegain()
+    func dragDidCancel()
     func dragDidEnd(position: UInt)
     func getCumulativeScore() -> Int
     func reset()

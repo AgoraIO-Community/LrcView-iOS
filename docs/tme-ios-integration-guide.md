@@ -2,7 +2,7 @@
 
 本文面向需要在自己的 iOS 应用中接入 TME 选歌、播放、歌词、音高与逐句计分的开发者。按本文顺序接入后，可以实现与本仓库“TME测试”相同的调用链；页面可以自行设计，也可以复用 Demo 的演唱面板。
 
-接口依据：本仓库截至 2026-10-09 的代码及 `Demo/Vendor/AgoraRtcEngine_iOS` 中的实际 SDK 头文件。文中的 Swift 签名以这一组依赖为准。
+接口依据：本仓库截至 2026-10-26 的代码及 `Demo/Vendor/AgoraRtcEngine_iOS` 中的实际 SDK 头文件。文中的 Swift 签名以这一组依赖为准。当前 Demo 启动直达 `MainTestVC` 共用演唱页，在设置切换音集协/TME；原 `TmeTestVC` / `TmeSingingVC` 保留为兼容示例。最新降级和跳转确认接口见 [组件说明](../AgoraLyricsScore/TME.md)。
 
 ## 1. 接入结果与职责边界
 
@@ -637,7 +637,7 @@ Demo 通过 `playbackSession` 代数防止旧音高和状态事件落到新页�
 
 `sendExtRequest` / `preload` 返回 requestId，只说明请求已提交；`openMedia` 返回 0，只说明打开操作已接受；实际结果分别来自 `onExtResponse`、`onPreLoadEvent` 和播放器状态回调。
 
-当前 `TMEScoringPreparation` 没有独立的 `song-info` 响应等待计时器，当前 `TMEPlaybackGate` 也没有等待上限。如果服务始终没有回包，仅依赖这两者会一直等待。业务应为列表、预加载、资料等待和媒体打开设置自己的超时策略，记录阶段并允许重试；不要宣称这些 Demo 辅助类已经自动覆盖所有超时。
+`TMEScoringPreparation` 为 `song-info` 提供默认 15 秒响应上限，并为歌词、音高分别提供默认 30 秒下载上限；可通过 `requestTimeout` / `downloadTimeout` 调整，超时返回 `.timeout`。Demo 的 `TmeManager` 还为列表、预加载和媒体打开分别设置超时。`TMEPlaybackGate` 本身只做就绪门控，独立接入它时仍需为业务请求和媒体打开设置超时。
 
 资料等待超时时，应先核对计时器属于当前歌曲且资料尚未完成，再 `scoringPreparation.cancel()`、隐藏/重置计分 UI，然后 `gate.resourcesFailed()`。媒体随后成功打开时可无计分播放。媒体打开/预加载超时则终止歌曲，不按资料失败降级。任何完成、切歌或退出事件都取消对应业务超时任务，避免计分播放中又触发旧超时处理。
 

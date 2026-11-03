@@ -1,0 +1,307 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 18,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "Demo/Demo/VC/SongListVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 66,
+      "nonEmptyLines": 54,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/ViewTestVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 208,
+      "nonEmptyLines": 178,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/View/DownloadView.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 175,
+      "nonEmptyLines": 147,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/View/KTVView.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 64,
+      "nonEmptyLines": 52,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/View/LyricsFileCheckView.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 185,
+      "nonEmptyLines": 162,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/View/MainView.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 247,
+      "nonEmptyLines": 215,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/ViewController.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 194,
+      "nonEmptyLines": 163,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Podfile",
+      "language": "unknown",
+      "fileCategory": "code",
+      "totalLines": 22,
+      "nonEmptyLines": 19,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/TME_SCORING.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 54,
+      "nonEmptyLines": 44,
+      "sections": [
+        {
+          "heading": "在已有 RTC/MCC/播放器中接入 TME 计分",
+          "level": 1,
+          "line": 1
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 560,
+      "nonEmptyLines": 447,
+      "sections": [
+        {
+          "heading": "KTV歌词解析, 音准评分组件",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "介绍",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "TME用法",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "1. 运行 Demo",
+          "level": 3,
+          "line": 11
+        },
+        {
+          "heading": "2. 准备接入文件和运行环境",
+          "level": 3,
+          "line": 18
+        },
+        {
+          "heading": "3. 使用 TMEParser 解析业务响应",
+          "level": 3,
+          "line": 35
+        },
+        {
+          "heading": "4. 将 TME LRC 和 pitch 文件转换为计分模型",
+          "level": 3,
+          "line": 108
+        },
+        {
+          "heading": "5. 请求资料、下载并等待播放器打开",
+          "level": 3,
+          "line": 140
+        },
+        {
+          "heading": "6. 输入演唱音高、播放进度并接收得分",
+          "level": 3,
+          "line": 248
+        },
+        {
+          "heading": "7. 暂停、切歌、退出和失败处理",
+          "level": 3,
+          "line": 295
+        },
+        {
+          "heading": "使用方式1: 配合AograMusicContentCenter",
+          "level": 2,
+          "line": 327
+        },
+        {
+          "heading": "1.初始化",
+          "level": 4,
+          "line": 329
+        },
+        {
+          "heading": "2.解析&设置歌词",
+          "level": 4,
+          "line": 337
+        },
+        {
+          "heading": "3.设置进度",
+          "level": 4,
+          "line": 346
+        },
+        {
+          "heading": "4.设置演唱者音调",
+          "level": 4,
+          "line": 351
+        },
+        {
+          "heading": "5.重置",
+          "level": 4,
+          "line": 357
+        },
+        {
+          "heading": "调用时序",
+          "level": 2,
+          "line": 365
+        },
+        {
+          "heading": "对外接口",
+          "level": 2,
+          "line": 369
+        },
+        {
+          "heading": "主View：**KaraokeView**",
+          "level": 3,
+          "line": 371
+        },
+        {
+          "heading": "歌词：**LyricsView**",
+          "level": 3,
+          "line": 435
+        },
+        {
+          "heading": "评分：**ScoringView**",
+          "level": 3,
+          "line": 466
+        },
+        {
+          "heading": "事件回调",
+          "level": 2,
+          "line": 500
+        },
+        {
+          "heading": "**KaraokeDelegate**",
+          "level": 3,
+          "line": 502
+        },
+        {
+          "heading": "**分数计算协议**",
+          "level": 3,
+          "line": 529
+        },
+        {
+          "heading": "使用方式2: 配合AograMusicContentCenterEx",
+          "level": 2,
+          "line": 545
+        },
+        {
+          "heading": "集成方式",
+          "level": 2,
+          "line": 553
+        },
+        {
+          "heading": "pod引入",
+          "level": 3,
+          "line": 555
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 27
+      }
+    },
+    {
+      "path": "scripts/tests/DownloaderManagerBehavior.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 62,
+      "metrics": {}
+    },
+    {
+      "path": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 271,
+      "nonEmptyLines": 230,
+      "metrics": {}
+    },
+    {
+      "path": "scripts/tests/TMEMicrophonePermissionGateTests.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 41,
+      "nonEmptyLines": 38,
+      "metrics": {}
+    },
+    {
+      "path": "scripts/tests/TMEParserTests.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 145,
+      "nonEmptyLines": 129,
+      "metrics": {}
+    },
+    {
+      "path": "scripts/tests/TMEPlaybackGateTests.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 27,
+      "metrics": {}
+    },
+    {
+      "path": "scripts/tests/TMEResponseTrackerTests.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 42,
+      "nonEmptyLines": 39,
+      "metrics": {}
+    },
+    {
+      "path": "scripts/tests/TMEScoringPreparationTests.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 276,
+      "nonEmptyLines": 251,
+      "metrics": {}
+    },
+    {
+      "path": "scripts/tests/TmeSongCatalogTests.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 67,
+      "nonEmptyLines": 60,
+      "metrics": {}
+    }
+  ]
+}

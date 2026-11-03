@@ -1,0 +1,133 @@
+{
+  "projectRoot": "/Users/weihognqin/Documents/work/KLyrics/LrcView-iOS",
+  "batchFiles": [
+    {
+      "path": "Demo/Demo/VC/SongListVC.swift",
+      "language": "swift",
+      "sizeLines": 66,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/ViewTestVC.swift",
+      "language": "swift",
+      "sizeLines": 208,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/View/DownloadView.swift",
+      "language": "swift",
+      "sizeLines": 175,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/View/KTVView.swift",
+      "language": "swift",
+      "sizeLines": 64,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/View/LyricsFileCheckView.swift",
+      "language": "swift",
+      "sizeLines": 185,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/View/MainView.swift",
+      "language": "swift",
+      "sizeLines": 247,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/ViewController.swift",
+      "language": "swift",
+      "sizeLines": 194,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Podfile",
+      "language": "unknown",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/TME_SCORING.md",
+      "language": "markdown",
+      "sizeLines": 54,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 560,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "scripts/tests/DownloaderManagerBehavior.swift",
+      "language": "swift",
+      "sizeLines": 77,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "language": "swift",
+      "sizeLines": 271,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/tests/TMEMicrophonePermissionGateTests.swift",
+      "language": "swift",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/tests/TMEParserTests.swift",
+      "language": "swift",
+      "sizeLines": 145,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/tests/TMEPlaybackGateTests.swift",
+      "language": "swift",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/tests/TMEResponseTrackerTests.swift",
+      "language": "swift",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/tests/TMEScoringPreparationTests.swift",
+      "language": "swift",
+      "sizeLines": 276,
+      "fileCategory": "code"
+    },
+    {
+      "path": "scripts/tests/TmeSongCatalogTests.swift",
+      "language": "swift",
+      "sizeLines": 67,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "Demo/Demo/VC/SongListVC.swift": [],
+    "Demo/Demo/VC/ViewTestVC.swift": [],
+    "Demo/Demo/View/DownloadView.swift": [],
+    "Demo/Demo/View/KTVView.swift": [],
+    "Demo/Demo/View/LyricsFileCheckView.swift": [],
+    "Demo/Demo/View/MainView.swift": [],
+    "Demo/Demo/ViewController.swift": [],
+    "Demo/Podfile": [],
+    "Demo/TME_SCORING.md": [],
+    "README.md": [],
+    "scripts/tests/DownloaderManagerBehavior.swift": [],
+    "scripts/tests/DownloadTemporaryFileBehavior.swift": [],
+    "scripts/tests/TMEMicrophonePermissionGateTests.swift": [],
+    "scripts/tests/TMEParserTests.swift": [],
+    "scripts/tests/TMEPlaybackGateTests.swift": [],
+    "scripts/tests/TMEResponseTrackerTests.swift": [],
+    "scripts/tests/TMEScoringPreparationTests.swift": [],
+    "scripts/tests/TmeSongCatalogTests.swift": []
+  }
+}

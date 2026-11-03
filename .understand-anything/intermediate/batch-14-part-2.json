@@ -1,0 +1,1429 @@
+{
+  "nodes": [
+    {
+      "id": "document:README.md",
+      "type": "document",
+      "name": "README.md",
+      "filePath": "README.md",
+      "summary": "项目公开接入说明；TME用法完整覆盖业务响应、音高/LRC 合并、资料下载、播放门控、麦克风、进度与逐句分，并列出通用歌词和音准组件 API。",
+      "tags": [
+        "接入指南",
+        "tme",
+        "歌词打分"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:scripts/tests/DownloaderManagerBehavior.swift",
+      "type": "file",
+      "name": "DownloaderManagerBehavior.swift",
+      "filePath": "scripts/tests/DownloaderManagerBehavior.swift",
+      "summary": "独立命令行测试，提供日志与下载器桩，注入立即失败结果验证 DownloaderManager 释放同 URL 任务并允许重试。",
+      "tags": [
+        "测试",
+        "回归",
+        "打分"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:scripts/tests/DownloaderManagerBehavior.swift:Downloader",
+      "type": "class",
+      "name": "Downloader",
+      "filePath": "scripts/tests/DownloaderManagerBehavior.swift",
+      "lineRange": [
+        17,
+        25
+      ],
+      "summary": "Downloader 组织独立命令行测试，提供日志与下载器桩，注入立即失败结果验证 DownloaderManager 释放同 URL 任务并允许重试。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:scripts/tests/DownloaderManagerBehavior.swift:SafeDictionary",
+      "type": "class",
+      "name": "SafeDictionary",
+      "filePath": "scripts/tests/DownloaderManagerBehavior.swift",
+      "lineRange": [
+        27,
+        41
+      ],
+      "summary": "SafeDictionary 组织独立命令行测试，提供日志与下载器桩，注入立即失败结果验证 DownloaderManager 释放同 URL 任务并允许重试。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/DownloaderManagerBehavior.swift:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/tests/DownloaderManagerBehavior.swift",
+      "lineRange": [
+        61,
+        76
+      ],
+      "summary": "命令行测试入口：独立命令行测试，提供日志与下载器桩，注入立即失败结果验证 DownloaderManager 释放同 URL 任务并允许重试。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "type": "file",
+      "name": "DownloadTemporaryFileBehavior.swift",
+      "filePath": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "summary": "离线命令行行为测试，覆盖任务目录隔离与清理、文件名安全、缓存命名、ZIP 唯一文件以及缓存失败不丢下载数据。",
+      "tags": [
+        "测试",
+        "回归",
+        "打分"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:scripts/tests/DownloadTemporaryFileBehavior.swift:DownloadTemporaryFileBehaviorTest",
+      "type": "class",
+      "name": "DownloadTemporaryFileBehaviorTest",
+      "filePath": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "lineRange": [
+        21,
+        271
+      ],
+      "summary": "DownloadTemporaryFileBehaviorTest 组织离线命令行行为测试，覆盖任务目录隔离与清理、文件名安全、缓存命名、ZIP 唯一文件以及缓存失败不丢下载数据。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "lineRange": [
+        23,
+        48
+      ],
+      "summary": "命令行测试入口：离线命令行行为测试，覆盖任务目录隔离与清理、文件名安全、缓存命名、ZIP 唯一文件以及缓存失败不丢下载数据。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testFreshWrite",
+      "type": "function",
+      "name": "testFreshWrite",
+      "filePath": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "lineRange": [
+        50,
+        62
+      ],
+      "summary": "预置旧内容并重新打开写入，验证文件截断而非追加。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testCloseAndRemove",
+      "type": "function",
+      "name": "testCloseAndRemove",
+      "filePath": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "lineRange": [
+        72,
+        83
+      ],
+      "summary": "验证关闭保留完成文件，删除则清理整个任务目录。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testDownloadedItemCleanup",
+      "type": "function",
+      "name": "testDownloadedItemCleanup",
+      "filePath": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "lineRange": [
+        109,
+        126
+      ],
+      "summary": "验证新式任务目录整体清理和历史根文件清理均保留下载根目录。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testOnlyRegularFileIgnoresNameAndExtension",
+      "type": "function",
+      "name": "testOnlyRegularFileIgnoresNameAndExtension",
+      "filePath": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "lineRange": [
+        128,
+        140
+      ],
+      "summary": "验证 ZIP 结果选择不要求特定名称和扩展名。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testOnlyRegularFileSupportsNestedContent",
+      "type": "function",
+      "name": "testOnlyRegularFileSupportsNestedContent",
+      "filePath": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "lineRange": [
+        142,
+        155
+      ],
+      "summary": "验证嵌套目录中的唯一普通文件可以被选中。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testOnlyRegularFileSupportsHiddenFilename",
+      "type": "function",
+      "name": "testOnlyRegularFileSupportsHiddenFilename",
+      "filePath": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "lineRange": [
+        157,
+        169
+      ],
+      "summary": "验证隐藏文件名不会被 ZIP 内容选择器排除。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testOnlyRegularFileRejectsInvalidCounts",
+      "type": "function",
+      "name": "testOnlyRegularFileRejectsInvalidCounts",
+      "filePath": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "lineRange": [
+        171,
+        187
+      ],
+      "summary": "验证零个或多个普通文件的解压结果被拒绝。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testArchiveFailureDescriptionIncludesContext",
+      "type": "function",
+      "name": "testArchiveFailureDescriptionIncludesContext",
+      "filePath": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "lineRange": [
+        189,
+        207
+      ],
+      "summary": "验证归档错误描述保留请求 ID、失败步骤、文件路径和错误。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testDownloadedLyricsFileReadsAndCachesData",
+      "type": "function",
+      "name": "testDownloadedLyricsFileReadsAndCachesData",
+      "filePath": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "lineRange": [
+        209,
+        225
+      ],
+      "summary": "验证读取已下载数据并成功写入缓存。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testDownloadedLyricsFileReturnsCacheFailure",
+      "type": "function",
+      "name": "testDownloadedLyricsFileReturnsCacheFailure",
+      "filePath": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "lineRange": [
+        236,
+        252
+      ],
+      "summary": "验证缓存目标错误时保留已读取数据并返回缓存错误。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:requireThrows",
+      "type": "function",
+      "name": "requireThrows",
+      "filePath": "scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "lineRange": [
+        254,
+        263
+      ],
+      "summary": "执行操作并验证产生错误，供离线行为测试复用。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/tests/TMEMicrophonePermissionGateTests.swift",
+      "type": "file",
+      "name": "TMEMicrophonePermissionGateTests.swift",
+      "filePath": "scripts/tests/TMEMicrophonePermissionGateTests.swift",
+      "summary": "离线命令行测试，验证已授权或拒绝、只发起一次未决定授权、取消后丢弃迟到授权及主线程回调。",
+      "tags": [
+        "测试",
+        "回归",
+        "打分"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:scripts/tests/TMEMicrophonePermissionGateTests.swift:TMEMicrophonePermissionGateTests",
+      "type": "class",
+      "name": "TMEMicrophonePermissionGateTests",
+      "filePath": "scripts/tests/TMEMicrophonePermissionGateTests.swift",
+      "lineRange": [
+        3,
+        41
+      ],
+      "summary": "TMEMicrophonePermissionGateTests 组织离线命令行测试，验证已授权或拒绝、只发起一次未决定授权、取消后丢弃迟到授权及主线程回调。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/TMEMicrophonePermissionGateTests.swift:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/tests/TMEMicrophonePermissionGateTests.swift",
+      "lineRange": [
+        5,
+        40
+      ],
+      "summary": "命令行测试入口：离线命令行测试，验证已授权或拒绝、只发起一次未决定授权、取消后丢弃迟到授权及主线程回调。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/tests/TMEParserTests.swift",
+      "type": "file",
+      "name": "TMEParserTests.swift",
+      "filePath": "scripts/tests/TMEParserTests.swift",
+      "summary": "离线命令行测试，覆盖 TME 八类响应、嵌套字段、最小/空列表、错误类型和后台解析的主线程异步顺序回调。",
+      "tags": [
+        "测试",
+        "回归",
+        "打分"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:scripts/tests/TMEParserTests.swift:Probe",
+      "type": "class",
+      "name": "Probe",
+      "filePath": "scripts/tests/TMEParserTests.swift",
+      "lineRange": [
+        3,
+        66
+      ],
+      "summary": "Probe 组织离线命令行测试，覆盖 TME 八类响应、嵌套字段、最小/空列表、错误类型和后台解析的主线程异步顺序回调。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/tests/TMEParserTests.swift:onSongs",
+      "type": "function",
+      "name": "onSongs",
+      "filePath": "scripts/tests/TMEParserTests.swift",
+      "lineRange": [
+        12,
+        23
+      ],
+      "summary": "验证歌曲嵌套封面、分页信息、空列表和最小歌曲字段后记录主线程回调。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:scripts/tests/TMEParserTests.swift:TMEParserTests",
+      "type": "class",
+      "name": "TMEParserTests",
+      "filePath": "scripts/tests/TMEParserTests.swift",
+      "lineRange": [
+        68,
+        145
+      ],
+      "summary": "TMEParserTests 组织离线命令行测试，覆盖 TME 八类响应、嵌套字段、最小/空列表、错误类型和后台解析的主线程异步顺序回调。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/tests/TMEParserTests.swift:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/tests/TMEParserTests.swift",
+      "lineRange": [
+        78,
+        144
+      ],
+      "summary": "命令行测试入口：离线命令行测试，覆盖 TME 八类响应、嵌套字段、最小/空列表、错误类型和后台解析的主线程异步顺序回调。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:scripts/tests/TMEPlaybackGateTests.swift",
+      "type": "file",
+      "name": "TMEPlaybackGateTests.swift",
+      "filePath": "scripts/tests/TMEPlaybackGateTests.swift",
+      "summary": "验证媒体打开和资料成功/失败任意顺序只启动一次，以及停止后忽略迟到资料事件。",
+      "tags": [
+        "测试",
+        "回归",
+        "打分"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:scripts/tests/TMEPlaybackGateTests.swift:TMEPlaybackGateTests",
+      "type": "class",
+      "name": "TMEPlaybackGateTests",
+      "filePath": "scripts/tests/TMEPlaybackGateTests.swift",
+      "lineRange": [
+        3,
+        30
+      ],
+      "summary": "TMEPlaybackGateTests 组织验证媒体打开和资料成功/失败任意顺序只启动一次，以及停止后忽略迟到资料事件。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/TMEPlaybackGateTests.swift:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/tests/TMEPlaybackGateTests.swift",
+      "lineRange": [
+        5,
+        29
+      ],
+      "summary": "命令行测试入口：验证媒体打开和资料成功/失败任意顺序只启动一次，以及停止后忽略迟到资料事件。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/tests/TMEResponseTrackerTests.swift",
+      "type": "file",
+      "name": "TMEResponseTrackerTests.swift",
+      "filePath": "scripts/tests/TMEResponseTrackerTests.swift",
+      "summary": "验证请求 ID 消费、旧响应过滤、清理取消及回调重入后旧状态不得覆盖新请求。",
+      "tags": [
+        "测试",
+        "回归",
+        "打分"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:scripts/tests/TMEResponseTrackerTests.swift:TMEResponseTrackerTests",
+      "type": "class",
+      "name": "TMEResponseTrackerTests",
+      "filePath": "scripts/tests/TMEResponseTrackerTests.swift",
+      "lineRange": [
+        3,
+        42
+      ],
+      "summary": "TMEResponseTrackerTests 组织验证请求 ID 消费、旧响应过滤、清理取消及回调重入后旧状态不得覆盖新请求。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/TMEResponseTrackerTests.swift:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/tests/TMEResponseTrackerTests.swift",
+      "lineRange": [
+        5,
+        41
+      ],
+      "summary": "命令行测试入口：验证请求 ID 消费、旧响应过滤、清理取消及回调重入后旧状态不得覆盖新请求。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "type": "file",
+      "name": "TMEScoringPreparationTests.swift",
+      "filePath": "scripts/tests/TMEScoringPreparationTests.swift",
+      "summary": "以 URLProtocol 模拟文件下载，验证原始 songId、匹配歌曲和非空 LRC、签名 URL 保留、下载/解析失败及取消/复用 ID 的会话隔离。",
+      "tags": [
+        "测试",
+        "回归",
+        "打分"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "class:scripts/tests/TMEScoringPreparationTests.swift:ResourceURLProtocol",
+      "type": "class",
+      "name": "ResourceURLProtocol",
+      "filePath": "scripts/tests/TMEScoringPreparationTests.swift",
+      "lineRange": [
+        6,
+        35
+      ],
+      "summary": "ResourceURLProtocol 组织以 URLProtocol 模拟文件下载，验证原始 songId、匹配歌曲和非空 LRC、签名 URL 保留、下载/解析失败及取消/复用 ID 的会话隔离。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/TMEScoringPreparationTests.swift:startLoading",
+      "type": "function",
+      "name": "startLoading",
+      "filePath": "scripts/tests/TMEScoringPreparationTests.swift",
+      "lineRange": [
+        18,
+        32
+      ],
+      "summary": "使用 URLProtocol 返回预置响应数据或下载错误，并记录请求 URL。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:scripts/tests/TMEScoringPreparationTests.swift:TMEScoringPreparationTests",
+      "type": "class",
+      "name": "TMEScoringPreparationTests",
+      "filePath": "scripts/tests/TMEScoringPreparationTests.swift",
+      "lineRange": [
+        37,
+        276
+      ],
+      "summary": "TMEScoringPreparationTests 组织以 URLProtocol 模拟文件下载，验证原始 songId、匹配歌曲和非空 LRC、签名 URL 保留、下载/解析失败及取消/复用 ID 的会话隔离。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:scripts/tests/TMEScoringPreparationTests.swift:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/tests/TMEScoringPreparationTests.swift",
+      "lineRange": [
+        39,
+        50
+      ],
+      "summary": "命令行测试入口：以 URLProtocol 模拟文件下载，验证原始 songId、匹配歌曲和非空 LRC、签名 URL 保留、下载/解析失败及取消/复用 ID 的会话隔离。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/TMEScoringPreparationTests.swift:testRequestContainsOriginalSongId",
+      "type": "function",
+      "name": "testRequestContainsOriginalSongId",
+      "filePath": "scripts/tests/TMEScoringPreparationTests.swift",
+      "lineRange": [
+        52,
+        68
+      ],
+      "summary": "检查提交的 song-info JSON 使用 vendorId 2 和原始字符串 songId。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/TMEScoringPreparationTests.swift:testSelectsMatchingSongAndLRC",
+      "type": "function",
+      "name": "testSelectsMatchingSongAndLRC",
+      "filePath": "scripts/tests/TMEScoringPreparationTests.swift",
+      "lineRange": [
+        70,
+        111
+      ],
+      "summary": "在多歌曲响应中只选匹配歌曲和 LRC，验证下载状态、签名 URL 及本地文件内容。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/TMEScoringPreparationTests.swift:testMissingLRCFails",
+      "type": "function",
+      "name": "testMissingLRCFails",
+      "filePath": "scripts/tests/TMEScoringPreparationTests.swift",
+      "lineRange": [
+        113,
+        123
+      ],
+      "summary": "提供只有 KRC 的响应，验证资料准备返回 invalidSongInfo。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/TMEScoringPreparationTests.swift:testSkipsEmptyLRCUrl",
+      "type": "function",
+      "name": "testSkipsEmptyLRCUrl",
+      "filePath": "scripts/tests/TMEScoringPreparationTests.swift",
+      "lineRange": [
+        125,
+        145
+      ],
+      "summary": "跳过空 LRC 地址并选择后续有效 LRC，验证模型准备完成。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/TMEScoringPreparationTests.swift:testDownloadAndParsingFailures",
+      "type": "function",
+      "name": "testDownloadAndParsingFailures",
+      "filePath": "scripts/tests/TMEScoringPreparationTests.swift",
+      "lineRange": [
+        147,
+        175
+      ],
+      "summary": "分别模拟资源下载失败及模型解析 nil，验证失败类型且只完成一次。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/TMEScoringPreparationTests.swift:testCancelIgnoresLateResponse",
+      "type": "function",
+      "name": "testCancelIgnoresLateResponse",
+      "filePath": "scripts/tests/TMEScoringPreparationTests.swift",
+      "lineRange": [
+        177,
+        187
+      ],
+      "summary": "取消资料会话后输入迟到响应，验证不处理并不触发完成。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/TMEScoringPreparationTests.swift:testCancelDuringStatusStopsOtherDownloads",
+      "type": "function",
+      "name": "testCancelDuringStatusStopsOtherDownloads",
+      "filePath": "scripts/tests/TMEScoringPreparationTests.swift",
+      "lineRange": [
+        189,
+        213
+      ],
+      "summary": "在下载状态回调中取消会话，验证停止后续下载状态和完成。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/TMEScoringPreparationTests.swift:testCancelBeforeParsingSkipsModel",
+      "type": "function",
+      "name": "testCancelBeforeParsingSkipsModel",
+      "filePath": "scripts/tests/TMEScoringPreparationTests.swift",
+      "lineRange": [
+        215,
+        246
+      ],
+      "summary": "在解析状态回调取消，验证解析闭包不执行并无完成回调。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:scripts/tests/TMEScoringPreparationTests.swift:testOldParserCallbackCannotAffectNewSongWithReusedRequestId",
+      "type": "function",
+      "name": "testOldParserCallbackCannotAffectNewSongWithReusedRequestId",
+      "filePath": "scripts/tests/TMEScoringPreparationTests.swift",
+      "lineRange": [
+        248,
+        260
+      ],
+      "summary": "旧解析错误排队后取消并复用 requestId，验证旧结果不会失败新歌曲。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/tests/TmeSongCatalogTests.swift",
+      "type": "file",
+      "name": "TmeSongCatalogTests.swift",
+      "filePath": "scripts/tests/TmeSongCatalogTests.swift",
+      "summary": "验证曲库保留字符串歌曲 ID、只展示六首、HTTP/业务/JSON 错误，以及完整 TME 歌曲元数据解码。",
+      "tags": [
+        "测试",
+        "回归",
+        "打分"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:scripts/tests/TmeSongCatalogTests.swift:TmeSongCatalogTests",
+      "type": "class",
+      "name": "TmeSongCatalogTests",
+      "filePath": "scripts/tests/TmeSongCatalogTests.swift",
+      "lineRange": [
+        3,
+        67
+      ],
+      "summary": "TmeSongCatalogTests 组织验证曲库保留字符串歌曲 ID、只展示六首、HTTP/业务/JSON 错误，以及完整 TME 歌曲元数据解码。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:scripts/tests/TmeSongCatalogTests.swift:main",
+      "type": "function",
+      "name": "main",
+      "filePath": "scripts/tests/TmeSongCatalogTests.swift",
+      "lineRange": [
+        5,
+        66
+      ],
+      "summary": "命令行测试入口：验证曲库保留字符串歌曲 ID、只展示六首、HTTP/业务/JSON 错误，以及完整 TME 歌曲元数据解码。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "moderate"
+    }
+  ],
+  "edges": [
+    {
+      "source": "document:README.md",
+      "target": "file:Demo/Demo/Other/Utils/TMEParser.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:Demo/Demo/Other/Utils/TmeManager.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:AgoraLyricsScore/Class/Lyrics/LyricsView.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:AgoraLyricsScore/Class/Scoring/View/ScoringView.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:AgoraLyricsScore/Class/Events.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "file:Demo/Podfile",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "document:README.md",
+      "target": "document:Demo/TME_SCORING.md",
+      "type": "documents",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/DownloaderManagerBehavior.swift",
+      "target": "class:scripts/tests/DownloaderManagerBehavior.swift:Downloader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/DownloaderManagerBehavior.swift",
+      "target": "class:scripts/tests/DownloaderManagerBehavior.swift:SafeDictionary",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/DownloaderManagerBehavior.swift",
+      "target": "function:scripts/tests/DownloaderManagerBehavior.swift:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/DownloaderManagerBehavior.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift",
+      "target": "file:scripts/tests/DownloaderManagerBehavior.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "class:scripts/tests/DownloadTemporaryFileBehavior.swift:DownloadTemporaryFileBehaviorTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testFreshWrite",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testCloseAndRemove",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testDownloadedItemCleanup",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testOnlyRegularFileIgnoresNameAndExtension",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testOnlyRegularFileSupportsNestedContent",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testOnlyRegularFileSupportsHiddenFilename",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testOnlyRegularFileRejectsInvalidCounts",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testArchiveFailureDescriptionIncludesContext",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testDownloadedLyricsFileReadsAndCachesData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:testDownloadedLyricsFileReturnsCacheFailure",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "function:scripts/tests/DownloadTemporaryFileBehavior.swift:requireThrows",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift",
+      "target": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/Extentions.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Extentions.swift",
+      "target": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/DownloadedLyricsFile.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/DownloadedLyricsFile.swift",
+      "target": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/LyricsArchiveContent.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/LyricsArchiveContent.swift",
+      "target": "file:scripts/tests/DownloadTemporaryFileBehavior.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/TMEMicrophonePermissionGateTests.swift",
+      "target": "class:scripts/tests/TMEMicrophonePermissionGateTests.swift:TMEMicrophonePermissionGateTests",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEMicrophonePermissionGateTests.swift",
+      "target": "function:scripts/tests/TMEMicrophonePermissionGateTests.swift:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEMicrophonePermissionGateTests.swift",
+      "target": "file:Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift",
+      "target": "file:scripts/tests/TMEMicrophonePermissionGateTests.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/TMEParserTests.swift",
+      "target": "class:scripts/tests/TMEParserTests.swift:Probe",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEParserTests.swift",
+      "target": "function:scripts/tests/TMEParserTests.swift:onSongs",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEParserTests.swift",
+      "target": "class:scripts/tests/TMEParserTests.swift:TMEParserTests",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEParserTests.swift",
+      "target": "function:scripts/tests/TMEParserTests.swift:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEParserTests.swift",
+      "target": "file:Demo/Demo/Other/Utils/TMEParser.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEParser.swift",
+      "target": "file:scripts/tests/TMEParserTests.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/TMEParserTests.swift",
+      "target": "file:Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "target": "file:scripts/tests/TMEParserTests.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/TMEPlaybackGateTests.swift",
+      "target": "class:scripts/tests/TMEPlaybackGateTests.swift:TMEPlaybackGateTests",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEPlaybackGateTests.swift",
+      "target": "function:scripts/tests/TMEPlaybackGateTests.swift:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEPlaybackGateTests.swift",
+      "target": "file:Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "target": "file:scripts/tests/TMEPlaybackGateTests.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/TMEResponseTrackerTests.swift",
+      "target": "class:scripts/tests/TMEResponseTrackerTests.swift:TMEResponseTrackerTests",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEResponseTrackerTests.swift",
+      "target": "function:scripts/tests/TMEResponseTrackerTests.swift:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEResponseTrackerTests.swift",
+      "target": "file:Demo/Demo/Other/Utils/TMEResponseTracker.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEResponseTracker.swift",
+      "target": "file:scripts/tests/TMEResponseTrackerTests.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "class:scripts/tests/TMEScoringPreparationTests.swift:ResourceURLProtocol",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "function:scripts/tests/TMEScoringPreparationTests.swift:startLoading",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "class:scripts/tests/TMEScoringPreparationTests.swift:TMEScoringPreparationTests",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "function:scripts/tests/TMEScoringPreparationTests.swift:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "function:scripts/tests/TMEScoringPreparationTests.swift:testRequestContainsOriginalSongId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "function:scripts/tests/TMEScoringPreparationTests.swift:testSelectsMatchingSongAndLRC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "function:scripts/tests/TMEScoringPreparationTests.swift:testMissingLRCFails",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "function:scripts/tests/TMEScoringPreparationTests.swift:testSkipsEmptyLRCUrl",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "function:scripts/tests/TMEScoringPreparationTests.swift:testDownloadAndParsingFailures",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "function:scripts/tests/TMEScoringPreparationTests.swift:testCancelIgnoresLateResponse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "function:scripts/tests/TMEScoringPreparationTests.swift:testCancelDuringStatusStopsOtherDownloads",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "function:scripts/tests/TMEScoringPreparationTests.swift:testCancelBeforeParsingSkipsModel",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "function:scripts/tests/TMEScoringPreparationTests.swift:testOldParserCallbackCannotAffectNewSongWithReusedRequestId",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "target": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "file:Demo/Demo/Other/Utils/TMEParser.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEParser.swift",
+      "target": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "file:Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "target": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/TMEScoringPreparationTests.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/lrc.lrc",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:scripts/tests/TmeSongCatalogTests.swift",
+      "target": "class:scripts/tests/TmeSongCatalogTests.swift:TmeSongCatalogTests",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TmeSongCatalogTests.swift",
+      "target": "function:scripts/tests/TmeSongCatalogTests.swift:main",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:scripts/tests/TmeSongCatalogTests.swift",
+      "target": "file:Demo/Demo/Other/Utils/TmeSongCatalog.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TmeSongCatalog.swift",
+      "target": "file:scripts/tests/TmeSongCatalogTests.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/TmeSongCatalogTests.swift",
+      "target": "file:Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "target": "file:scripts/tests/TmeSongCatalogTests.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/TmeSongCatalogTests.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/lrc.lrc",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

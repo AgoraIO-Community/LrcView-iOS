@@ -69,6 +69,47 @@ final class TestTMEToneParser: XCTestCase {
         XCTAssertEqual(model.scoringLines?.map(\.content), ["唱一句"])
     }
 
+    func testExcludesSingerOnlyLineButPreservesDisplayAndSimilarLyrics() throws {
+        let model = try parse(
+            pitches: "[{\"st\":1000,\"d\":100,\"p\":54},{\"st\":2200,\"d\":100,\"p\":54}]",
+            lyrics: "[ar:歌手]\n[00:01.00]  歌手  \n[00:02.00]歌手在唱歌"
+        )
+
+        XCTAssertEqual(model.lines.map(\.content), ["  歌手  ", "歌手在唱歌"])
+        XCTAssertTrue(model.lines[0].tones.isEmpty)
+        XCTAssertEqual(model.scoringLines?.map(\.content), ["歌手在唱歌"])
+        XCTAssertEqual(model.preludeEndPosition, 2000)
+        XCTAssertEqual(model.copyrightSentenceLineCount, 0)
+        XCTAssertNil(try parseOptional(
+            pitches: "[{\"st\":1000,\"d\":100,\"p\":54}]",
+            lyrics: "[ar:歌手]\n[00:01.00]歌手"
+        ))
+    }
+
+    func testExcludesCreditsWithWhitespaceBeforeEitherColon() throws {
+        for role in ["词", "曲", "作词", "作曲", "编曲"] {
+            for separator in [":", "："] {
+                for whitespace in ["", " ", "\t"] {
+                    let credit = "\(role)\(whitespace)\(separator)某人"
+                    let model = try parse(
+                        pitches: "[{\"st\":1000,\"d\":100,\"p\":54},{\"st\":2200,\"d\":100,\"p\":54}]",
+                        lyrics: "[00:01.00]\(credit)\n[00:02.00]作词的人在唱歌"
+                    )
+
+                    XCTAssertEqual(model.lines[0].content, credit)
+                    XCTAssertTrue(model.lines[0].tones.isEmpty, credit)
+                    XCTAssertEqual(model.scoringLines?.map(\.content), ["作词的人在唱歌"], credit)
+                    XCTAssertEqual(model.preludeEndPosition, 2000, credit)
+                    XCTAssertEqual(model.copyrightSentenceLineCount, 0)
+                    XCTAssertNil(try parseOptional(
+                        pitches: "[{\"st\":1000,\"d\":100,\"p\":54}]",
+                        lyrics: "[00:01.00]\(credit)"
+                    ), credit)
+                }
+            }
+        }
+    }
+
     func testReturnsNilWhenNoScorableNotesRemain() throws {
         let lyrics = "[00:01.00]词：某人\n[00:02.00]唱一句"
         XCTAssertNil(try parseOptional(pitches: "[]", lyrics: lyrics))

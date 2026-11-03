@@ -1,0 +1,241 @@
+{
+  "nodes": [
+    {
+      "id": "file:scripts/tests/internal_scoring_rtc_token.sh",
+      "type": "file",
+      "name": "internal_scoring_rtc_token.sh",
+      "filePath": "scripts/tests/internal_scoring_rtc_token.sh",
+      "summary": "静态检查内部计分 Demo 的 RTC token 生成、带 token 入会与 MCC 初始化错误处理接线。",
+      "tags": [
+        "测试",
+        "接线校验",
+        "脚本"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/tests/local_mcc_config.sh",
+      "type": "file",
+      "name": "local_mcc_config.sh",
+      "filePath": "scripts/tests/local_mcc_config.sh",
+      "summary": "检查本地凭证文件忽略规则、Config 引用和 Xcode 编译登记，并执行配置类型检查及项目语法校验；本图谱不读取被排除的本地文件。",
+      "tags": [
+        "测试",
+        "接线校验",
+        "脚本"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:scripts/tests/tme_sdk_flow.sh",
+      "type": "file",
+      "name": "tme_sdk_flow.sh",
+      "filePath": "scripts/tests/tme_sdk_flow.sh",
+      "summary": "静态核验 TME 新 SDK 依赖、请求和播放回调、计分资料准备、RTC 本地音高、演唱页得分接线及麦克风权限提示。",
+      "tags": [
+        "测试",
+        "接线校验",
+        "脚本"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:scripts/tests/internal_scoring_rtc_token.sh",
+      "target": "file:Demo/Demo/Config.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Config.swift",
+      "target": "file:scripts/tests/internal_scoring_rtc_token.sh",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/internal_scoring_rtc_token.sh",
+      "target": "file:Demo/Demo/localConfig.example.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/localConfig.example.swift",
+      "target": "file:scripts/tests/internal_scoring_rtc_token.sh",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/internal_scoring_rtc_token.sh",
+      "target": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "target": "file:scripts/tests/internal_scoring_rtc_token.sh",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/internal_scoring_rtc_token.sh",
+      "target": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "target": "file:scripts/tests/internal_scoring_rtc_token.sh",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/local_mcc_config.sh",
+      "target": "file:Demo/Demo/Config.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Config.swift",
+      "target": "file:scripts/tests/local_mcc_config.sh",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/local_mcc_config.sh",
+      "target": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "target": "file:scripts/tests/local_mcc_config.sh",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/local_mcc_config.sh",
+      "target": "file:Demo/Demo/localConfig.example.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/localConfig.example.swift",
+      "target": "file:scripts/tests/local_mcc_config.sh",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/local_mcc_config.sh",
+      "target": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:scripts/tests/local_mcc_config.sh",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/tme_sdk_flow.sh",
+      "target": "file:Demo/Podfile",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Podfile",
+      "target": "file:scripts/tests/tme_sdk_flow.sh",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/tme_sdk_flow.sh",
+      "target": "file:Demo/Demo/ViewController.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/ViewController.swift",
+      "target": "file:scripts/tests/tme_sdk_flow.sh",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/tme_sdk_flow.sh",
+      "target": "file:Demo/Demo/Other/Utils/TmeManager.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/Other/Utils/TmeManager.swift",
+      "target": "file:scripts/tests/tme_sdk_flow.sh",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/tme_sdk_flow.sh",
+      "target": "file:Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "target": "file:scripts/tests/tme_sdk_flow.sh",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/tme_sdk_flow.sh",
+      "target": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "target": "file:scripts/tests/tme_sdk_flow.sh",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:scripts/tests/tme_sdk_flow.sh",
+      "target": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:scripts/tests/tme_sdk_flow.sh",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    }
+  ]
+}

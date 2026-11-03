@@ -203,6 +203,8 @@ extension TmeSingingVC: TmeManagerDelegate {
             fallbackLabel.text = "计分资料下载失败，继续播放"
         case .invalidFiles:
             fallbackLabel.text = "计分资料解析失败，继续播放"
+        case .timeout:
+            fallbackLabel.text = "计分资料请求超时，继续播放"
         }
         if lyricStatusLabel.text != "下载歌词完成" {
             lyricStatusLabel.text = error == .downloadFailed ? "歌词下载中断" : "歌词未就绪"

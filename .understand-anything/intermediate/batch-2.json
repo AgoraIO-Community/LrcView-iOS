@@ -1,0 +1,215 @@
+{
+  "nodes": [
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/TestLogFile/xml/倒带.xml",
+      "type": "config",
+      "name": "倒带.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/倒带.xml",
+      "summary": "歌曲“倒带”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/TestLogFile/xml/十年.xml",
+      "type": "config",
+      "name": "十年.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/十年.xml",
+      "summary": "歌曲“十年”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/TestLogFile/xml/好久不见.xml",
+      "type": "config",
+      "name": "好久不见.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/好久不见.xml",
+      "summary": "歌曲“陈奕迅”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/TestLogFile/xml/容易受伤的女人.xml",
+      "type": "config",
+      "name": "容易受伤的女人.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/容易受伤的女人.xml",
+      "summary": "歌曲“容易受伤的女人”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/TestLogFile/xml/日不落.xml",
+      "type": "config",
+      "name": "日不落.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/日不落.xml",
+      "summary": "歌曲“日不落”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/TestLogFile/xml/晴天.xml",
+      "type": "config",
+      "name": "晴天.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/晴天.xml",
+      "summary": "歌曲“晴天”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/TestLogFile/xml/海盗.xml",
+      "type": "config",
+      "name": "海盗.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/海盗.xml",
+      "summary": "歌曲“海盗”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/TestLogFile/xml/爱你.xml",
+      "type": "config",
+      "name": "爱你.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/爱你.xml",
+      "summary": "歌曲“爱你”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/TestLogFile/xml/痴心绝对.xml",
+      "type": "config",
+      "name": "痴心绝对.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/痴心绝对.xml",
+      "summary": "歌曲“痴心绝对”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/TestLogFile/xml/稻香.xml",
+      "type": "config",
+      "name": "稻香.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/稻香.xml",
+      "summary": "歌曲“稻香”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/TestLogFile/xml/荷塘月色.xml",
+      "type": "config",
+      "name": "荷塘月色.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/荷塘月色.xml",
+      "summary": "歌曲“荷塘月色”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/TestLogFile/xml/说爱你.xml",
+      "type": "config",
+      "name": "说爱你.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/说爱你.xml",
+      "summary": "歌曲“说爱你”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/TestLogFile/xml/迷宫.xml",
+      "type": "config",
+      "name": "迷宫.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/迷宫.xml",
+      "summary": "歌曲“迷宫”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/TestLogFile/xml/遇见.xml",
+      "type": "config",
+      "name": "遇见.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/遇见.xml",
+      "summary": "歌曲“遇见”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:AgoraLyricsScore/Tests/Resource/TestLogFile/xml/魔鬼中的天使.xml",
+      "type": "config",
+      "name": "魔鬼中的天使.xml",
+      "filePath": "AgoraLyricsScore/Tests/Resource/TestLogFile/xml/魔鬼中的天使.xml",
+      "summary": "歌曲“魔鬼中的天使”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。供解析或打分测试读取。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    }
+  ],
+  "edges": []
+}

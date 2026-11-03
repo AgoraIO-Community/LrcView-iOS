@@ -1,0 +1,418 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/bg_scoring_left.imageset/Contents.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 22,
+      "nonEmptyLines": 22,
+      "sections": [
+        {
+          "heading": "images",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "info",
+          "level": 1,
+          "line": 18
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/Contents.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 6,
+      "nonEmptyLines": 6,
+      "sections": [
+        {
+          "heading": "info",
+          "level": 1,
+          "line": 2
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 1
+      }
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/icon_trangle.imageset/Contents.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 22,
+      "nonEmptyLines": 22,
+      "sections": [
+        {
+          "heading": "images",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "info",
+          "level": 1,
+          "line": 18
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/icon_vertical_line.imageset/Contents.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 22,
+      "nonEmptyLines": 22,
+      "sections": [
+        {
+          "heading": "images",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "info",
+          "level": 1,
+          "line": 18
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star1.imageset/Contents.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 23,
+      "nonEmptyLines": 23,
+      "sections": [
+        {
+          "heading": "images",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "info",
+          "level": 1,
+          "line": 19
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star2.imageset/Contents.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 23,
+      "nonEmptyLines": 23,
+      "sections": [
+        {
+          "heading": "images",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "info",
+          "level": 1,
+          "line": 19
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star3.imageset/Contents.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 23,
+      "nonEmptyLines": 23,
+      "sections": [
+        {
+          "heading": "images",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "info",
+          "level": 1,
+          "line": 19
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star4.imageset/Contents.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 23,
+      "nonEmptyLines": 23,
+      "sections": [
+        {
+          "heading": "images",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "info",
+          "level": 1,
+          "line": 19
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star5.imageset/Contents.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 23,
+      "nonEmptyLines": 23,
+      "sections": [
+        {
+          "heading": "images",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "info",
+          "level": 1,
+          "line": 19
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star6.imageset/Contents.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 23,
+      "nonEmptyLines": 23,
+      "sections": [
+        {
+          "heading": "images",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "info",
+          "level": 1,
+          "line": 19
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star7.imageset/Contents.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 23,
+      "nonEmptyLines": 23,
+      "sections": [
+        {
+          "heading": "images",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "info",
+          "level": 1,
+          "line": 19
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "AgoraLyricsScore/Resources/Media.xcassets/star8.imageset/Contents.json",
+      "language": "json",
+      "fileCategory": "config",
+      "totalLines": 23,
+      "nonEmptyLines": 23,
+      "sections": [
+        {
+          "heading": "images",
+          "level": 1,
+          "line": 2
+        },
+        {
+          "heading": "info",
+          "level": 1,
+          "line": 19
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 2
+      }
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/3017502026609527683.krc",
+      "language": "krc",
+      "fileCategory": "code",
+      "totalLines": 67,
+      "nonEmptyLines": 67,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/3017502026609527683.pitch",
+      "language": "pitch",
+      "fileCategory": "code",
+      "totalLines": 2284,
+      "nonEmptyLines": 2284,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/4875936889260991133.krc",
+      "language": "krc",
+      "fileCategory": "code",
+      "totalLines": 55,
+      "nonEmptyLines": 55,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/4875936889260991133.pitch",
+      "language": "pitch",
+      "fileCategory": "code",
+      "totalLines": 1474,
+      "nonEmptyLines": 1474,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/5803512921786982975.krc",
+      "language": "krc",
+      "fileCategory": "code",
+      "totalLines": 69,
+      "nonEmptyLines": 69,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/5803512921786982975.pitch",
+      "language": "pitch",
+      "fileCategory": "code",
+      "totalLines": 2214,
+      "nonEmptyLines": 2214,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/7303315432472546953.krc",
+      "language": "krc",
+      "fileCategory": "code",
+      "totalLines": 61,
+      "nonEmptyLines": 61,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/8141335308133421388.krc",
+      "language": "krc",
+      "fileCategory": "code",
+      "totalLines": 91,
+      "nonEmptyLines": 91,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/CJhd625070.lrc",
+      "language": "lrc",
+      "fileCategory": "code",
+      "totalLines": 35,
+      "nonEmptyLines": 35,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat.lrc",
+      "language": "lrc",
+      "fileCategory": "code",
+      "totalLines": 26,
+      "nonEmptyLines": 26,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat2.lrc",
+      "language": "lrc",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 52,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat3.lrc",
+      "language": "lrc",
+      "fileCategory": "code",
+      "totalLines": 9,
+      "nonEmptyLines": 8,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/EnhancedLRCformat4.lrc",
+      "language": "lrc",
+      "fileCategory": "code",
+      "totalLines": 77,
+      "nonEmptyLines": 52,
+      "metrics": {}
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "projectRoot": "/Users/weihognqin/Documents/work/KLyrics/LrcView-iOS",
+  "batchFiles": [
+    {
+      "path": "scripts/tests/internal_scoring_rtc_token.sh",
+      "language": "shell",
+      "sizeLines": 15,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/tests/local_mcc_config.sh",
+      "language": "shell",
+      "sizeLines": 25,
+      "fileCategory": "script"
+    },
+    {
+      "path": "scripts/tests/tme_sdk_flow.sh",
+      "language": "shell",
+      "sizeLines": 43,
+      "fileCategory": "script"
+    }
+  ],
+  "batchImportData": {
+    "scripts/tests/internal_scoring_rtc_token.sh": [],
+    "scripts/tests/local_mcc_config.sh": [],
+    "scripts/tests/tme_sdk_flow.sh": []
+  },
+  "neighborMap": {}
+}

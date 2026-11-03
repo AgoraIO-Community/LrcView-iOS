@@ -1,0 +1,183 @@
+{
+  "projectRoot": "/Users/weihognqin/Documents/work/KLyrics/LrcView-iOS",
+  "batchFiles": [
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/kj5396d18ebe5811ed9efdb2f16c44e48f.lrc",
+      "language": "lrc",
+      "sizeLines": 23,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/krc-error-pattern.krc",
+      "language": "krc",
+      "sizeLines": 1,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/lrc.lrc",
+      "language": "lrc",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/readme.txt",
+      "language": "txt",
+      "sizeLines": 9,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/testissue60022.xml",
+      "language": "xml",
+      "sizeLines": 37,
+      "fileCategory": "config"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/Resource/TestLogFile/程紫薇-十年-稻香.txt",
+      "language": "txt",
+      "sizeLines": 28536,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownload.swift",
+      "language": "swift",
+      "sizeLines": 158,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift",
+      "language": "swift",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift",
+      "language": "swift",
+      "sizeLines": 135,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadForFakeUrl.swift",
+      "language": "swift",
+      "sizeLines": 106,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadLifecycle.swift",
+      "language": "swift",
+      "sizeLines": 126,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadMuti.swift",
+      "language": "swift",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadMutiThread.swift",
+      "language": "swift",
+      "sizeLines": 127,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestDownloadTemporaryFile.swift",
+      "language": "swift",
+      "sizeLines": 102,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestFileCache.swift",
+      "language": "swift",
+      "sizeLines": 101,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestDownload/TestLyricsArchiveContent.swift",
+      "language": "swift",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestLineScoreRecorder/TestLineScoreRecorder.swift",
+      "language": "swift",
+      "sizeLines": 102,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestLyricsView/TestKaraokeView.swift",
+      "language": "swift",
+      "sizeLines": 37,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift",
+      "language": "swift",
+      "sizeLines": 42,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestParser/Extensions.swift",
+      "language": "swift",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestParser/TestLrcParser.swift",
+      "language": "swift",
+      "sizeLines": 61,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestParser/TestParser.swift",
+      "language": "swift",
+      "sizeLines": 371,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift",
+      "language": "swift",
+      "sizeLines": 112,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestScoringMachine/LogFileReader.swift",
+      "language": "swift",
+      "sizeLines": 74,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift",
+      "language": "swift",
+      "sizeLines": 172,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "AgoraLyricsScore/Tests/Resource/kj5396d18ebe5811ed9efdb2f16c44e48f.lrc": [],
+    "AgoraLyricsScore/Tests/Resource/krc-error-pattern.krc": [],
+    "AgoraLyricsScore/Tests/Resource/lrc.lrc": [],
+    "AgoraLyricsScore/Tests/Resource/readme.txt": [],
+    "AgoraLyricsScore/Tests/Resource/testissue60022.xml": [],
+    "AgoraLyricsScore/Tests/Resource/TestLogFile/程紫薇-十年-稻香.txt": [],
+    "AgoraLyricsScore/Tests/TestDownload/TestDownload.swift": [],
+    "AgoraLyricsScore/Tests/TestDownload/TestDownloadCancle.swift": [],
+    "AgoraLyricsScore/Tests/TestDownload/TestDownloadFile.swift": [],
+    "AgoraLyricsScore/Tests/TestDownload/TestDownloadForFakeUrl.swift": [],
+    "AgoraLyricsScore/Tests/TestDownload/TestDownloadLifecycle.swift": [],
+    "AgoraLyricsScore/Tests/TestDownload/TestDownloadMuti.swift": [],
+    "AgoraLyricsScore/Tests/TestDownload/TestDownloadMutiThread.swift": [],
+    "AgoraLyricsScore/Tests/TestDownload/TestDownloadTemporaryFile.swift": [],
+    "AgoraLyricsScore/Tests/TestDownload/TestFileCache.swift": [],
+    "AgoraLyricsScore/Tests/TestDownload/TestLyricsArchiveContent.swift": [],
+    "AgoraLyricsScore/Tests/TestLineScoreRecorder/TestLineScoreRecorder.swift": [],
+    "AgoraLyricsScore/Tests/TestLyricsView/TestKaraokeView.swift": [],
+    "AgoraLyricsScore/Tests/TestLyricsView/TestLyricsView.swift": [],
+    "AgoraLyricsScore/Tests/TestParser/Extensions.swift": [],
+    "AgoraLyricsScore/Tests/TestParser/TestLrcParser.swift": [],
+    "AgoraLyricsScore/Tests/TestParser/TestParser.swift": [],
+    "AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift": [],
+    "AgoraLyricsScore/Tests/TestScoringMachine/LogFileReader.swift": [],
+    "AgoraLyricsScore/Tests/TestScoringMachine/TestEstimateScore.swift": []
+  },
+  "neighborMap": {}
+}

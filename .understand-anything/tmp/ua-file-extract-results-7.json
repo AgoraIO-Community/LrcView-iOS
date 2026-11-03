@@ -1,0 +1,353 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "745012-new.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 978,
+      "nonEmptyLines": 978,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore.podspec",
+      "language": "podspec",
+      "fileCategory": "code",
+      "totalLines": 30,
+      "nonEmptyLines": 27,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Al/Algorithm.c",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 100,
+      "nonEmptyLines": 82,
+      "functions": [
+        {
+          "name": "pitchToToneC",
+          "startLine": 17,
+          "endLine": 20,
+          "params": [
+            "pitch"
+          ]
+        },
+        {
+          "name": "calculedScoreC",
+          "startLine": 22,
+          "endLine": 53,
+          "params": [
+            "voicePitch",
+            "stdPitch",
+            "scoreLevel",
+            "scoreCompensationOffset"
+          ]
+        },
+        {
+          "name": "handlePitchC",
+          "startLine": 60,
+          "endLine": 95,
+          "params": [
+            "stdPitch",
+            "voicePitch",
+            "stdMaxPitch"
+          ]
+        },
+        {
+          "name": "resetC",
+          "startLine": 97,
+          "endLine": 100,
+          "params": []
+        }
+      ],
+      "exports": [
+        {
+          "name": "pitchToToneC",
+          "line": 17,
+          "isDefault": false
+        },
+        {
+          "name": "calculedScoreC",
+          "line": 22,
+          "isDefault": false
+        },
+        {
+          "name": "handlePitchC",
+          "line": 60,
+          "isDefault": false
+        },
+        {
+          "name": "resetC",
+          "line": 97,
+          "isDefault": false
+        }
+      ],
+      "callGraph": [
+        {
+          "caller": "pitchToToneC",
+          "callee": "fmax",
+          "lineNumber": 19
+        },
+        {
+          "caller": "pitchToToneC",
+          "callee": "log",
+          "lineNumber": 19
+        },
+        {
+          "caller": "pitchToToneC",
+          "callee": "log",
+          "lineNumber": 19
+        },
+        {
+          "caller": "calculedScoreC",
+          "callee": "pitchToToneC",
+          "lineNumber": 42
+        },
+        {
+          "caller": "calculedScoreC",
+          "callee": "pitchToToneC",
+          "lineNumber": 43
+        },
+        {
+          "caller": "calculedScoreC",
+          "callee": "fabs",
+          "lineNumber": 45
+        },
+        {
+          "caller": "calculedScoreC",
+          "callee": "max",
+          "lineNumber": 50
+        },
+        {
+          "caller": "calculedScoreC",
+          "callee": "min",
+          "lineNumber": 51
+        },
+        {
+          "caller": "handlePitchC",
+          "callee": "pitchToToneC",
+          "lineNumber": 63
+        },
+        {
+          "caller": "handlePitchC",
+          "callee": "pitchToToneC",
+          "lineNumber": 64
+        },
+        {
+          "caller": "handlePitchC",
+          "callee": "fabs",
+          "lineNumber": 73
+        },
+        {
+          "caller": "handlePitchC",
+          "callee": "pitchToToneC",
+          "lineNumber": 79
+        },
+        {
+          "caller": "handlePitchC",
+          "callee": "fabs",
+          "lineNumber": 80
+        },
+        {
+          "caller": "handlePitchC",
+          "callee": "pitchToToneC",
+          "lineNumber": 88
+        },
+        {
+          "caller": "handlePitchC",
+          "callee": "fabs",
+          "lineNumber": 89
+        }
+      ],
+      "metrics": {
+        "importCount": 1,
+        "exportCount": 4,
+        "functionCount": 4,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Al/Algorithm.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 18,
+      "nonEmptyLines": 14,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/DownloadedLyricsFile.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 29,
+      "nonEmptyLines": 25,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 188,
+      "nonEmptyLines": 171,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/DownloaderManager.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 84,
+      "nonEmptyLines": 74,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 80,
+      "nonEmptyLines": 69,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/Extentions.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 93,
+      "nonEmptyLines": 83,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/FileCache.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 142,
+      "nonEmptyLines": 130,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/LyricsArchiveContent.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 56,
+      "nonEmptyLines": 48,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/LyricsFileDownloader.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 415,
+      "nonEmptyLines": 371,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/LyricsFileDownloader+Info.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 15,
+      "nonEmptyLines": 13,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Downloader/LyricsFileDownloaderProtocol.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 97,
+      "nonEmptyLines": 86,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Events.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 71,
+      "nonEmptyLines": 63,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/KaraokeView.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 334,
+      "nonEmptyLines": 295,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Lyrics/FirstToneHintView.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 118,
+      "nonEmptyLines": 99,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Lyrics/LyricCell.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 185,
+      "nonEmptyLines": 161,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Lyrics/LyricLabel.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 81,
+      "nonEmptyLines": 72,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Lyrics/LyricMachine.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 179,
+      "nonEmptyLines": 157,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Lyrics/LyricMachine+Events.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 99,
+      "nonEmptyLines": 84,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Lyrics/LyricsView.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 300,
+      "nonEmptyLines": 269,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Model.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 158,
+      "nonEmptyLines": 138,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Other/DataStructs.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 81,
+      "nonEmptyLines": 64,
+      "metrics": {}
+    },
+    {
+      "path": "AgoraLyricsScore/Class/Other/Extensions.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 116,
+      "nonEmptyLines": 94,
+      "metrics": {}
+    }
+  ]
+}

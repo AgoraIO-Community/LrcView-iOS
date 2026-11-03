@@ -1,0 +1,75 @@
+{
+  "nodes": [
+    {
+      "id": "config:Demo/Demo/Resource/105780.xml",
+      "type": "config",
+      "name": "105780.xml",
+      "filePath": "Demo/Demo/Resource/105780.xml",
+      "summary": "歌曲“爷”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。用于 Demo 本地演示。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:Demo/Demo/Resource/123602.xml",
+      "type": "config",
+      "name": "123602.xml",
+      "filePath": "Demo/Demo/Resource/123602.xml",
+      "summary": "歌曲“有理想”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。用于 Demo 本地演示。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:Demo/Demo/Resource/146807.xml",
+      "type": "config",
+      "name": "146807.xml",
+      "filePath": "Demo/Demo/Resource/146807.xml",
+      "summary": "歌曲“盛夏的果实”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。用于 Demo 本地演示。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:Demo/Demo/Resource/235653.xml",
+      "type": "config",
+      "name": "235653.xml",
+      "filePath": "Demo/Demo/Resource/235653.xml",
+      "summary": "歌曲“一爱到底”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。用于 Demo 本地演示。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    },
+    {
+      "id": "config:Demo/Demo/Resource/745012.xml",
+      "type": "config",
+      "name": "745012.xml",
+      "filePath": "Demo/Demo/Resource/745012.xml",
+      "summary": "歌曲“十年”的 XML 歌词和音高测试素材，包含句子、音符时间与文字。用于 Demo 本地演示。",
+      "tags": [
+        "测试样本",
+        "xml",
+        "歌词音高"
+      ],
+      "complexity": "simple",
+      "languageNotes": "此节点是歌词/音高测试数据，节点类型沿用扫描器分类，不是运行时配置或产品说明。"
+    }
+  ],
+  "edges": []
+}

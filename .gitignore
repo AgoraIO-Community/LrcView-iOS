@@ -55,6 +55,7 @@ Demo/Demo/Config.swift
 # Local design previews and generated workspace checks
 .superpowers/
 IDEWorkspaceChecks.plist
+/work/
 
 # Keep only the SDK frameworks used by the demo podspec
 Demo/Vendor/AgoraRtcEngine_iOS/libs/*

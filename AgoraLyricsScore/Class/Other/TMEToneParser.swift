@@ -134,11 +134,12 @@ final class TMEToneParser {
     private func isCredit(_ content: String, name: String, singer: String) -> Bool {
         let text = content.trimmingCharacters(in: .whitespacesAndNewlines)
         if text.isEmpty { return true }
+        if !singer.isEmpty, text == singer { return true }
         if !name.isEmpty, (text == name ||
                            (text.hasPrefix(name + " - ") && !singer.isEmpty && text.contains(singer))) {
             return true
         }
-        return ["词：", "曲：", "作词：", "作曲：", "编曲：",
-                "词:", "曲:", "作词:", "作曲:", "编曲:"].contains { text.hasPrefix($0) }
+        return text.range(of: "^(词|曲|作词|作曲|编曲)\\s*[:：]",
+                          options: .regularExpression) != nil
     }
 }

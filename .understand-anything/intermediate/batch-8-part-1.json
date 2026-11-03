@@ -1,0 +1,1292 @@
+{
+  "nodes": [
+    {
+      "id": "file:AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "type": "file",
+      "name": "KrcParser.swift",
+      "filePath": "AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "summary": "解析 KRC 元信息及逐字毫秒时间，可合并独立 pitchDatas 数据并依据首个音高位置移除版权介绍行。",
+      "tags": [
+        "krc",
+        "逐字解析",
+        "音高合并"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Other/KrcParser.swift:KRCParser",
+      "type": "class",
+      "name": "KRCParser",
+      "filePath": "AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "lineRange": [
+        10,
+        172
+      ],
+      "summary": "解析 KRC 行字时间和可选独立参考音高文件的格式解析器。",
+      "tags": [
+        "krc",
+        "逐字解析",
+        "类型定义"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/KrcParser.swift:KRCParser.parse.withPitch",
+      "type": "function",
+      "name": "KRCParser.parse.withPitch",
+      "filePath": "AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "lineRange": [
+        13,
+        51
+      ],
+      "summary": "先解析 KRC，再通过 PitchParser 合并独立音高和前奏信息，按配置过滤版权句。",
+      "tags": [
+        "krc",
+        "逐字解析",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/KrcParser.swift:KRCParser.parse.lyrics",
+      "type": "function",
+      "name": "KRCParser.parse.lyrics",
+      "filePath": "AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "lineRange": [
+        53,
+        108
+      ],
+      "summary": "处理元信息和不同换行格式，解析逐字行并构建初始无音高歌词模型。",
+      "tags": [
+        "krc",
+        "逐字解析",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/KrcParser.swift:KRCParser.parseLine",
+      "type": "function",
+      "name": "KRCParser.parseLine",
+      "filePath": "AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "lineRange": [
+        115,
+        171
+      ],
+      "summary": "解析行开始与时长、逐字相对时间和词语，应用歌词偏移并生成行模型。",
+      "tags": [
+        "krc",
+        "逐字解析",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/KrcParser.swift:KRCParser.getMostCloseToFirstPitchIndex",
+      "type": "function",
+      "name": "KRCParser.getMostCloseToFirstPitchIndex",
+      "filePath": "AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "lineRange": [
+        175,
+        189
+      ],
+      "summary": "查找开始时间最接近首个参考音高的歌词行，用于过滤版权介绍。",
+      "tags": [
+        "krc",
+        "逐字解析",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "type": "file",
+      "name": "LineScoreRecorder.swift",
+      "filePath": "AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "summary": "独立公共逐行记分辅助类，按原始歌词行索引保存分数、计算总和并在 seek 后清零未来行；当前 TME 内部评分器使用自己的 lineScores，不依赖此类。",
+      "tags": [
+        "公共辅助类",
+        "分数记录",
+        "seek"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift:LineScoreRecorder",
+      "type": "class",
+      "name": "LineScoreRecorder",
+      "filePath": "AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "lineRange": [
+        10,
+        66
+      ],
+      "summary": "供业务独立记录歌词行得分及 seek 回滚的公共工具类。",
+      "tags": [
+        "公共辅助类",
+        "分数记录",
+        "类型定义"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift:LineScoreRecorder.LineScoreInfo",
+      "type": "class",
+      "name": "LineScoreRecorder.LineScoreInfo",
+      "filePath": "AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "lineRange": [
+        69,
+        89
+      ],
+      "summary": "保存单行开始时间、时长和当前分数的记录项。",
+      "tags": [
+        "公共辅助类",
+        "分数记录",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift:LineScoreRecorder.setLyricData",
+      "type": "function",
+      "name": "LineScoreRecorder.setLyricData",
+      "filePath": "AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "lineRange": [
+        14,
+        24
+      ],
+      "summary": "按传入模型所有展示行建立零分记录。",
+      "tags": [
+        "公共辅助类",
+        "分数记录",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift:LineScoreRecorder.setLineScore",
+      "type": "function",
+      "name": "LineScoreRecorder.setLineScore",
+      "filePath": "AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "lineRange": [
+        31,
+        40
+      ],
+      "summary": "更新指定原始行索引的分数并返回所有已记分行的总分。",
+      "tags": [
+        "公共辅助类",
+        "分数记录",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift:LineScoreRecorder.seek",
+      "type": "function",
+      "name": "LineScoreRecorder.seek",
+      "filePath": "AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "lineRange": [
+        45,
+        56
+      ],
+      "summary": "清零跳转位置及之后开始的行分数，并返回保留分数总和。",
+      "tags": [
+        "公共辅助类",
+        "分数记录",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Other/Log.swift",
+      "type": "file",
+      "name": "Log.swift",
+      "filePath": "AgoraLyricsScore/Class/Other/Log.swift",
+      "summary": "SDK 日志静态入口及串行输出管理器，将错误、信息、调试和警告附带格式化时间分发给已配置 ILogger。",
+      "tags": [
+        "日志",
+        "串行队列",
+        "输出分发"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Other/Log.swift:Log",
+      "type": "class",
+      "name": "Log",
+      "filePath": "AgoraLyricsScore/Class/Other/Log.swift",
+      "lineRange": [
+        11,
+        42
+      ],
+      "summary": "为各组件提供错误、信息、调试、警告和日志器配置的统一静态入口。",
+      "tags": [
+        "日志",
+        "串行队列",
+        "类型定义"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Other/Log.swift:LogManager",
+      "type": "class",
+      "name": "LogManager",
+      "filePath": "AgoraLyricsScore/Class/Other/Log.swift",
+      "lineRange": [
+        44,
+        118
+      ],
+      "summary": "在串行队列格式化日志时间并向多个 ILogger 输出。",
+      "tags": [
+        "日志",
+        "串行队列",
+        "类型定义"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/Log.swift:LogManager.error",
+      "type": "function",
+      "name": "LogManager.error",
+      "filePath": "AgoraLyricsScore/Class/Other/Log.swift",
+      "lineRange": [
+        55,
+        73
+      ],
+      "summary": "从原始错误中选择可读文本并交给错误日志入口。",
+      "tags": [
+        "日志",
+        "串行队列",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/Log.swift:LogManager.log.enqueue",
+      "type": "function",
+      "name": "LogManager.log.enqueue",
+      "filePath": "AgoraLyricsScore/Class/Other/Log.swift",
+      "lineRange": [
+        103,
+        111
+      ],
+      "summary": "异步排队日志，过滤没有输出器的情况并生成时间字符串。",
+      "tags": [
+        "日志",
+        "串行队列",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Other/Logger.swift",
+      "type": "file",
+      "name": "Logger.swift",
+      "filePath": "AgoraLyricsScore/Class/Other/Logger.swift",
+      "summary": "实现 ILogger 的控制台和轮转文件输出器，文件日志通过 AgoraComponetLog 存储并转换日志等级。",
+      "tags": [
+        "日志输出",
+        "控制台",
+        "文件轮转"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Other/Logger.swift:ConsoleLogger",
+      "type": "class",
+      "name": "ConsoleLogger",
+      "filePath": "AgoraLyricsScore/Class/Other/Logger.swift",
+      "lineRange": [
+        13,
+        22
+      ],
+      "summary": "输出带时间、组件标记和可选标签的控制台日志。",
+      "tags": [
+        "日志输出",
+        "控制台",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Other/Logger.swift:FileLogger",
+      "type": "class",
+      "name": "FileLogger",
+      "filePath": "AgoraLyricsScore/Class/Other/Logger.swift",
+      "lineRange": [
+        26,
+        60
+      ],
+      "summary": "以单文件一 MiB、最多四个文件的默认策略写出组件日志。",
+      "tags": [
+        "日志输出",
+        "控制台",
+        "类型定义"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/Logger.swift:FileLogger.init.default",
+      "type": "function",
+      "name": "FileLogger.init.default",
+      "filePath": "AgoraLyricsScore/Class/Other/Logger.swift",
+      "lineRange": [
+        33,
+        40
+      ],
+      "summary": "创建默认轮转文件日志器。",
+      "tags": [
+        "日志输出",
+        "控制台",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/Logger.swift:FileLogger.init.path",
+      "type": "function",
+      "name": "FileLogger.init.path",
+      "filePath": "AgoraLyricsScore/Class/Other/Logger.swift",
+      "lineRange": [
+        44,
+        51
+      ],
+      "summary": "使用调用方指定目录创建文件日志器。",
+      "tags": [
+        "日志输出",
+        "控制台",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/Logger.swift:FileLogger.onLog",
+      "type": "function",
+      "name": "FileLogger.onLog",
+      "filePath": "AgoraLyricsScore/Class/Other/Logger.swift",
+      "lineRange": [
+        53,
+        59
+      ],
+      "summary": "转换日志等级并把日志交给底层文件输出器。",
+      "tags": [
+        "日志输出",
+        "控制台",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "type": "file",
+      "name": "LrcParser.swift",
+      "filePath": "AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "summary": "解析普通或增强 LRC 的行与字时间并补全相邻时长；单独的 LRC 结果 hasPitch=false，TME 计分走专用 TMEToneParser 合并参考音高。",
+      "tags": [
+        "lrc",
+        "显示解析",
+        "格式识别"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Other/LrcParser.swift:LrcParser",
+      "type": "class",
+      "name": "LrcParser",
+      "filePath": "AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "lineRange": [
+        24,
+        178
+      ],
+      "summary": "将 UTF-8 LRC 时间戳及可选增强逐字时间解析为歌词模型。",
+      "tags": [
+        "lrc",
+        "显示解析",
+        "类型定义"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/LrcParser.swift:LrcParser.parseLyricData",
+      "type": "function",
+      "name": "LrcParser.parseLyricData",
+      "filePath": "AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "lineRange": [
+        32,
+        39
+      ],
+      "summary": "清空旧行状态，解码 UTF-8 并进入 LRC 文本解析。",
+      "tags": [
+        "lrc",
+        "显示解析",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/LrcParser.swift:LrcParser.parse",
+      "type": "function",
+      "name": "LrcParser.parse",
+      "filePath": "AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "lineRange": [
+        41,
+        120
+      ],
+      "summary": "提取行时间戳、可选增强词时间，按下一行补全时长并构建无音高歌词模型。",
+      "tags": [
+        "lrc",
+        "显示解析",
+        "函数"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/LrcParser.swift:LrcParser.containsWordStartTime",
+      "type": "function",
+      "name": "LrcParser.containsWordStartTime",
+      "filePath": "AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "lineRange": [
+        123,
+        134
+      ],
+      "summary": "用正则检测增强 LRC 的逐字起始时间标记。",
+      "tags": [
+        "lrc",
+        "显示解析",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/LrcParser.swift:LrcParser.parseLineStringOfEnhancedFormat",
+      "type": "function",
+      "name": "LrcParser.parseLineStringOfEnhancedFormat",
+      "filePath": "AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "lineRange": [
+        136,
+        164
+      ],
+      "summary": "拆解增强 LRC 的词时间和文本，以下一字时间补齐前一个音符时长。",
+      "tags": [
+        "lrc",
+        "显示解析",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/LrcParser.swift:LrcParser.parseTime",
+      "type": "function",
+      "name": "LrcParser.parseTime",
+      "filePath": "AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "lineRange": [
+        166,
+        176
+      ],
+      "summary": "把分秒与小数时间戳转换为内部毫秒数。",
+      "tags": [
+        "lrc",
+        "显示解析",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Other/Parser.swift",
+      "type": "file",
+      "name": "Parser.swift",
+      "filePath": "AgoraLyricsScore/Class/Other/Parser.swift",
+      "summary": "根据文本特征检测 XML、KRC 与 LRC，转交对应解析器；此通用入口不负责 TME 数组音高 JSON 与 LRC 的合并。",
+      "tags": [
+        "解析入口",
+        "格式分派",
+        "歌词"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Other/Parser.swift:Parser",
+      "type": "class",
+      "name": "Parser",
+      "filePath": "AgoraLyricsScore/Class/Other/Parser.swift",
+      "lineRange": [
+        10,
+        89
+      ],
+      "summary": "通用歌词格式识别和解析分派器。",
+      "tags": [
+        "解析入口",
+        "格式分派",
+        "类型定义"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/Parser.swift:Parser.parseLyricData",
+      "type": "function",
+      "name": "Parser.parseLyricData",
+      "filePath": "AgoraLyricsScore/Class/Other/Parser.swift",
+      "lineRange": [
+        12,
+        40
+      ],
+      "summary": "拒绝空输入并按识别格式调用 KRCParser、XmlParser 或 LrcParser。",
+      "tags": [
+        "解析入口",
+        "格式分派",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/Parser.swift:Parser.detectLyricFormat",
+      "type": "function",
+      "name": "Parser.detectLyricFormat",
+      "filePath": "AgoraLyricsScore/Class/Other/Parser.swift",
+      "lineRange": [
+        49,
+        86
+      ],
+      "summary": "利用 LRC 时间戳、KRC 元信息和 XML 标签判断歌词文件类型。",
+      "tags": [
+        "解析入口",
+        "格式分派",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Other/PitchParser.swift",
+      "type": "file",
+      "name": "PitchParser.swift",
+      "filePath": "AgoraLyricsScore/Class/Other/PitchParser.swift",
+      "summary": "解析 KRC 外部参考音高对象中的 pitchDatas 数组，支持整数和浮点音高，创建 KrcPitchData；其结构不同于 TME 的 st/d/p 数组。",
+      "tags": [
+        "krc",
+        "音高解析",
+        "json"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Other/PitchParser.swift:PitchParser",
+      "type": "class",
+      "name": "PitchParser",
+      "filePath": "AgoraLyricsScore/Class/Other/PitchParser.swift",
+      "lineRange": [
+        10,
+        63
+      ],
+      "summary": "解析 pitchDatas 对象格式的独立 KRC 音高文件。",
+      "tags": [
+        "krc",
+        "音高解析",
+        "类型定义"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/PitchParser.swift:PitchParser.parse",
+      "type": "function",
+      "name": "PitchParser.parse",
+      "filePath": "AgoraLyricsScore/Class/Other/PitchParser.swift",
+      "lineRange": [
+        13,
+        62
+      ],
+      "summary": "读取 JSON pitchDatas 数组，跳过缺失字段的行并构造参考音高列表。",
+      "tags": [
+        "krc",
+        "音高解析",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Other/ProgressChecker.swift",
+      "type": "file",
+      "name": "ProgressChecker.swift",
+      "filePath": "AgoraLyricsScore/Class/Other/ProgressChecker.swift",
+      "summary": "每秒检查播放器毫秒进度是否继续推进，仅在暂停状态首次出现时回调主线程，供 KaraokeView 停止游标和粒子动画。",
+      "tags": [
+        "暂停检测",
+        "播放器进度",
+        "定时器"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Other/ProgressChecker.swift:ProgressCheckerDelegate",
+      "type": "class",
+      "name": "ProgressCheckerDelegate",
+      "filePath": "AgoraLyricsScore/Class/Other/ProgressChecker.swift",
+      "lineRange": [
+        10,
+        12
+      ],
+      "summary": "接收进度暂停通知的内部委托协议。",
+      "tags": [
+        "暂停检测",
+        "播放器进度",
+        "类型定义"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Other/ProgressChecker.swift:ProgressChecker",
+      "type": "class",
+      "name": "ProgressChecker",
+      "filePath": "AgoraLyricsScore/Class/Other/ProgressChecker.swift",
+      "lineRange": [
+        15,
+        97
+      ],
+      "summary": "在串行队列维护最近两次进度与一秒周期检查定时器。",
+      "tags": [
+        "暂停检测",
+        "播放器进度",
+        "类型定义"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/ProgressChecker.swift:ProgressChecker._check",
+      "type": "function",
+      "name": "ProgressChecker._check",
+      "filePath": "AgoraLyricsScore/Class/Other/ProgressChecker.swift",
+      "lineRange": [
+        57,
+        71
+      ],
+      "summary": "比较当前与上次非零进度，仅在首次停滞时通知暂停。",
+      "tags": [
+        "暂停检测",
+        "播放器进度",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/ProgressChecker.swift:ProgressChecker.invokeProgressCheckerDidProgressPause",
+      "type": "function",
+      "name": "ProgressChecker.invokeProgressCheckerDidProgressPause",
+      "filePath": "AgoraLyricsScore/Class/Other/ProgressChecker.swift",
+      "lineRange": [
+        100,
+        110
+      ],
+      "summary": "把暂停事件投递到主线程委托。",
+      "tags": [
+        "暂停检测",
+        "播放器进度",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "type": "file",
+      "name": "TMEToneParser.swift",
+      "filePath": "AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "summary": "把 TME 的 st/d/p 音高数组与 UTF-8 LRC 合并：st/d 为毫秒，p 转为 Hz；裁剪跨行音符、跳过版权行，保留展示 lines 并单列有音符的 scoringLines。",
+      "tags": [
+        "tme",
+        "参考音高",
+        "计分行"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Other/TMEToneParser.swift:TMEToneParser",
+      "type": "class",
+      "name": "TMEToneParser",
+      "filePath": "AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "lineRange": [
+        4,
+        144
+      ],
+      "summary": "TME 音高 JSON 与 LRC 的专用合并解析器，输出可用内部计分的 LyricModel。",
+      "tags": [
+        "tme",
+        "参考音高",
+        "类型定义"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/TMEToneParser.swift:TMEToneParser.parse",
+      "type": "function",
+      "name": "TMEToneParser.parse",
+      "filePath": "AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "lineRange": [
+        11,
+        60
+      ],
+      "summary": "将合法音符绑定到对应 LRC 行并限制到下一行开始，按参考音符筛出 scoringLines，构建有音高模型。",
+      "tags": [
+        "tme",
+        "参考音高",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/TMEToneParser.swift:TMEToneParser.parseNote",
+      "type": "function",
+      "name": "TMEToneParser.parseNote",
+      "filePath": "AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "lineRange": [
+        62,
+        75
+      ],
+      "summary": "接收数字或数字字符串 st/d/p，拒绝非法时长或溢出，并用 55×(2^((p−32)/12)−10^-6) 转成 Hz。",
+      "tags": [
+        "tme",
+        "参考音高",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/TMEToneParser.swift:TMEToneParser.parseLyrics",
+      "type": "function",
+      "name": "TMEToneParser.parseLyrics",
+      "filePath": "AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "lineRange": [
+        84,
+        132
+      ],
+      "summary": "解析标题、歌手与 1–3 位小数的 LRC 毫秒时间，排序歌词并用相邻行补齐时长。",
+      "tags": [
+        "tme",
+        "参考音高",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Other/TMEToneParser.swift:TMEToneParser.isCredit",
+      "type": "function",
+      "name": "TMEToneParser.isCredit",
+      "filePath": "AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "lineRange": [
+        134,
+        143
+      ],
+      "summary": "过滤空白、歌曲标题和词曲编曲署名，避免介绍文字进入参考音符计分。",
+      "tags": [
+        "tme",
+        "参考音高",
+        "函数"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "target": "class:AgoraLyricsScore/Class/Other/KrcParser.swift:KRCParser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/KrcParser.swift:KRCParser.parse.withPitch",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/KrcParser.swift:KRCParser.parse.lyrics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/KrcParser.swift:KRCParser.parseLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/KrcParser.swift:KRCParser.getMostCloseToFirstPitchIndex",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "target": "file:AgoraLyricsScore/Class/Model.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/PitchParser.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/Extensions.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "target": "class:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift:LineScoreRecorder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "target": "class:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift:LineScoreRecorder",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "target": "class:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift:LineScoreRecorder.LineScoreInfo",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift:LineScoreRecorder.setLyricData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift:LineScoreRecorder.setLyricData",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift:LineScoreRecorder.setLineScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift:LineScoreRecorder.setLineScore",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift:LineScoreRecorder.seek",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift:LineScoreRecorder.seek",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LineScoreRecorder.swift",
+      "target": "file:AgoraLyricsScore/Class/Model.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Log.swift",
+      "target": "class:AgoraLyricsScore/Class/Other/Log.swift:Log",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Log.swift",
+      "target": "class:AgoraLyricsScore/Class/Other/Log.swift:LogManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Log.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/Log.swift:LogManager.error",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Log.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/Log.swift:LogManager.log.enqueue",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Log.swift",
+      "target": "file:AgoraLyricsScore/Class/Events.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Logger.swift",
+      "target": "class:AgoraLyricsScore/Class/Other/Logger.swift:ConsoleLogger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Logger.swift",
+      "target": "class:AgoraLyricsScore/Class/Other/Logger.swift:ConsoleLogger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Logger.swift",
+      "target": "class:AgoraLyricsScore/Class/Other/Logger.swift:FileLogger",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Logger.swift",
+      "target": "class:AgoraLyricsScore/Class/Other/Logger.swift:FileLogger",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Logger.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/Logger.swift:FileLogger.init.default",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Logger.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/Logger.swift:FileLogger.init.default",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Logger.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/Logger.swift:FileLogger.init.path",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Logger.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/Logger.swift:FileLogger.init.path",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Logger.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/Logger.swift:FileLogger.onLog",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Logger.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/Logger.swift:FileLogger.onLog",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Logger.swift",
+      "target": "file:AgoraLyricsScore/Class/Events.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "target": "class:AgoraLyricsScore/Class/Other/LrcParser.swift:LrcParser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/LrcParser.swift:LrcParser.parseLyricData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/LrcParser.swift:LrcParser.parse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/LrcParser.swift:LrcParser.containsWordStartTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/LrcParser.swift:LrcParser.parseLineStringOfEnhancedFormat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/LrcParser.swift:LrcParser.parseTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "target": "file:AgoraLyricsScore/Class/Model.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/Extensions.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Parser.swift",
+      "target": "class:AgoraLyricsScore/Class/Other/Parser.swift:Parser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Parser.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/Parser.swift:Parser.parseLyricData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Parser.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/Parser.swift:Parser.detectLyricFormat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Parser.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/LrcParser.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Parser.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/KrcParser.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/Parser.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/XmlParser.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/PitchParser.swift",
+      "target": "class:AgoraLyricsScore/Class/Other/PitchParser.swift:PitchParser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/PitchParser.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/PitchParser.swift:PitchParser.parse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/PitchParser.swift",
+      "target": "file:AgoraLyricsScore/Class/Model.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/ProgressChecker.swift",
+      "target": "class:AgoraLyricsScore/Class/Other/ProgressChecker.swift:ProgressCheckerDelegate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/ProgressChecker.swift",
+      "target": "class:AgoraLyricsScore/Class/Other/ProgressChecker.swift:ProgressChecker",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/ProgressChecker.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/ProgressChecker.swift:ProgressChecker._check",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/ProgressChecker.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/ProgressChecker.swift:ProgressChecker.invokeProgressCheckerDidProgressPause",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "target": "class:AgoraLyricsScore/Class/Other/TMEToneParser.swift:TMEToneParser",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/TMEToneParser.swift:TMEToneParser.parse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/TMEToneParser.swift:TMEToneParser.parseNote",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/TMEToneParser.swift:TMEToneParser.parseLyrics",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "target": "function:AgoraLyricsScore/Class/Other/TMEToneParser.swift:TMEToneParser.isCredit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "target": "file:AgoraLyricsScore/Class/Model.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/Extensions.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:AgoraLyricsScore/Class/Other/TMEToneParser.swift:TMEToneParser.parse",
+      "target": "function:AgoraLyricsScore/Class/Other/TMEToneParser.swift:TMEToneParser.parseLyrics",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:AgoraLyricsScore/Class/Other/TMEToneParser.swift:TMEToneParser.parse",
+      "target": "function:AgoraLyricsScore/Class/Other/TMEToneParser.swift:TMEToneParser.parseNote",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:AgoraLyricsScore/Class/Other/TMEToneParser.swift:TMEToneParser.parse",
+      "target": "function:AgoraLyricsScore/Class/Other/TMEToneParser.swift:TMEToneParser.isCredit",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:AgoraLyricsScore/Class/Other/Parser.swift:Parser.parseLyricData",
+      "target": "function:AgoraLyricsScore/Class/Other/LrcParser.swift:LrcParser.parseLyricData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:AgoraLyricsScore/Class/Other/Parser.swift:Parser.parseLyricData",
+      "target": "function:AgoraLyricsScore/Class/Other/XmlParser.swift:XmlParser.parseLyricData",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:AgoraLyricsScore/Class/Other/Parser.swift:Parser.parseLyricData",
+      "target": "function:AgoraLyricsScore/Class/Other/KrcParser.swift:KRCParser.parse.withPitch",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:AgoraLyricsScore/Class/Other/KrcParser.swift:KRCParser.parse.withPitch",
+      "target": "function:AgoraLyricsScore/Class/Other/PitchParser.swift:PitchParser.parse",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "class:AgoraLyricsScore/Class/Other/Logger.swift:ConsoleLogger",
+      "target": "class:AgoraLyricsScore/Class/Events.swift:ILogger",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    },
+    {
+      "source": "class:AgoraLyricsScore/Class/Other/Logger.swift:FileLogger",
+      "target": "class:AgoraLyricsScore/Class/Events.swift:ILogger",
+      "type": "implements",
+      "direction": "forward",
+      "weight": 0.9
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "projectRoot": "/Users/weihognqin/Documents/work/KLyrics/LrcView-iOS",
+  "batchFiles": [
+    {
+      "path": "Demo/Demo/Resource/105780.xml",
+      "language": "xml",
+      "sizeLines": 900,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Resource/123602.xml",
+      "language": "xml",
+      "sizeLines": 1325,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Resource/146807.xml",
+      "language": "xml",
+      "sizeLines": 961,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Resource/235653.xml",
+      "language": "xml",
+      "sizeLines": 1119,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Resource/745012.xml",
+      "language": "xml",
+      "sizeLines": 978,
+      "fileCategory": "config"
+    }
+  ],
+  "batchImportData": {
+    "Demo/Demo/Resource/105780.xml": [],
+    "Demo/Demo/Resource/123602.xml": [],
+    "Demo/Demo/Resource/146807.xml": [],
+    "Demo/Demo/Resource/235653.xml": [],
+    "Demo/Demo/Resource/745012.xml": []
+  },
+  "neighborMap": {}
+}

@@ -72,6 +72,25 @@ preparation.handleResponse(requestId: requestId, jsonOption: jsonOption,
 
 调用方持有 preparation；`prepare`、`handleResponse`、`cancel` 从主线程调用，状态与完成回调也在主线程。它通过业务的发送闭包请求 `song-info`，选择匹配原始 songId 的 pitch/LRC 资料，用注入的 URLSession 下载并调用解析闭包。`cancel` 会过滤旧回包、取消下载并清理专属临时目录。该组件不创建 RTC/MCC，不控制播放器。完整 Demo 接线见 [TME_SCORING](../Demo/TME_SCORING.md)。
 
+默认采用严格模式：歌词或音高准备失败通过 `onCompletion(.failure)` 返回。需要保留有效歌词时显式设置 `allowLyricsOnly = true`、提供 `parseLyrics: (String) -> Model?`，并处理 `onLyricsOnly(model, originalPitchError)`；此路径不再调用 `onCompletion`。例如：
+
+```swift
+preparation.allowLyricsOnly = true
+preparation.parseLyrics = { path in
+    guard let data = try? Data(contentsOf: URL(fileURLWithPath: path)) else { return nil }
+    return KaraokeView.parseLyricData(lyricFileData: data)
+}
+preparation.onLyricsOnly = { model, reason in
+    karaokeView.setLyricData(data: model, usingInternalScoring: true)
+    karaokeView.scoringEnabled = false
+    // 显示音高失败原因，再解除业务播放门控。
+}
+```
+
+`requestTimeout` 默认 15 秒，`downloadTimeout` 默认每个文件 30 秒，均按经过时间限制，超时返回 `.timeout`。成功结果的临时文件保留到下次准备、取消或释放；失败、取消会清理。媒体打开和预加载的超时由业务管理。
+
+`KaraokeDelegate.onKaraokeView(view:shouldSeekTo:) -> Bool` 为可选的跳转确认回调。接入方在这里提交播放器 seek 并返回是否接受；拒绝时保留已有得分和原歌词位置。`karaokeView.seek(to:)` 可让跳过前奏走同一路径。已有只实现 `didDragTo` 的接入方保持原行为；采用确认回调时，不要在 `didDragTo` 重复提交 seek。
+
 ## 验证迁移
 
 ```bash

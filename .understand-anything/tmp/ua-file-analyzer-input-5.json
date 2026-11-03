@@ -1,0 +1,64 @@
+{
+  "projectRoot": "/Users/weihognqin/Documents/work/KLyrics/LrcView-iOS",
+  "batchFiles": [
+    {
+      "path": "docs/superpowers/specs/2026-09-10-download-temp-file-safety-design.md",
+      "language": "markdown",
+      "sizeLines": 84,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-23-iphone-online-karaoke-design.md",
+      "language": "markdown",
+      "sizeLines": 147,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-24-restore-legacy-demo-design.md",
+      "language": "markdown",
+      "sizeLines": 28,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-28-local-mcc-config-design.md",
+      "language": "markdown",
+      "sizeLines": 30,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-29-tme-response-parser-design.md",
+      "language": "markdown",
+      "sizeLines": 50,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-29-tme-tone-data-design.md",
+      "language": "markdown",
+      "sizeLines": 25,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-30-tme-demo-scoring-design.md",
+      "language": "markdown",
+      "sizeLines": 41,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-30-tme-microphone-permission-design.md",
+      "language": "markdown",
+      "sizeLines": 21,
+      "fileCategory": "docs"
+    }
+  ],
+  "batchImportData": {
+    "docs/superpowers/specs/2026-09-10-download-temp-file-safety-design.md": [],
+    "docs/superpowers/specs/2026-09-23-iphone-online-karaoke-design.md": [],
+    "docs/superpowers/specs/2026-09-24-restore-legacy-demo-design.md": [],
+    "docs/superpowers/specs/2026-09-28-local-mcc-config-design.md": [],
+    "docs/superpowers/specs/2026-09-29-tme-response-parser-design.md": [],
+    "docs/superpowers/specs/2026-09-29-tme-tone-data-design.md": [],
+    "docs/superpowers/specs/2026-09-30-tme-demo-scoring-design.md": [],
+    "docs/superpowers/specs/2026-09-30-tme-microphone-permission-design.md": []
+  },
+  "neighborMap": {}
+}

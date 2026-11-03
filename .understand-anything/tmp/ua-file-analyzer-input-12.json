@@ -1,0 +1,182 @@
+{
+  "projectRoot": "/Users/weihognqin/Documents/work/KLyrics/LrcView-iOS",
+  "batchFiles": [
+    {
+      "path": "Demo/Demo/Base.lproj/Main.storyboard",
+      "language": "storyboard",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Config.swift",
+      "language": "swift",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Demo-Bridging-Header.h",
+      "language": "c",
+      "sizeLines": 5,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Info.plist",
+      "language": "xml",
+      "sizeLines": 31,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/localConfig.example.swift",
+      "language": "swift",
+      "sizeLines": 12,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Extensions.swift",
+      "language": "swift",
+      "sizeLines": 70,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Log/Log.swift",
+      "language": "swift",
+      "sizeLines": 50,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/AccessProvider.swift",
+      "language": "swift",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/LyricsCutter.swift",
+      "language": "swift",
+      "sizeLines": 136,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/MccManager.swift",
+      "language": "swift",
+      "sizeLines": 326,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/MccManagerEx.swift",
+      "language": "swift",
+      "sizeLines": 384,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "language": "swift",
+      "sizeLines": 68,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/SongSourceProvider.swift",
+      "language": "swift",
+      "sizeLines": 66,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TmeManager.swift",
+      "language": "swift",
+      "sizeLines": 452,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift",
+      "language": "swift",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEParser.swift",
+      "language": "swift",
+      "sizeLines": 124,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "language": "swift",
+      "sizeLines": 110,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "language": "swift",
+      "sizeLines": 40,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEResponseTracker.swift",
+      "language": "swift",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "language": "swift",
+      "sizeLines": 189,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Other/Utils/TmeSongCatalog.swift",
+      "language": "swift",
+      "sizeLines": 36,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Resource/lrc.lrc",
+      "language": "lrc",
+      "sizeLines": 80,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/SceneDelegate.swift",
+      "language": "swift",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/AudienceVC.swift",
+      "language": "swift",
+      "sizeLines": 205,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/AVPlayerTestVC.swift",
+      "language": "swift",
+      "sizeLines": 73,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "Demo/Demo/Base.lproj/Main.storyboard": [],
+    "Demo/Demo/Config.swift": [],
+    "Demo/Demo/Demo-Bridging-Header.h": [],
+    "Demo/Demo/Info.plist": [],
+    "Demo/Demo/localConfig.example.swift": [],
+    "Demo/Demo/Other/Extensions.swift": [],
+    "Demo/Demo/Other/Log/Log.swift": [],
+    "Demo/Demo/Other/Utils/AccessProvider.swift": [],
+    "Demo/Demo/Other/Utils/LyricsCutter.swift": [],
+    "Demo/Demo/Other/Utils/MccManager.swift": [],
+    "Demo/Demo/Other/Utils/MccManagerEx.swift": [],
+    "Demo/Demo/Other/Utils/ProgressProvider.swift": [],
+    "Demo/Demo/Other/Utils/SongSourceProvider.swift": [],
+    "Demo/Demo/Other/Utils/TmeManager.swift": [],
+    "Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift": [],
+    "Demo/Demo/Other/Utils/TMEParser.swift": [],
+    "Demo/Demo/Other/Utils/TMEParserModels.swift": [],
+    "Demo/Demo/Other/Utils/TMEPlaybackGate.swift": [],
+    "Demo/Demo/Other/Utils/TMEResponseTracker.swift": [],
+    "Demo/Demo/Other/Utils/TMEScoringPreparation.swift": [],
+    "Demo/Demo/Other/Utils/TmeSongCatalog.swift": [],
+    "Demo/Demo/Resource/lrc.lrc": [],
+    "Demo/Demo/SceneDelegate.swift": [],
+    "Demo/Demo/VC/AudienceVC.swift": [],
+    "Demo/Demo/VC/AVPlayerTestVC.swift": []
+  }
+}

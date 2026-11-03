@@ -1,0 +1,212 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 25,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "Demo/Demo/VC/CheckLyric/CheckLyricVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 156,
+      "nonEmptyLines": 131,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/CheckLyric/SelectedLyricVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 145,
+      "nonEmptyLines": 135,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/DownloadVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 99,
+      "nonEmptyLines": 87,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/EmitterVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 132,
+      "nonEmptyLines": 114,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/FirstToneHintViewTestVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 52,
+      "nonEmptyLines": 43,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/GCDTimer.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 114,
+      "nonEmptyLines": 106,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/HostVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 319,
+      "nonEmptyLines": 268,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/IncentiveVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 44,
+      "nonEmptyLines": 35,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/LyricLabelVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 48,
+      "nonEmptyLines": 41,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/LyricsTestVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 261,
+      "nonEmptyLines": 218,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 271,
+      "nonEmptyLines": 244,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 229,
+      "nonEmptyLines": 207,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 156,
+      "nonEmptyLines": 138,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 327,
+      "nonEmptyLines": 297,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/MainVCEx/MainTestVCEx+Debug.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 44,
+      "nonEmptyLines": 38,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/MiniSizeVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 568,
+      "nonEmptyLines": 505,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/NoLyricsTestVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 39,
+      "nonEmptyLines": 29,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/OCVC.h",
+      "language": "c",
+      "fileCategory": "code",
+      "totalLines": 16,
+      "nonEmptyLines": 11,
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0
+      }
+    },
+    {
+      "path": "Demo/Demo/VC/OCVC.m",
+      "language": "m",
+      "fileCategory": "code",
+      "totalLines": 75,
+      "nonEmptyLines": 56,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 446,
+      "nonEmptyLines": 392,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 149,
+      "nonEmptyLines": 123,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/ProfileVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 60,
+      "nonEmptyLines": 49,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/QiangChangVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 559,
+      "nonEmptyLines": 496,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/ScoreAniVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 28,
+      "nonEmptyLines": 22,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/VC/SearchVC.swift",
+      "language": "swift",
+      "fileCategory": "code",
+      "totalLines": 106,
+      "nonEmptyLines": 81,
+      "metrics": {}
+    }
+  ]
+}

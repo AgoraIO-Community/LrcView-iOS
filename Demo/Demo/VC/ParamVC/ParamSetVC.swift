@@ -20,6 +20,9 @@ class ParamSetVC: UIViewController {
     var list = [Section]()
     let param = Param.default
     weak var delegate: ParamSetVCDelegate?
+    /// Set only for the shared singing page; legacy parameter screens retain their behavior.
+    var singingService: DemoSingingService?
+    private let serviceControl = UISegmentedControl(items: ["音集协", "TME"])
     
     override func viewDidLoad() {
         super.viewDidLoad()
@@ -27,6 +30,7 @@ class ParamSetVC: UIViewController {
         createData()
         setupUI()
         commonInit()
+        configureSingingService()
     }
     
     func createData() {
@@ -103,6 +107,43 @@ class ParamSetVC: UIViewController {
         tableview.register(UITableViewCell.self, forCellReuseIdentifier: "cell")
         tableview.dataSource = self
         tableview.delegate = self
+        tableview.reloadData()
+    }
+
+    private func configureSingingService() {
+        guard let service = singingService else { return }
+        noPitchFileButton.isHidden = true
+        param.otherConfig.lyricFileType = service == .mcc ? .xml : .lrc
+        serviceControl.selectedSegmentIndex = service == .mcc ? 0 : 1
+        serviceControl.addTarget(self, action: #selector(serviceChanged), for: .valueChanged)
+        serviceControl.accessibilityLabel = "演唱服务"
+
+        let header = UIView(frame: CGRect(x: 0, y: 0, width: view.bounds.width, height: 100))
+        let label = UILabel()
+        label.text = "演唱服务"
+        label.font = .preferredFont(forTextStyle: .headline)
+        [label, serviceControl].forEach {
+            header.addSubview($0)
+            $0.translatesAutoresizingMaskIntoConstraints = false
+        }
+        NSLayoutConstraint.activate([
+            label.topAnchor.constraint(equalTo: header.topAnchor, constant: 12),
+            label.leadingAnchor.constraint(equalTo: header.leadingAnchor, constant: 16),
+            label.trailingAnchor.constraint(equalTo: header.trailingAnchor, constant: -16),
+            serviceControl.topAnchor.constraint(equalTo: label.bottomAnchor, constant: 12),
+            serviceControl.leadingAnchor.constraint(equalTo: label.leadingAnchor),
+            serviceControl.trailingAnchor.constraint(equalTo: label.trailingAnchor),
+            serviceControl.bottomAnchor.constraint(equalTo: header.bottomAnchor, constant: -12)
+        ])
+        tableview.tableHeaderView = header
+        tableview.reloadData()
+    }
+
+    @objc private func serviceChanged() {
+        let service: DemoSingingService = serviceControl.selectedSegmentIndex == 1 ? .tme : .mcc
+        singingService = service
+        service.save()
+        param.otherConfig.lyricFileType = service == .mcc ? .xml : .lrc
         tableview.reloadData()
     }
     
@@ -256,6 +297,7 @@ class ParamSetVC: UIViewController {
     }
     
     func update(indexPath: IndexPath) {
+        if singingService != nil && indexPath.section == 3 && indexPath.row == 0 { return }
         if indexPath.section == 0 {
             if indexPath.row == 0 { /** karaokeView.backgroundImage **/
                 param.karaoke.backgroundImage = param.karaoke.backgroundImage != nil ? nil : UIImage(named: "ktv_top_bgIcon")
@@ -435,12 +477,16 @@ extension ParamSetVC: UITableViewDelegate, UITableViewDataSource {
         cell.detailTextLabel?.font = .systemFont(ofSize: 16)
         cell.backgroundColor = .white
         configCell(indexPath: indexPath, cell: cell)
+        if singingService != nil && indexPath.section == 3 && indexPath.row == 0 {
+            cell.accessoryType = .none
+            cell.selectionStyle = .none
+        }
         return cell
     }
     
     func tableView(_ tableView: UITableView, didSelectRowAt indexPath: IndexPath) {
+        tableView.deselectRow(at: indexPath, animated: true)
         update(indexPath: indexPath)
         tableView.reloadData()
     }
 }
-

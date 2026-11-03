@@ -1,0 +1,29 @@
+import fs from 'node:fs';
+const base = new URL('../', import.meta.url);
+const input = JSON.parse(fs.readFileSync(new URL('tmp/ua-tour-input.json', base)));
+const lookup = new Map(input.nodes.map(n => [n.filePath,n.id]));
+const sdk = 'AgoraLyricsScore/Class/';
+const demo = 'Demo/Demo/';
+const utils = demo + 'Other/Utils/';
+const steps = [
+  ['项目概览与接入目标', '从 README 理解这是同时提供歌词显示、音准视图和逐句评分的 iOS 组件。重点阅读 TME 接入部分，建立业务响应、歌词音高模型、播放进度与本地人声音高共同驱动计分的整体认识。后续导览沿当前 TME 内部计分流程展开。', ['README.md']],
+  ['应用启动与功能入口', '沿 AppDelegate 的 @main 入口认识日志初始化与 UIKit 场景生命周期，再看 SceneDelegate 和 Storyboard 如何连接窗口与主控制器。ViewController 按功能组织演示入口，其中 TME 选歌页面是本次主线。其它入口用于旧版 MCC、MCCEx 和组件调试。', [demo+'AppDelegate.swift',demo+'SceneDelegate.swift',demo+'Base.lproj/Main.storyboard',demo+'ViewController.swift']],
+  ['选歌请求与歌曲标识', '从 TmeTestVC 进入 TmeManager，观察管理器初始化 RTC/MCC 并请求 TME 歌曲列表。TmeSongCatalog 保留原始字符串 songId、名称和歌手，过滤空标识并只展示前六首。选歌后原始 ID 继续用于业务请求，转换出的内部歌码用于预加载和播放器。', [demo+'VC/MainVC/TmeTestVC.swift',utils+'TmeManager.swift',utils+'TmeSongCatalog.swift']],
+  ['业务响应解析与关联', '接着看 TMEParser 如何校验 vendorId、动作、HTTP 和业务状态，再依据响应模型解码不同业务结果。解析在后台执行，类型化 delegate 通知回到主线程。TMEResponseTracker 关联当前歌曲列表请求并只消费一次，防止旧响应或回调重入覆盖新列表。', [utils+'TMEParser.swift',utils+'TMEParserModels.swift',utils+'TMEResponseTracker.swift']],
+  ['预加载与计分资料准备', '选歌映射和 preload 成功后，TmeManager 一边打开媒体，一边启动 TMEScoringPreparation。准备器以原始 songId 发送 song-info，匹配目标歌曲并取得保留签名参数的 LRC 与 pitch 地址。两份资料并行下载到隔离临时目录，全部成功后才交给模型解析闭包，取消或失败则产生明确终态。', [utils+'TmeManager.swift',utils+'TMEScoringPreparation.swift',utils+'TMEParserModels.swift']],
+  ['合并歌词与标准音高', '准备器通过 KaraokeView.parseTMEToneData 将资料交给 TMEToneParser，把 st/d 毫秒时间和 p 音调转换为参考 Hz，再与 UTF-8 LRC 对齐。跨歌词行音符会被裁剪，版权或无有效音符的行不会参与计分。Model 的 lines 保留完整展示内容，scoringLines 单列可计分行，为后续显示和计分提供不同视图。', [sdk+'KaraokeView.swift',sdk+'Other/TMEToneParser.swift',sdk+'Other/LrcParser.swift',sdk+'Model.swift']],
+  ['播放启动的两个条件', '前面的媒体打开与资料准备是两条异步路径，TMEPlaybackGate 等待 mediaOpened 和资料成功或失败共同到位。资料成功启动带评分播放，资料失败允许纯播放回退，并保证任意事件顺序只启动一次。停止后迟到事件不能启动播放，媒体打开失败则由管理器结束等待。', [utils+'TMEPlaybackGate.swift',utils+'TmeManager.swift',utils+'TMEScoringPreparation.swift']],
+  ['歌词高亮与拖动同步', '播放开始后，KaraokeView 把模型和播放进度交给 LyricsView 与 LyricMachine。歌词状态机使用全部展示 lines 定位当前行，TME 的 LRC 按整行高亮，界面再完成滚动与前奏提示。用户拖动通过公共委托转换为毫秒 seek，使显示与播放器时间重新对齐。', [sdk+'KaraokeView.swift',sdk+'Lyrics/LyricsView.swift',sdk+'Lyrics/LyricMachine.swift',sdk+'Lyrics/LyricLabel.swift',sdk+'Lyrics/FirstToneHintView.swift']],
+  ['实时进度与人声音高', '在 TmeSingingVC 中把准备好的模型设置到 KaraokeView，并启用内部计分。ProgressProvider 约每 20ms 推进毫秒进度，每秒读取播放器时间校准；250ms 对齐补偿是此 Demo 的设置。TmeManager 只转发 RTC 本地 uid=0 的 voicePitch，演唱页面用 setPitch 输入 Hz，并通过 setProgress 驱动当前计分时间。', [demo+'VC/MainVC/TmeSingingVC.swift',utils+'ProgressProvider.swift',utils+'TmeManager.swift',sdk+'KaraokeView.swift']],
+  ['内部采样与句分累计', 'ScoringView 根据 usingInternalScoring 选择 ScoringMachine，后者在串行队列比较参考音高、实时 Hz 和毫秒进度。ToneCalculator 默认调用 C 算法按半音差与难度计算采样分，ScoreAlgorithm 对音符采样均分再求句均分。ScoringMachine 用自身 lineScores 维护累计分；独立 LineScoreRecorder 不属于当前 TME 默认计分链。', [sdk+'Scoring/View/ScoringView.swift',sdk+'Scoring/ScoringMachine/ScoringMachine.swift',sdk+'Scoring/Other/ToneCalculator.swift',sdk+'Scoring/Other/ScoreAlgorithm.swift',sdk+'Al/Algorithm.c']],
+  ['句末回调与分数展示', '句末结果从 ScoringMachine 的事件通道回到主线程，经 ScoringViewDelegate 转交 KaraokeView。公共 KaraokeDelegate 接收本句分、累计分及已计分行数，TmeSingingVC 据此更新演唱页。这个回调链使 UIKit 更新与串行计分计算保持清晰边界。', [sdk+'Scoring/ScoringMachineProtocol+Events.swift',sdk+'Scoring/View/ScoringView+Events.swift',sdk+'KaraokeView.swift',sdk+'Events.swift',demo+'VC/MainVC/TmeSingingVC.swift']],
+  ['权限取消与旧会话隔离', '回看启动与退出边界：TMEMicrophonePermissionGate 在授权后放行入会，避免重复请求权限，并用代际编号丢弃取消后的授权结果。切歌或退出还会取消准备任务、停止门控并重置进度与歌词，管理器结合请求、播放器和会话标识拒绝迟到回调。权限与响应追踪的离线测试展示这些状态转换为何需要一次性消费和代际检查。', [utils+'TMEMicrophonePermissionGate.swift',utils+'TmeManager.swift',demo+'VC/MainVC/TmeSingingVC.swift','scripts/tests/TMEMicrophonePermissionGateTests.swift','scripts/tests/TMEResponseTrackerTests.swift']],
+  ['主链回归与失败路径', '用测试把前述异步和计分约定连起来：业务解析覆盖多类响应，准备器覆盖签名 URL、资料失败和取消，门控覆盖任意到达顺序与停止。TestTMEToneParser 检查音调转频率、跨句裁剪与无计分行保留，TestTMEToneScoring 则检验只对 scoringLines 回调、累计分和时间边界。阅读测试应区分命令行行为测试与需要宿主应用的 XCTest，歌词 XML 和录唱日志是测试样本。', ['scripts/tests/TMEParserTests.swift','scripts/tests/TMEScoringPreparationTests.swift','scripts/tests/TMEPlaybackGateTests.swift','AgoraLyricsScore/Tests/TestParser/TestTMEToneParser.swift','AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift']],
+  ['通用下载器与缓存边界', '离开 TME 专用准备器，认识 SDK 公共 LyricsFileDownloader 提供的缓存优先、三并发排队和取消能力。底层 Downloader 写入请求隔离目录，LyricsArchiveContent 要求 ZIP 解压结果恰好一个普通文件，DownloadedLyricsFile 在缓存写入失败时仍保留已读取数据。这个通用下载子系统服务其它 Demo 与组件接入，与前面 TME 专用资料准备各有入口。', [sdk+'Downloader/LyricsFileDownloader.swift',sdk+'Downloader/Downloader.swift',sdk+'Downloader/DownloadTemporaryFile.swift',sdk+'Downloader/LyricsArchiveContent.swift',sdk+'Downloader/DownloadedLyricsFile.swift']],
+  ['接入指南与工程验证', '最后用 TME_SCORING.md 将主线映射到已有 RTC/MCC/播放器的接入位置，并核对 Info.plist 的麦克风提示。Podfile 和 podspec 声明 Demo 与组件的依赖、源码、资源和测试宿主；tme_sdk_flow.sh 负责静态核验 TME 接线。历史设计计划可用于追溯背景，运行行为仍以当前源码与测试为准，本地真实账号配置已排除。', ['Demo/TME_SCORING.md','Demo/Podfile','AgoraLyricsScore.podspec',demo+'Info.plist','scripts/tests/tme_sdk_flow.sh']]
+];
+const tour = steps.map(([title,description,paths],i) => ({order:i+1,title,description,nodeIds:paths.map(p => {const id=lookup.get(p);if(!id)throw new Error(`Unknown tour file ${p}`);return id;})}));
+const ids = new Set(input.nodes.map(n=>n.id));
+if(tour.length<5 || tour.length>15 || tour.some((s,i)=>s.order!==i+1 || !s.title || !s.description || s.nodeIds.length<1 || s.nodeIds.length>5 || s.nodeIds.some(id=>!ids.has(id)) || (s.description.match(/。/g)||[]).length<2 || (s.description.match(/。/g)||[]).length>4))throw new Error('Tour schema failed');
+fs.writeFileSync(new URL('intermediate/tour.json',base),JSON.stringify(tour,null,2)+'\n');
+console.log(JSON.stringify({valid:true,steps:tour.length,titles:tour.map(s=>s.title)}));

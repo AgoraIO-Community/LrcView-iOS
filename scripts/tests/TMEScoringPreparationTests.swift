@@ -6,6 +6,9 @@ import FoundationNetworking
 
 private final class ResourceURLProtocol: URLProtocol {
     static var bodies = [String: Data]()
+    static var delays = [String: TimeInterval]()
+    static var hangingPaths = Set<String>()
+    private var delivery: DispatchWorkItem?
     private static let lock = NSLock()
     private static var urls = [URL]()
     static var requestedURLs: [URL] {
@@ -21,18 +24,25 @@ private final class ResourceURLProtocol: URLProtocol {
         Self.lock.lock()
         Self.urls.append(url)
         Self.lock.unlock()
-        if let data = Self.bodies[url.path] {
-            let response = HTTPURLResponse(url: url, statusCode: 200,
-                                           httpVersion: nil, headerFields: nil)!
-            client?.urlProtocol(self, didReceive: response, cacheStoragePolicy: .notAllowed)
-            client?.urlProtocol(self, didLoad: data)
-            client?.urlProtocolDidFinishLoading(self)
-        } else {
-            client?.urlProtocol(self, didFailWithError: URLError(.fileDoesNotExist))
+        guard !Self.hangingPaths.contains(url.path) else { return }
+        let data = Self.bodies[url.path]
+        let delivery = DispatchWorkItem { [weak self] in
+            guard let self = self else { return }
+            if let data = data {
+                let response = HTTPURLResponse(url: url, statusCode: 200,
+                                               httpVersion: nil, headerFields: nil)!
+                self.client?.urlProtocol(self, didReceive: response, cacheStoragePolicy: .notAllowed)
+                self.client?.urlProtocol(self, didLoad: data)
+                self.client?.urlProtocolDidFinishLoading(self)
+            } else {
+                self.client?.urlProtocol(self, didFailWithError: URLError(.fileDoesNotExist))
+            }
         }
+        self.delivery = delivery
+        DispatchQueue.main.asyncAfter(deadline: .now() + (Self.delays[url.path] ?? 0), execute: delivery)
     }
 
-    override func stopLoading() {}
+    override func stopLoading() { delivery?.cancel() }
 }
 
 @main
@@ -47,6 +57,16 @@ struct TMEScoringPreparationTests {
         testCancelBeforeParsingSkipsModel()
         testCancelIgnoresLateResponse()
         testOldParserCallbackCannotAffectNewSongWithReusedRequestId()
+        testLyricsOnlyMissingAndInvalidPitch()
+        testLyricsOnlyDownloadFailureInBothOrders()
+        testLyricsOnlyMergedParseFailure()
+        testLyricsFailureStillFails()
+        testStrictModeDoesNotFallback()
+        testRequestTimeoutAndCancellation()
+        testPitchAndLyricDownloadTimeouts()
+        testNewGenerationSuppressesFallback()
+        testResponseStopsRequestTimeoutAndKeepsMergedSuccess()
+        testCancellationDuringLyricsOnlyParsing()
         print("TMEScoringPreparationTests passed")
     }
 
@@ -261,6 +281,262 @@ struct TMEScoringPreparationTests {
     }
 
     private static let infoOption = #"{"vendorId":2,"actionType":"song-info","actionParameter":{"songIdListStr":"wanted"}}"#
+
+    private typealias Preparation = TMEScoringPreparation<String>
+
+    private static func makeSession() -> URLSession {
+        ResourceURLProtocol.bodies = ["/lyric": Data("[00:01.00]唱句".utf8),
+                                      "/pitch": Data("pitch".utf8)]
+        ResourceURLProtocol.delays = [:]
+        ResourceURLProtocol.hangingPaths = []
+        ResourceURLProtocol.requestedURLs = []
+        let configuration = URLSessionConfiguration.ephemeral
+        configuration.protocolClasses = [ResourceURLProtocol.self]
+        return URLSession(configuration: configuration)
+    }
+
+    private static func respond(_ preparation: Preparation, pitch: String? = "https://example.test/pitch?token=p",
+                                requestId: String = "fallback-request") {
+        let detail: [String: Any] = ["songId": "wanted", "songName": "test",
+                                    "pitchUrl": pitch as Any? ?? NSNull(),
+                                    "lrcList": [["type": "lrc", "url": "https://example.test/lyric?token=l"]]]
+        let data = try! JSONSerialization.data(withJSONObject: ["code": 0, "data": ["songList": [detail]]])
+        precondition(preparation.handleResponse(requestId: requestId, jsonOption: infoOption,
+                                               httpCode: 200, response: String(data: data, encoding: .utf8)!))
+    }
+
+    private static func enableFallback(_ preparation: Preparation) {
+        preparation.allowLyricsOnly = true
+        preparation.parseLyrics = { path in
+            precondition((try? String(contentsOfFile: path)) == "[00:01.00]唱句")
+            return "lyrics-only"
+        }
+    }
+
+    private static func testLyricsOnlyMissingAndInvalidPitch() {
+        for (pitch, expected) in [(nil, Preparation.PreparationError.invalidSongInfo),
+                                  ("", .invalidSongInfo), ("file:///pitch", .invalidURL)] {
+            let session = makeSession()
+            defer { session.invalidateAndCancel() }
+            let preparation = Preparation(session: session) { _, _ in preconditionFailure("missing pitch must not merge") }
+            enableFallback(preparation)
+            var errors = [Preparation.PreparationError]()
+            var completions = 0
+            var lyricPath = ""
+            preparation.parseLyrics = { path in lyricPath = path; return "lyrics-only" }
+            preparation.onLyricsOnly = { model, error in precondition(model == "lyrics-only"); errors.append(error) }
+            preparation.onCompletion = { _ in completions += 1 }
+            preparation.prepare(songId: "wanted") { _ in "fallback-request" }
+            respond(preparation, pitch: pitch)
+            waitUntil { !errors.isEmpty }
+            RunLoop.main.run(until: Date().addingTimeInterval(0.05))
+            precondition(errors == [expected] && completions == 0)
+            precondition(ResourceURLProtocol.requestedURLs.map(\.path) == ["/lyric"])
+            precondition(ResourceURLProtocol.requestedURLs.first?.query == "token=l")
+            precondition(FileManager.default.fileExists(atPath: lyricPath))
+            preparation.cancel()
+            precondition(!FileManager.default.fileExists(atPath: lyricPath))
+        }
+    }
+
+    private static func testLyricsOnlyDownloadFailureInBothOrders() {
+        for lyricsFirst in [true, false] {
+            let session = makeSession()
+            defer { session.invalidateAndCancel() }
+            ResourceURLProtocol.bodies.removeValue(forKey: "/pitch")
+            ResourceURLProtocol.delays[lyricsFirst ? "/pitch" : "/lyric"] = 0.06
+            let preparation = Preparation(session: session) { _, _ in preconditionFailure("failed pitch must not merge") }
+            enableFallback(preparation)
+            var errors = [Preparation.PreparationError]()
+            var completions = 0
+            preparation.onLyricsOnly = { _, error in errors.append(error) }
+            preparation.onCompletion = { _ in completions += 1 }
+            preparation.prepare(songId: "wanted") { _ in "fallback-request" }
+            respond(preparation)
+            waitUntil { !errors.isEmpty }
+            RunLoop.main.run(until: Date().addingTimeInterval(0.08))
+            precondition(errors == [.downloadFailed] && completions == 0,
+                         "pitch failure must preserve pending or completed lyrics and finish once")
+            preparation.cancel()
+        }
+    }
+
+    private static func testLyricsOnlyMergedParseFailure() {
+        let session = makeSession()
+        defer { session.invalidateAndCancel() }
+        let preparation = Preparation(session: session) { _, _ in nil }
+        enableFallback(preparation)
+        var errors = [Preparation.PreparationError]()
+        preparation.onLyricsOnly = { _, error in errors.append(error) }
+        preparation.onCompletion = { _ in preconditionFailure("fallback must have its own completion") }
+        preparation.prepare(songId: "wanted") { _ in "fallback-request" }
+        respond(preparation)
+        waitUntil { !errors.isEmpty }
+        precondition(errors == [.invalidFiles])
+        preparation.cancel()
+    }
+
+    private static func testLyricsFailureStillFails() {
+        for failedDownload in [false, true] {
+            let session = makeSession()
+            defer { session.invalidateAndCancel() }
+            if failedDownload { ResourceURLProtocol.bodies.removeValue(forKey: "/lyric") }
+            let preparation = Preparation(session: session) { _, _ in nil }
+            enableFallback(preparation)
+            if !failedDownload { preparation.parseLyrics = { _ in nil } }
+            var result: Result<String, Preparation.PreparationError>?
+            preparation.onCompletion = { result = $0 }
+            preparation.onLyricsOnly = { _, _ in preconditionFailure("invalid lyrics must fail") }
+            preparation.prepare(songId: "wanted") { _ in "fallback-request" }
+            respond(preparation, pitch: nil)
+            waitUntil { result != nil }
+            if failedDownload {
+                guard case .failure(.downloadFailed) = result else { preconditionFailure("lyric download must fail") }
+            } else {
+                guard case .failure(.invalidFiles) = result else { preconditionFailure("lyric parse must fail") }
+            }
+        }
+    }
+
+    private static func testStrictModeDoesNotFallback() {
+        for pitch in [nil, "https://example.test/pitch"] {
+            let session = makeSession()
+            defer { session.invalidateAndCancel() }
+            ResourceURLProtocol.bodies.removeValue(forKey: "/pitch")
+            let preparation = Preparation(session: session) { _, _ in nil }
+            precondition(!preparation.allowLyricsOnly)
+            preparation.parseLyrics = { _ in preconditionFailure("strict mode must not parse lyrics alone") }
+            preparation.onLyricsOnly = { _, _ in preconditionFailure("strict mode must not fall back") }
+            var result: Result<String, Preparation.PreparationError>?
+            preparation.onCompletion = { result = $0 }
+            preparation.prepare(songId: "wanted") { _ in "fallback-request" }
+            respond(preparation, pitch: pitch)
+            waitUntil { result != nil }
+            let expected: Preparation.PreparationError = pitch == nil ? .invalidSongInfo : .downloadFailed
+            guard case let .failure(error) = result else { preconditionFailure("strict mode must fail") }
+            precondition(error == expected)
+        }
+    }
+
+    private static func testRequestTimeoutAndCancellation() {
+        let preparation = Preparation { _, _ in "model" }
+        preparation.requestTimeout = 0.04
+        var errors = [Preparation.PreparationError]()
+        preparation.onCompletion = { result in
+            guard case let .failure(error) = result else { preconditionFailure("request must time out") }
+            errors.append(error)
+        }
+        preparation.prepare(songId: "wanted") { _ in "never-answered" }
+        waitUntil { !errors.isEmpty }
+        precondition(errors == [.timeout])
+        precondition(!preparation.handleResponse(requestId: "never-answered", jsonOption: infoOption,
+                                                httpCode: 200, response: "{}"))
+        preparation.prepare(songId: "wanted") { _ in "cancel-timeout" }
+        preparation.cancel()
+        RunLoop.main.run(until: Date().addingTimeInterval(0.08))
+        precondition(errors == [.timeout], "cancelled request timer must not finish again")
+    }
+
+    private static func testPitchAndLyricDownloadTimeouts() {
+        for hangingPath in ["/pitch", "/lyric"] {
+            let session = makeSession()
+            defer { session.invalidateAndCancel() }
+            ResourceURLProtocol.hangingPaths = [hangingPath]
+            let preparation = Preparation(session: session) { _, _ in "merged" }
+            enableFallback(preparation)
+            preparation.downloadTimeout = 0.06
+            var errors = [Preparation.PreparationError]()
+            var fallbackCount = 0
+            preparation.onLyricsOnly = { _, error in fallbackCount += 1; errors.append(error) }
+            preparation.onCompletion = { result in
+                guard case let .failure(error) = result else { preconditionFailure("lyric timeout must fail") }
+                errors.append(error)
+            }
+            preparation.prepare(songId: "wanted") { _ in "fallback-request" }
+            respond(preparation)
+            waitUntil { !errors.isEmpty }
+            RunLoop.main.run(until: Date().addingTimeInterval(0.08))
+            precondition(errors == [.timeout])
+            precondition(fallbackCount == (hangingPath == "/pitch" ? 1 : 0))
+            preparation.cancel()
+        }
+    }
+
+    private static func testNewGenerationSuppressesFallback() {
+        let session = makeSession()
+        defer { session.invalidateAndCancel() }
+        ResourceURLProtocol.delays["/lyric"] = 0.06
+        ResourceURLProtocol.bodies.removeValue(forKey: "/pitch")
+        let preparation = Preparation(session: session) { _, _ in "model" }
+        enableFallback(preparation)
+        preparation.requestTimeout = 0.04
+        var callbacks = 0
+        preparation.onCompletion = { _ in callbacks += 1 }
+        preparation.onLyricsOnly = { _, _ in callbacks += 1 }
+        preparation.prepare(songId: "wanted") { _ in "fallback-request" }
+        respond(preparation)
+        waitUntil { ResourceURLProtocol.requestedURLs.count == 2 }
+        preparation.prepare(songId: "new") { _ in "new-request" }
+        preparation.cancel()
+        RunLoop.main.run(until: Date().addingTimeInterval(0.12))
+        precondition(callbacks == 0, "old downloads and timers must not complete a new generation")
+    }
+
+    private static func testResponseStopsRequestTimeoutAndKeepsMergedSuccess() {
+        let session = makeSession()
+        defer { session.invalidateAndCancel() }
+        ResourceURLProtocol.delays = ["/lyric": 0.08, "/pitch": 0.08]
+        let preparation = Preparation(session: session) { _, _ in "merged" }
+        enableFallback(preparation)
+        preparation.requestTimeout = 0.03
+        preparation.downloadTimeout = 1
+        preparation.parseLyrics = { _ in preconditionFailure("valid pitch must retain merged parsing") }
+        preparation.onLyricsOnly = { _, _ in preconditionFailure("valid pitch must retain strict success") }
+        var models = [String]()
+        preparation.onCompletion = { result in
+            guard case let .success(model) = result else { preconditionFailure("answered request must not time out during downloads") }
+            models.append(model)
+        }
+        preparation.prepare(songId: "wanted") { _ in "fallback-request" }
+        respond(preparation)
+        waitUntil { !models.isEmpty }
+        precondition(models == ["merged"])
+        preparation.cancel()
+    }
+
+    private static func testCancellationDuringLyricsOnlyParsing() {
+        for cancelInParser in [false, true] {
+            let session = makeSession()
+            defer { session.invalidateAndCancel() }
+            let preparation = Preparation(session: session) { _, _ in "model" }
+            enableFallback(preparation)
+            var cancelled = false
+            var lyricPath = ""
+            if cancelInParser {
+                preparation.parseLyrics = { path in
+                    lyricPath = path
+                    preparation.cancel()
+                    cancelled = true
+                    return "discarded"
+                }
+            } else {
+                preparation.parseLyrics = { _ in preconditionFailure("cancelled parsing status must suppress parser") }
+                preparation.onStatus = { status in
+                    if status == .parsing { preparation.cancel(); cancelled = true }
+                }
+            }
+            preparation.onCompletion = { _ in preconditionFailure("cancelled fallback must not complete") }
+            preparation.onLyricsOnly = { _, _ in preconditionFailure("cancelled fallback must not complete") }
+            preparation.prepare(songId: "wanted") { _ in "fallback-request" }
+            respond(preparation, pitch: nil)
+            waitUntil { cancelled }
+            RunLoop.main.run(until: Date().addingTimeInterval(0.05))
+            if cancelInParser { precondition(!FileManager.default.fileExists(atPath: lyricPath)) }
+            // Break the test callback's capture of the preparation object.
+            preparation.onStatus = nil
+            preparation.parseLyrics = nil
+        }
+    }
 
     private static func waitUntil(_ done: () -> Bool) {
         let deadline = Date().addingTimeInterval(5)

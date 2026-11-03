@@ -1,0 +1,38 @@
+{
+  "issues": [],
+  "warnings": [
+    "当前技能不支持 Swift 静态导入提取；Swift 定义与调用关系由源码阅读补充，图谱不是编译器级精确调用图。",
+    "有 43 个节点没有关系边，详情见 orphanNodes。"
+  ],
+  "stats": {
+    "analyzedFiles": 253,
+    "filesByCategory": {
+      "config": 61,
+      "code": 160,
+      "docs": 29,
+      "script": 3
+    },
+    "totalNodes": 852,
+    "totalEdges": 1424,
+    "totalLayers": 9,
+    "tourSteps": 15,
+    "nodeTypes": {
+      "config": 61,
+      "document": 29,
+      "file": 163,
+      "class": 147,
+      "function": 452
+    },
+    "edgeTypes": {
+      "documents": 91,
+      "depends_on": 377,
+      "contains": 599,
+      "exports": 48,
+      "calls": 152,
+      "implements": 10,
+      "imports": 1,
+      "configures": 66,
+      "tested_by": 80
+    }
+  }
+}

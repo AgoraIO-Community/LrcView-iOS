@@ -1,0 +1,71 @@
+{
+  "projectRoot": "/Users/weihognqin/Documents/work/KLyrics/LrcView-iOS",
+  "batchFiles": [
+    {
+      "path": "docs/superpowers/plans/2026-09-10-download-temp-file-safety.md",
+      "language": "markdown",
+      "sizeLines": 495,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-15-zip-single-entry-extraction.md",
+      "language": "markdown",
+      "sizeLines": 139,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-23-iphone-online-karaoke.md",
+      "language": "markdown",
+      "sizeLines": 789,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-24-restore-legacy-demo.md",
+      "language": "markdown",
+      "sizeLines": 117,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-28-local-mcc-config.md",
+      "language": "markdown",
+      "sizeLines": 91,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-29-tme-response-parser.md",
+      "language": "markdown",
+      "sizeLines": 586,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-29-tme-tone-data.md",
+      "language": "markdown",
+      "sizeLines": 109,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-30-tme-demo-scoring.md",
+      "language": "markdown",
+      "sizeLines": 99,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-30-tme-microphone-permission.md",
+      "language": "markdown",
+      "sizeLines": 176,
+      "fileCategory": "docs"
+    }
+  ],
+  "batchImportData": {
+    "docs/superpowers/plans/2026-09-10-download-temp-file-safety.md": [],
+    "docs/superpowers/plans/2026-09-15-zip-single-entry-extraction.md": [],
+    "docs/superpowers/plans/2026-09-23-iphone-online-karaoke.md": [],
+    "docs/superpowers/plans/2026-09-24-restore-legacy-demo.md": [],
+    "docs/superpowers/plans/2026-09-28-local-mcc-config.md": [],
+    "docs/superpowers/plans/2026-09-29-tme-response-parser.md": [],
+    "docs/superpowers/plans/2026-09-29-tme-tone-data.md": [],
+    "docs/superpowers/plans/2026-09-30-tme-demo-scoring.md": [],
+    "docs/superpowers/plans/2026-09-30-tme-microphone-permission.md": []
+  },
+  "neighborMap": {}
+}

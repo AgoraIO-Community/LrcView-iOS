@@ -1,0 +1,47 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 5,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "Demo/Demo/Resource/105780.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 900,
+      "nonEmptyLines": 900,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Resource/123602.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1326,
+      "nonEmptyLines": 1326,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Resource/146807.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 961,
+      "nonEmptyLines": 961,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Resource/235653.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 1119,
+      "nonEmptyLines": 1119,
+      "metrics": {}
+    },
+    {
+      "path": "Demo/Demo/Resource/745012.xml",
+      "language": "xml",
+      "fileCategory": "config",
+      "totalLines": 978,
+      "nonEmptyLines": 978,
+      "metrics": {}
+    }
+  ]
+}

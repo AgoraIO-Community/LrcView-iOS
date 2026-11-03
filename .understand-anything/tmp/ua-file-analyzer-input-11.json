@@ -1,0 +1,182 @@
+{
+  "projectRoot": "/Users/weihognqin/Documents/work/KLyrics/LrcView-iOS",
+  "batchFiles": [
+    {
+      "path": "AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "language": "swift",
+      "sizeLines": 110,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "language": "swift",
+      "sizeLines": 141,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "language": "swift",
+      "sizeLines": 157,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "language": "swift",
+      "sizeLines": 189,
+      "fileCategory": "code"
+    },
+    {
+      "path": "AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "language": "swift",
+      "sizeLines": 122,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo.xcodeproj/project.pbxproj",
+      "language": "pbxproj",
+      "sizeLines": 751,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+      "language": "xcworkspacedata",
+      "sizeLines": 7,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo.xcodeproj/xcshareddata/xcschemes/Demo.xcscheme",
+      "language": "xcscheme",
+      "sizeLines": 82,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo.xcworkspace/contents.xcworkspacedata",
+      "language": "xcworkspacedata",
+      "sizeLines": 10,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/AppDelegate.swift",
+      "language": "swift",
+      "sizeLines": 33,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/AccentColor.colorset/Contents.json",
+      "language": "json",
+      "sizeLines": 11,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/AppIcon.appiconset/Contents.json",
+      "language": "json",
+      "sizeLines": 62,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/backgroundImage.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 21,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/Contents.json",
+      "language": "json",
+      "sizeLines": 6,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/ktv_top_bgIcon.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/star1.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/star2.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/star3.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/star4.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/star5.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/star6.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/star7.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/star8.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 22,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Assets.xcassets/t1.imageset/Contents.json",
+      "language": "json",
+      "sizeLines": 21,
+      "fileCategory": "config"
+    },
+    {
+      "path": "Demo/Demo/Base.lproj/LaunchScreen.storyboard",
+      "language": "storyboard",
+      "sizeLines": 25,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift": [],
+    "AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift": [],
+    "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift": [],
+    "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift": [],
+    "AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift": [],
+    "Demo/Demo.xcodeproj/project.pbxproj": [],
+    "Demo/Demo.xcodeproj/project.xcworkspace/contents.xcworkspacedata": [],
+    "Demo/Demo.xcodeproj/xcshareddata/xcschemes/Demo.xcscheme": [],
+    "Demo/Demo.xcworkspace/contents.xcworkspacedata": [],
+    "Demo/Demo/AppDelegate.swift": [],
+    "Demo/Demo/Assets.xcassets/AccentColor.colorset/Contents.json": [],
+    "Demo/Demo/Assets.xcassets/AppIcon.appiconset/Contents.json": [],
+    "Demo/Demo/Assets.xcassets/backgroundImage.imageset/Contents.json": [],
+    "Demo/Demo/Assets.xcassets/Contents.json": [],
+    "Demo/Demo/Assets.xcassets/ktv_top_bgIcon.imageset/Contents.json": [],
+    "Demo/Demo/Assets.xcassets/star1.imageset/Contents.json": [],
+    "Demo/Demo/Assets.xcassets/star2.imageset/Contents.json": [],
+    "Demo/Demo/Assets.xcassets/star3.imageset/Contents.json": [],
+    "Demo/Demo/Assets.xcassets/star4.imageset/Contents.json": [],
+    "Demo/Demo/Assets.xcassets/star5.imageset/Contents.json": [],
+    "Demo/Demo/Assets.xcassets/star6.imageset/Contents.json": [],
+    "Demo/Demo/Assets.xcassets/star7.imageset/Contents.json": [],
+    "Demo/Demo/Assets.xcassets/star8.imageset/Contents.json": [],
+    "Demo/Demo/Assets.xcassets/t1.imageset/Contents.json": [],
+    "Demo/Demo/Base.lproj/LaunchScreen.storyboard": []
+  }
+}

@@ -2,9 +2,11 @@
 
 完整开发接入参考见 [iOS TME 歌曲播放、歌词与内置打分接入参考](../docs/tme-ios-integration-guide.md)，包含初始化、选歌请求、预加载、资料准备、播放门控、实时计分、UI、清理及错误处理。本文保留已有 RTC/MCC/player 场景下的简版接线。
 
-本示例假定业务已经持有入会后的 RTC 引擎、以该 RTC 引擎初始化的 MCC、音乐播放器和 `KaraokeView`。`TmeManager` / `TmeSingingVC` 是可运行的 Demo 接线示例，不需要复制它们的账号配置、歌曲列表或导航代码。
+本示例假定业务已经持有入会后的 RTC 引擎、以该 RTC 引擎初始化的 MCC、音乐播放器和 `KaraokeView`。最新 Demo 接线由 `MainTestVC`、`MainView` 和 `TmeManager` 组成；`TmeTestVC` / `TmeSingingVC` 保留为旧入口兼容示例。不需要复制账号配置、歌曲列表或导航代码。
 
-Demo 的 TME 测试与内置打分共用 `KaraokePanelView`：KTV 背景、歌词字体与高亮、音高区域，以及 `GradeView`、`LineScoreView`、`IncentiveView` 的布局和动画来自同一套视图。TME 的播放和下载状态显示在演唱区域下方，计分资料不可用时整个演唱面板隐藏，继续保留播放和失败提示。TME 仍不启用歌词拖动。
+Demo 启动直达共用演唱页，默认音集协原生 MCC/XML，在设置切换 TME。两种服务共用 `KaraokePanelView`、播放控制与 80% 高度选歌面板，保留 KTV 背景、歌词高亮、音高、累计分和激励动画。TME 的有效歌词在音高失败时仍然显示；无歌词时保留音频控制、进度与原因提示。歌词拖动和跳过前奏均先确认播放器接受跳转，再重置受影响的计分。
+
+打开设置保留当前歌曲并暂停，完成资料准备后也需手动继续。设置更新直接同步当前评分器，不清空已有得分；切换服务先销毁旧播放器、MCC、RTC 再初始化新服务。
 
 TME 解析和资料准备已经随 `AgoraLyricsScore` 公共组件提供，直接导入即可：
 
@@ -26,8 +28,21 @@ let gate = TMEPlaybackGate()
 
 // 选歌后按该首歌创建 gate；重复选歌时先 stop/cancel 旧的 gate/preparation。
 gate.onStart = { mode in
-    // mode == .playWithScoring 时显示歌词和分数，否则隐藏两者。
+    // mode == .playWithScoring 时开启计分；仅歌词降级时仍保留歌词。
     // 这里调用现有播放器 play()，并处理其返回值。
+}
+
+// Demo 显式选择仅歌词降级；准备器默认仍严格要求两个文件。
+preparation.allowLyricsOnly = true
+preparation.parseLyrics = { path in
+    guard let data = try? Data(contentsOf: URL(fileURLWithPath: path)) else { return nil }
+    return KaraokeView.parseLyricData(lyricFileData: data)
+}
+preparation.onLyricsOnly = { model, reason in
+    karaokeView.setLyricData(data: model, usingInternalScoring: true)
+    karaokeView.scoringEnabled = false
+    // 显示 reason，保留歌词并解除播放门控。
+    gate.resourcesFailed()
 }
 preparation.onStatus = { status in
     // .downloadingLyrics / .lyricsDownloaded、.downloadingPitch / .pitchDownloaded

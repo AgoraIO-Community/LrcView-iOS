@@ -48,12 +48,31 @@ final class TmeManager: NSObject {
     private(set) var currentTMESongId: String?
     private var isPlaying = false
     private var scoringActive = false
+    private var audioTrack: Int32 = 1
+    private var preloadTimeout: DispatchWorkItem?
+    private var openTimeout: DispatchWorkItem?
+    private var songsTimeout: DispatchWorkItem?
+    var playing: Bool { isPlaying }
+    var isOriginal: Bool { audioTrack == 1 }
     private let sessionLock = NSLock()
     private var playbackSession = 0
     private var playbackGate: TMEPlaybackGate?
+    var allowsAutomaticStart = true
+    private var pendingMode: TMEPlaybackGate.Mode?
     private lazy var scoringPreparation: TMEScoringPreparation<LyricModel> = {
         let preparation = TMEScoringPreparation<LyricModel> { pitchFile, lyricFile in
             KaraokeView.parseTMEToneData(pitchFile, lyricFile)
+        }
+        preparation.allowLyricsOnly = true
+        preparation.parseLyrics = { path in
+            guard let data = try? Data(contentsOf: URL(fileURLWithPath: path)) else { return nil }
+            return KaraokeView.parseLyricData(lyricFileData: data)
+        }
+        preparation.onLyricsOnly = { [weak self] model, error in
+            guard let self = self, self.selectedSongCode != nil else { return }
+            self.delegate?.tmeManager(self, didPrepare: model)
+            self.delegate?.tmeManager(self, didFailPreparation: error)
+            self.playbackGate?.resourcesFailed()
         }
         preparation.onStatus = { [weak self] state in
             guard let self = self else { return }
@@ -170,24 +189,41 @@ final class TmeManager: NSObject {
             return
         }
         songsRequest.set(requestId)
+        songsTimeout?.cancel()
+        let timeout = DispatchWorkItem { [weak self] in
+            guard let self = self else { return }
+            self.songsRequest.clear()
+            self.fail("歌曲列表请求超时，请重试")
+        }
+        songsTimeout = timeout
+        DispatchQueue.main.asyncAfter(deadline: .now() + 20, execute: timeout)
         status("正在获取歌曲")
     }
 
     func select(_ song: TmeSong) {
-        guard let center = mcc else { return }
+        guard let center = mcc else { fail("服务尚未就绪，请重试歌曲列表"); return }
         stopSong()
+        allowsAutomaticStart = true
         guard let musicPlayer = center.createMusicPlayer(delegate: self) else {
             fail("无法创建音乐播放器")
             return
         }
         player = musicPlayer
         currentTMESongId = song.id
+        audioTrack = 1
         let gate = TMEPlaybackGate()
         gate.onStart = { [weak self] mode in
             guard let self = self, self.selectedSongCode != nil else { return }
+            if !self.allowsAutomaticStart {
+                self.pendingMode = mode
+                self.canTogglePlayback = true
+                self.playbackChanged()
+                self.status("已就绪，点击继续开始播放")
+                return
+            }
             self.scoringActive = mode == .playWithScoring
             guard musicPlayer.play() == 0 else {
-                self.scoringActive = false
+                self.stopSong()
                 self.fail("播放歌曲失败")
                 return
             }
@@ -203,33 +239,55 @@ final class TmeManager: NSObject {
             "actionParameter": ["songCode": song.id, "fileType": "mkv"]
         ]
         guard let json = jsonString(option) else {
+            stopSong()
             fail("歌曲参数构造失败")
             return
         }
         let code = center.getInternalSongCode(songCode: 0, jsonOption: json)
         guard code >= 0 else {
+            stopSong()
             fail("歌曲编号转换失败：\(code)")
             return
         }
         selectedSongCode = code
         let requestId = center.preload(songCode: code)
         guard !requestId.isEmpty else {
+            stopSong()
             fail("预加载请求提交失败")
             return
         }
         preloadRequestId = requestId
+        let timeout = DispatchWorkItem { [weak self] in
+            guard let self = self, self.preloadRequestId == requestId else { return }
+            self.stopSong()
+            self.fail("歌曲预加载超时，请重新播放")
+        }
+        preloadTimeout = timeout
+        DispatchQueue.main.asyncAfter(deadline: .now() + 30, execute: timeout)
         status("正在预加载 \(song.name)")
     }
 
-    func togglePlayback() {
-        guard let musicPlayer = player, selectedSongCode != nil, canTogglePlayback else { return }
+    @discardableResult func togglePlayback() -> Bool {
+        guard let musicPlayer = player, selectedSongCode != nil, canTogglePlayback else { return false }
+        if let mode = pendingMode {
+            guard musicPlayer.play() == 0 else { fail("播放歌曲失败，请重试"); return false }
+            pendingMode = nil
+            allowsAutomaticStart = true
+            scoringActive = mode == .playWithScoring
+            isPlaying = true
+            playbackChanged()
+            status("正在播放")
+            return true
+        }
         let result = isPlaying ? musicPlayer.pause() : musicPlayer.resume()
         if result == 0 {
             isPlaying.toggle()
             playbackChanged()
             status(isPlaying ? "正在播放" : "已暂停")
+            return true
         } else {
             fail("播放操作失败：\(result)")
+            return false
         }
     }
 
@@ -238,13 +296,38 @@ final class TmeManager: NSObject {
         return position >= 0 ? UInt(position) : nil
     }
 
+    @discardableResult func seek(to position: UInt) -> Bool {
+        guard canTogglePlayback, position <= UInt(Int.max), let player = player else { return false }
+        let result = player.seek(toPosition: Int(position))
+        if result != 0 { fail("跳转失败：\(result)") }
+        return result == 0
+    }
+
+    @discardableResult func toggleOriginal() -> Bool {
+        guard canTogglePlayback, let player = player else { return false }
+        let next: Int32 = audioTrack == 1 ? 0 : 1
+        guard player.setPlayMode(mode: next == 1 ? .original : .accompany) == 0 else { fail("原唱伴奏切换失败"); return false }
+        audioTrack = next
+        return true
+    }
+
+    func pauseForInterruption() {
+        allowsAutomaticStart = false
+        if isPlaying { togglePlayback() }
+    }
+
     func stopSong() {
+        preloadTimeout?.cancel()
+        preloadTimeout = nil
+        openTimeout?.cancel()
+        openTimeout = nil
         sessionLock.lock()
         playbackSession += 1
         sessionLock.unlock()
         scoringPreparation.cancel()
         playbackGate?.stop()
         playbackGate = nil
+        pendingMode = nil
         player?.stop()
         if let player = player { mcc?.destroyMusicPlayer(player) }
         player = nil
@@ -259,6 +342,7 @@ final class TmeManager: NSObject {
 
     func stop() {
         microphonePermission.cancel()
+        songsTimeout?.cancel()
         guard rtc != nil || mcc != nil else { return }
         songsRequest.clear()
         stopSong()
@@ -337,7 +421,7 @@ extension TmeManager: AgoraRtcEngineDelegate {
                    withUid uid: UInt,
                    elapsed: Int) {
         DispatchQueue.main.async { [weak self] in
-            guard let self = self, self.mcc == nil else { return }
+            guard let self = self, self.rtc === engine, self.mcc == nil else { return }
             self.status("正在连接 MCC")
             self.initializeMcc()
         }
@@ -369,9 +453,11 @@ extension TmeManager: AgoraMusicContentCenterEventDelegate {
             guard let self = self, requestId == self.preloadRequestId,
                   songCode == self.selectedSongCode else { return }
             if state == .error {
-                self.preloadRequestId = nil
+                self.preloadTimeout?.cancel()
+                self.stopSong()
                 self.fail("歌曲预加载失败：\(reason.rawValue)")
             } else if state == .OK {
+                self.preloadTimeout?.cancel()
                 self.preloadRequestId = nil
                 if let id = self.currentTMESongId, let center = self.mcc {
                     self.scoringPreparation.prepare(songId: id) {
@@ -381,10 +467,18 @@ extension TmeManager: AgoraMusicContentCenterEventDelegate {
                     self.playbackGate?.resourcesFailed()
                 }
                 guard self.player?.openMedia(songCode: songCode, startPos: 0) == 0 else {
-                    self.scoringPreparation.cancel()
+                    self.stopSong()
                     self.fail("打开歌曲失败")
                     return
                 }
+                let session = self.currentSession()
+                let timeout = DispatchWorkItem { [weak self] in
+                    guard let self = self, self.currentSession() == session else { return }
+                    self.stopSong()
+                    self.fail("打开歌曲超时，请重新播放")
+                }
+                self.openTimeout = timeout
+                DispatchQueue.main.asyncAfter(deadline: .now() + 30, execute: timeout)
                 self.status("正在打开歌曲")
             } else {
                 self.status("预加载 \(percent)%")
@@ -405,7 +499,8 @@ extension TmeManager: AgoraMusicContentCenterEventDelegate {
 extension TmeManager: TMEParserDelegate {
     func onSongs(_ requestId: String, result: TMESongsResult) {
         songsRequest.deliverIfCurrent(requestId) { isStillCurrent in
-            let songs = Array(result.songList.filter { !$0.songId.isEmpty }.prefix(6)).map {
+            songsTimeout?.cancel()
+            let songs = result.songList.filter { !$0.songId.isEmpty }.map {
                 TmeSong(id: $0.songId, name: $0.songName,
                         artist: $0.artistList?.first?.artistName ?? "")
             }
@@ -418,6 +513,7 @@ extension TmeManager: TMEParserDelegate {
     func onParseError(_ requestId: String, jsonOption: String,
                       responseBody: String, error: TMEParseError) {
         songsRequest.deliverIfCurrent(requestId) { _ in
+            songsTimeout?.cancel()
             delegate?.tmeManager(self, didFail: "歌曲列表获取失败：\(error)")
         }
     }
@@ -446,6 +542,9 @@ extension TmeManager: AgoraRtcMediaPlayerDelegate {
                 return
             }
             guard state == .openCompleted else { return }
+            self.openTimeout?.cancel()
+            self.openTimeout = nil
+            self.audioTrack = current.setPlayMode(mode: .original) == 0 ? 1 : 0
             self.playbackGate?.mediaOpened()
         }
     }

@@ -16,8 +16,8 @@ rg -q 'LocalMccConfig\.pid' Demo/Demo/Config.swift
 rg -q 'LocalMccConfig\.pKey' Demo/Demo/Config.swift
 rg -q 'LocalMccConfig\.mccDomain\.trimmingCharacters\(in: \.whitespacesAndNewlines\)' Demo/Demo/Config.swift
 rg -q 'domain\.isEmpty \? nil : domain' Demo/Demo/Config.swift
-rg -q 'if let mccDomain = Config\.mccDomain' Demo/Demo/Other/Utils/MccManager.swift
-rg -q 'config\.mccDomain = mccDomain' Demo/Demo/Other/Utils/MccManager.swift
+rg -q 'if let domain = Config\.mccDomain' Demo/Demo/Other/Utils/MccManager.swift
+rg -q 'config\.mccDomain = domain' Demo/Demo/Other/Utils/MccManager.swift
 rg -q 'static let mccDomain[[:space:]]*=' Demo/Demo/localConfig.swift
 rg -q 'static let mccDomain = ""' Demo/Demo/localConfig.example.swift
 test "$(rg -c 'localConfig\.swift in Sources' Demo/Demo.xcodeproj/project.pbxproj)" -eq 2

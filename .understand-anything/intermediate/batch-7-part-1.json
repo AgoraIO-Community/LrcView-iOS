@@ -1,0 +1,713 @@
+{
+  "nodes": [
+    {
+      "id": "config:745012-new.xml",
+      "type": "config",
+      "name": "745012-new.xml",
+      "filePath": "745012-new.xml",
+      "summary": "《十年》的逐字 XML 歌词样本，包含句子、音符开始结束秒数、语言及参考音高，可用于检查旧 XML 解析与时间同步。",
+      "tags": [
+        "歌词样本",
+        "xml",
+        "参考音高"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:AgoraLyricsScore.podspec",
+      "type": "file",
+      "name": "AgoraLyricsScore.podspec",
+      "filePath": "AgoraLyricsScore.podspec",
+      "summary": "定义歌词计分组件的 CocoaPods 包、Swift 与 C 源码范围、iOS 10 最低版本、Zip/日志依赖、资源包及需要宿主应用的单元测试。",
+      "tags": [
+        "cocoapods",
+        "组件发布",
+        "构建配置"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Al/Algorithm.c",
+      "type": "file",
+      "name": "Algorithm.c",
+      "filePath": "AgoraLyricsScore/Class/Al/Algorithm.c",
+      "summary": "默认 C 音准算法：把 Hz 转为半音尺度，按难度及补偿计算 0–100 分，并通过倍频或半频修正跨八度的人声音高。",
+      "tags": [
+        "计分算法",
+        "c",
+        "八度补偿"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Al/Algorithm.c:pitchToToneC",
+      "type": "function",
+      "name": "pitchToToneC",
+      "filePath": "AgoraLyricsScore/Class/Al/Algorithm.c",
+      "lineRange": [
+        17,
+        20
+      ],
+      "summary": "将 Hz 按 55 Hz 基准和对数转换为非负半音尺度。",
+      "tags": [
+        "计分算法",
+        "c",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Al/Algorithm.c:calculedScoreC",
+      "type": "function",
+      "name": "calculedScoreC",
+      "filePath": "AgoraLyricsScore/Class/Al/Algorithm.c",
+      "lineRange": [
+        22,
+        53
+      ],
+      "summary": "过滤无效音高、限制难度和补偿范围，按参考与人声半音差计算并裁剪 0–100 音符采样分。",
+      "tags": [
+        "计分算法",
+        "c",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Al/Algorithm.c:handlePitchC",
+      "type": "function",
+      "name": "handlePitchC",
+      "filePath": "AgoraLyricsScore/Class/Al/Algorithm.c",
+      "lineRange": [
+        60,
+        95
+      ],
+      "summary": "当参考与人声相差超过六个半音时，多次倍频或半频使二者靠近。",
+      "tags": [
+        "计分算法",
+        "c",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Al/Algorithm.c:resetC",
+      "type": "function",
+      "name": "resetC",
+      "filePath": "AgoraLyricsScore/Class/Al/Algorithm.c",
+      "lineRange": [
+        97,
+        100
+      ],
+      "summary": "清零 C 算法持有的偏移累计状态。",
+      "tags": [
+        "计分算法",
+        "c",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Al/Algorithm.h",
+      "type": "file",
+      "name": "Algorithm.h",
+      "filePath": "AgoraLyricsScore/Class/Al/Algorithm.h",
+      "summary": "暴露四个 C 算法入口，供 Swift 的音符评分和人声音高补偿封装调用。",
+      "tags": [
+        "c",
+        "接口声明",
+        "计分算法"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Downloader/DownloadedLyricsFile.swift",
+      "type": "file",
+      "name": "DownloadedLyricsFile.swift",
+      "filePath": "AgoraLyricsScore/Class/Downloader/DownloadedLyricsFile.swift",
+      "summary": "先读取下载临时文件，再尝试原子写入缓存；缓存失败仍返回已读歌词数据并附带 cacheError。",
+      "tags": [
+        "下载",
+        "缓存",
+        "错误恢复"
+      ],
+      "complexity": "simple",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Downloader/DownloadedLyricsFile.swift:DownloadedLyricsFile.consume",
+      "type": "function",
+      "name": "DownloadedLyricsFile.consume",
+      "filePath": "AgoraLyricsScore/Class/Downloader/DownloadedLyricsFile.swift",
+      "lineRange": [
+        14,
+        28
+      ],
+      "summary": "读取源文件数据并尝试创建缓存目录和原子写入，区分读取失败与可恢复的缓存失败。",
+      "tags": [
+        "下载",
+        "缓存",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "type": "file",
+      "name": "Downloader.swift",
+      "filePath": "AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "summary": "通过 URLSessionDataDelegate 流式下载单个文件到隔离临时目录，校验 HTTP 状态、完整写入数据并分发进度、完成或失败回调。",
+      "tags": [
+        "下载",
+        "流式写入",
+        "http"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Downloader/Downloader.swift:Downloader",
+      "type": "class",
+      "name": "Downloader",
+      "filePath": "AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "lineRange": [
+        15,
+        106
+      ],
+      "summary": "单文件下载对象，持有 URLSession、临时输出文件及下载生命周期回调。",
+      "tags": [
+        "下载",
+        "流式写入",
+        "类型定义"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Downloader/Downloader.swift:Downloader.download",
+      "type": "function",
+      "name": "Downloader.download",
+      "filePath": "AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "lineRange": [
+        41,
+        71
+      ],
+      "summary": "在后台创建 GET 请求并启动 URLSession 数据任务和对应运行循环。",
+      "tags": [
+        "下载",
+        "流式写入",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Downloader/Downloader.swift:Downloader.stopDownloadSession",
+      "type": "function",
+      "name": "Downloader.stopDownloadSession",
+      "filePath": "AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "lineRange": [
+        79,
+        90
+      ],
+      "summary": "按取消或正常结束方式停止会话，同时停止下载线程运行循环。",
+      "tags": [
+        "下载",
+        "流式写入",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Downloader/Downloader.swift:Downloader.urlSession.didReceiveResponse",
+      "type": "function",
+      "name": "Downloader.urlSession.didReceiveResponse",
+      "filePath": "AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "lineRange": [
+        110,
+        142
+      ],
+      "summary": "拒绝非 200 HTTP 状态，创建并打开隔离临时文件，决定是否接受响应数据。",
+      "tags": [
+        "下载",
+        "流式写入",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Downloader/Downloader.swift:Downloader.urlSession.didReceiveData",
+      "type": "function",
+      "name": "Downloader.urlSession.didReceiveData",
+      "filePath": "AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "lineRange": [
+        145,
+        167
+      ],
+      "summary": "完整写入响应数据，写入错误立即取消任务，按已接收长度回报下载进度。",
+      "tags": [
+        "下载",
+        "流式写入",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Downloader/Downloader.swift:Downloader.urlSession.didComplete",
+      "type": "function",
+      "name": "Downloader.urlSession.didComplete",
+      "filePath": "AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "lineRange": [
+        170,
+        187
+      ],
+      "summary": "关闭输出流；失败清理临时文件，成功交付本地文件路径并释放会话。",
+      "tags": [
+        "下载",
+        "流式写入",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift",
+      "type": "file",
+      "name": "DownloaderManager.swift",
+      "filePath": "AgoraLyricsScore/Class/Downloader/DownloaderManager.swift",
+      "summary": "以完整 URL 为键管理并发 Downloader，拒绝重复下载并在完成、失败或取消时移除任务和回调。",
+      "tags": [
+        "下载调度",
+        "去重",
+        "线程安全"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift:DownloaderManager",
+      "type": "class",
+      "name": "DownloaderManager",
+      "filePath": "AgoraLyricsScore/Class/Downloader/DownloaderManager.swift",
+      "lineRange": [
+        12,
+        84
+      ],
+      "summary": "使用读写锁字典持有下载对象，并允许注入下载器工厂进行行为测试。",
+      "tags": [
+        "下载调度",
+        "去重",
+        "类型定义"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift:DownloaderManager.download",
+      "type": "function",
+      "name": "DownloaderManager.download",
+      "filePath": "AgoraLyricsScore/Class/Downloader/DownloaderManager.swift",
+      "lineRange": [
+        37,
+        68
+      ],
+      "summary": "检测 URL 重复下载，创建下载器并包装终态回调以移除任务。",
+      "tags": [
+        "下载调度",
+        "去重",
+        "函数"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift:DownloaderManager.cancelTask",
+      "type": "function",
+      "name": "DownloaderManager.cancelTask",
+      "filePath": "AgoraLyricsScore/Class/Downloader/DownloaderManager.swift",
+      "lineRange": [
+        70,
+        81
+      ],
+      "summary": "移除指定 URL 的下载器，清空回调后取消网络任务。",
+      "tags": [
+        "下载调度",
+        "去重",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift",
+      "type": "file",
+      "name": "DownloadTemporaryFile.swift",
+      "filePath": "AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift",
+      "summary": "每次下载创建 UUID 隔离目录并规范化文件名，通过 OutputStream 处理部分写入，关闭或删除自己的临时目录。",
+      "tags": [
+        "临时文件",
+        "流式写入",
+        "资源清理"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift:DownloadTemporaryFile",
+      "type": "class",
+      "name": "DownloadTemporaryFile",
+      "filePath": "AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift",
+      "lineRange": [
+        14,
+        80
+      ],
+      "summary": "拥有隔离临时目录和输出流的下载文件生命周期对象。",
+      "tags": [
+        "临时文件",
+        "流式写入",
+        "类型定义"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift:DownloadTemporaryFile.init",
+      "type": "function",
+      "name": "DownloadTemporaryFile.init",
+      "filePath": "AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift",
+      "lineRange": [
+        26,
+        37
+      ],
+      "summary": "创建本次下载目录并提取文件名末段，避免服务器文件名携带路径。",
+      "tags": [
+        "临时文件",
+        "流式写入",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift:DownloadTemporaryFile.write",
+      "type": "function",
+      "name": "DownloadTemporaryFile.write",
+      "filePath": "AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift",
+      "lineRange": [
+        48,
+        67
+      ],
+      "summary": "循环推进输出缓冲区，处理输出流部分写入并抛出无进展或流错误。",
+      "tags": [
+        "临时文件",
+        "流式写入",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Class/Downloader/Extentions.swift",
+      "type": "file",
+      "name": "Extentions.swift",
+      "filePath": "AgoraLyricsScore/Class/Downloader/Extentions.swift",
+      "summary": "提供下载缓存目录、URL 到歌词缓存名的映射及安全删除辅助函数，只清理指定下载根目录中的文件或请求子目录。",
+      "tags": [
+        "下载工具",
+        "缓存路径",
+        "安全清理"
+      ],
+      "complexity": "moderate",
+      "languageNotes": "Swift 同模块符号无需逐文件 import；结构由源码核对补充，依赖边表示实际类型与调用关系。"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Downloader/Extentions.swift:String.timeIntervalToMMSSFormat",
+      "type": "function",
+      "name": "String.timeIntervalToMMSSFormat",
+      "filePath": "AgoraLyricsScore/Class/Downloader/Extentions.swift",
+      "lineRange": [
+        12,
+        23
+      ],
+      "summary": "将秒级时间间隔按时长格式化为时分秒或分秒字符串。",
+      "tags": [
+        "下载工具",
+        "缓存路径",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Downloader/Extentions.swift:FileManager.createDirectoryIfNeeded",
+      "type": "function",
+      "name": "FileManager.createDirectoryIfNeeded",
+      "filePath": "AgoraLyricsScore/Class/Downloader/Extentions.swift",
+      "lineRange": [
+        55,
+        72
+      ],
+      "summary": "检查路径是否为目录，缺失时创建并记录失败原因。",
+      "tags": [
+        "下载工具",
+        "缓存路径",
+        "函数"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Class/Downloader/Extentions.swift:FileManager.removeDownloadedItem",
+      "type": "function",
+      "name": "FileManager.removeDownloadedItem",
+      "filePath": "AgoraLyricsScore/Class/Downloader/Extentions.swift",
+      "lineRange": [
+        74,
+        92
+      ],
+      "summary": "标准化下载路径并验证它位于下载根目录内，再清理单文件或隔离子目录。",
+      "tags": [
+        "下载工具",
+        "缓存路径",
+        "函数"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:AgoraLyricsScore/Class/Al/Algorithm.c",
+      "target": "function:AgoraLyricsScore/Class/Al/Algorithm.c:pitchToToneC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Al/Algorithm.c",
+      "target": "function:AgoraLyricsScore/Class/Al/Algorithm.c:pitchToToneC",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Al/Algorithm.c",
+      "target": "function:AgoraLyricsScore/Class/Al/Algorithm.c:calculedScoreC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Al/Algorithm.c",
+      "target": "function:AgoraLyricsScore/Class/Al/Algorithm.c:calculedScoreC",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Al/Algorithm.c",
+      "target": "function:AgoraLyricsScore/Class/Al/Algorithm.c:handlePitchC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Al/Algorithm.c",
+      "target": "function:AgoraLyricsScore/Class/Al/Algorithm.c:handlePitchC",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Al/Algorithm.c",
+      "target": "function:AgoraLyricsScore/Class/Al/Algorithm.c:resetC",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Al/Algorithm.c",
+      "target": "function:AgoraLyricsScore/Class/Al/Algorithm.c:resetC",
+      "type": "exports",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Al/Algorithm.c",
+      "target": "file:AgoraLyricsScore/Class/Al/Algorithm.h",
+      "type": "imports",
+      "direction": "forward",
+      "weight": 0.7
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/DownloadedLyricsFile.swift",
+      "target": "function:AgoraLyricsScore/Class/Downloader/DownloadedLyricsFile.swift:DownloadedLyricsFile.consume",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "target": "class:AgoraLyricsScore/Class/Downloader/Downloader.swift:Downloader",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "target": "function:AgoraLyricsScore/Class/Downloader/Downloader.swift:Downloader.download",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "target": "function:AgoraLyricsScore/Class/Downloader/Downloader.swift:Downloader.stopDownloadSession",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "target": "function:AgoraLyricsScore/Class/Downloader/Downloader.swift:Downloader.urlSession.didReceiveResponse",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "target": "function:AgoraLyricsScore/Class/Downloader/Downloader.swift:Downloader.urlSession.didReceiveData",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "target": "function:AgoraLyricsScore/Class/Downloader/Downloader.swift:Downloader.urlSession.didComplete",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/LyricsFileDownloaderProtocol.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/Log.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift",
+      "target": "class:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift:DownloaderManager",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift",
+      "target": "function:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift:DownloaderManager.download",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift",
+      "target": "function:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift:DownloaderManager.cancelTask",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/Downloader.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/DataStructs.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/Extentions.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift",
+      "target": "class:AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift:DownloadTemporaryFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift",
+      "target": "function:AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift:DownloadTemporaryFile.init",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift",
+      "target": "function:AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift:DownloadTemporaryFile.write",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Extentions.swift",
+      "target": "function:AgoraLyricsScore/Class/Downloader/Extentions.swift:String.timeIntervalToMMSSFormat",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Extentions.swift",
+      "target": "function:AgoraLyricsScore/Class/Downloader/Extentions.swift:FileManager.createDirectoryIfNeeded",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Extentions.swift",
+      "target": "function:AgoraLyricsScore/Class/Downloader/Extentions.swift:FileManager.removeDownloadedItem",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Downloader/Extentions.swift",
+      "target": "file:AgoraLyricsScore/Class/Downloader/DownloadTemporaryFile.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "function:AgoraLyricsScore/Class/Al/Algorithm.c:calculedScoreC",
+      "target": "function:AgoraLyricsScore/Class/Al/Algorithm.c:pitchToToneC",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:AgoraLyricsScore/Class/Al/Algorithm.c:handlePitchC",
+      "target": "function:AgoraLyricsScore/Class/Al/Algorithm.c:pitchToToneC",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    },
+    {
+      "source": "function:AgoraLyricsScore/Class/Downloader/DownloaderManager.swift:DownloaderManager.download",
+      "target": "function:AgoraLyricsScore/Class/Downloader/Downloader.swift:Downloader.download",
+      "type": "calls",
+      "direction": "forward",
+      "weight": 0.8
+    }
+  ]
+}

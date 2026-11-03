@@ -1,0 +1,182 @@
+{
+  "projectRoot": "/Users/weihognqin/Documents/work/KLyrics/LrcView-iOS",
+  "batchFiles": [
+    {
+      "path": "Demo/Demo/VC/CheckLyric/CheckLyricVC.swift",
+      "language": "swift",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/CheckLyric/SelectedLyricVC.swift",
+      "language": "swift",
+      "sizeLines": 145,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/DownloadVC.swift",
+      "language": "swift",
+      "sizeLines": 99,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/EmitterVC.swift",
+      "language": "swift",
+      "sizeLines": 132,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/FirstToneHintViewTestVC.swift",
+      "language": "swift",
+      "sizeLines": 52,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/GCDTimer.swift",
+      "language": "swift",
+      "sizeLines": 114,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/HostVC.swift",
+      "language": "swift",
+      "sizeLines": 319,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/IncentiveVC.swift",
+      "language": "swift",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/LyricLabelVC.swift",
+      "language": "swift",
+      "sizeLines": 48,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/LyricsTestVC.swift",
+      "language": "swift",
+      "sizeLines": 261,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "language": "swift",
+      "sizeLines": 271,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "language": "swift",
+      "sizeLines": 229,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "language": "swift",
+      "sizeLines": 156,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/MainVCEx/MainTestVCEx.swift",
+      "language": "swift",
+      "sizeLines": 327,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/MainVCEx/MainTestVCEx+Debug.swift",
+      "language": "swift",
+      "sizeLines": 44,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/MiniSizeVC.swift",
+      "language": "swift",
+      "sizeLines": 568,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/NoLyricsTestVC.swift",
+      "language": "swift",
+      "sizeLines": 39,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/OCVC.h",
+      "language": "c",
+      "sizeLines": 16,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/OCVC.m",
+      "language": "m",
+      "sizeLines": 75,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "language": "swift",
+      "sizeLines": 446,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift",
+      "language": "swift",
+      "sizeLines": 149,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/ProfileVC.swift",
+      "language": "swift",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/QiangChangVC.swift",
+      "language": "swift",
+      "sizeLines": 559,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/ScoreAniVC.swift",
+      "language": "swift",
+      "sizeLines": 28,
+      "fileCategory": "code"
+    },
+    {
+      "path": "Demo/Demo/VC/SearchVC.swift",
+      "language": "swift",
+      "sizeLines": 106,
+      "fileCategory": "code"
+    }
+  ],
+  "batchImportData": {
+    "Demo/Demo/VC/CheckLyric/CheckLyricVC.swift": [],
+    "Demo/Demo/VC/CheckLyric/SelectedLyricVC.swift": [],
+    "Demo/Demo/VC/DownloadVC.swift": [],
+    "Demo/Demo/VC/EmitterVC.swift": [],
+    "Demo/Demo/VC/FirstToneHintViewTestVC.swift": [],
+    "Demo/Demo/VC/GCDTimer.swift": [],
+    "Demo/Demo/VC/HostVC.swift": [],
+    "Demo/Demo/VC/IncentiveVC.swift": [],
+    "Demo/Demo/VC/LyricLabelVC.swift": [],
+    "Demo/Demo/VC/LyricsTestVC.swift": [],
+    "Demo/Demo/VC/MainVC/MainTestVC.swift": [],
+    "Demo/Demo/VC/MainVC/TmeSingingVC.swift": [],
+    "Demo/Demo/VC/MainVC/TmeTestVC.swift": [],
+    "Demo/Demo/VC/MainVCEx/MainTestVCEx.swift": [],
+    "Demo/Demo/VC/MainVCEx/MainTestVCEx+Debug.swift": [],
+    "Demo/Demo/VC/MiniSizeVC.swift": [],
+    "Demo/Demo/VC/NoLyricsTestVC.swift": [],
+    "Demo/Demo/VC/OCVC.h": [],
+    "Demo/Demo/VC/OCVC.m": [],
+    "Demo/Demo/VC/ParamVC/ParamSetVC.swift": [],
+    "Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift": [],
+    "Demo/Demo/VC/ProfileVC.swift": [],
+    "Demo/Demo/VC/QiangChangVC.swift": [],
+    "Demo/Demo/VC/ScoreAniVC.swift": [],
+    "Demo/Demo/VC/SearchVC.swift": []
+  }
+}

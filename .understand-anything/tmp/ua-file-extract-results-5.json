@@ -1,0 +1,435 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 8,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "docs/superpowers/specs/2026-09-10-download-temp-file-safety-design.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 84,
+      "nonEmptyLines": 54,
+      "sections": [
+        {
+          "heading": "Download Temporary File Safety Design",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Context",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "Goals",
+          "level": 2,
+          "line": 9
+        },
+        {
+          "heading": "Non-Goals",
+          "level": 2,
+          "line": 18
+        },
+        {
+          "heading": "Design",
+          "level": 2,
+          "line": 25
+        },
+        {
+          "heading": "Temporary Storage",
+          "level": 3,
+          "line": 27
+        },
+        {
+          "heading": "Ownership and Cleanup",
+          "level": 3,
+          "line": 37
+        },
+        {
+          "heading": "Cache Resolution",
+          "level": 3,
+          "line": 49
+        },
+        {
+          "heading": "Download Manager State",
+          "level": 3,
+          "line": 58
+        },
+        {
+          "heading": "Compatibility Handling",
+          "level": 3,
+          "line": 62
+        },
+        {
+          "heading": "Error Handling",
+          "level": 2,
+          "line": 66
+        },
+        {
+          "heading": "Testing",
+          "level": 2,
+          "line": 73
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 12
+      }
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-23-iphone-online-karaoke-design.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 147,
+      "nonEmptyLines": 94,
+      "sections": [
+        {
+          "heading": "iPhone Online Karaoke Demo Design",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Objective",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "Scope",
+          "level": 2,
+          "line": 9
+        },
+        {
+          "heading": "Platform And Dependencies",
+          "level": 2,
+          "line": 19
+        },
+        {
+          "heading": "Architecture",
+          "level": 2,
+          "line": 31
+        },
+        {
+          "heading": "Application Screens",
+          "level": 3,
+          "line": 33
+        },
+        {
+          "heading": "Services",
+          "level": 3,
+          "line": 41
+        },
+        {
+          "heading": "User Experience",
+          "level": 2,
+          "line": 65
+        },
+        {
+          "heading": "Configuration",
+          "level": 3,
+          "line": 67
+        },
+        {
+          "heading": "Song List",
+          "level": 3,
+          "line": 73
+        },
+        {
+          "heading": "Karaoke Screen",
+          "level": 3,
+          "line": 77
+        },
+        {
+          "heading": "Session Data Flow",
+          "level": 2,
+          "line": 90
+        },
+        {
+          "heading": "Permissions And Error Handling",
+          "level": 2,
+          "line": 106
+        },
+        {
+          "heading": "Testing",
+          "level": 2,
+          "line": 121
+        },
+        {
+          "heading": "Acceptance Criteria",
+          "level": 2,
+          "line": 133
+        },
+        {
+          "heading": "Security Boundary",
+          "level": 2,
+          "line": 145
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 16
+      }
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-24-restore-legacy-demo-design.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 28,
+      "nonEmptyLines": 20,
+      "sections": [
+        {
+          "heading": "Restore Legacy Demo Design",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Goal",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "Approach",
+          "level": 2,
+          "line": 8
+        },
+        {
+          "heading": "Verification",
+          "level": 2,
+          "line": 18
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-28-local-mcc-config-design.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 30,
+      "nonEmptyLines": 24,
+      "sections": [
+        {
+          "heading": "Local MCC Credentials For Internal Demo",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Scope",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "Design",
+          "level": 2,
+          "line": 9
+        },
+        {
+          "heading": "Verification And Limits",
+          "level": 2,
+          "line": 23
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-29-tme-response-parser-design.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 50,
+      "nonEmptyLines": 30,
+      "sections": [
+        {
+          "heading": "TME 响应解析器设计",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "范围",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "线程调度与生命周期",
+          "level": 2,
+          "line": 9
+        },
+        {
+          "heading": "分派与回调",
+          "level": 2,
+          "line": 15
+        },
+        {
+          "heading": "数据模型",
+          "level": 2,
+          "line": 32
+        },
+        {
+          "heading": "错误处理",
+          "level": 2,
+          "line": 40
+        },
+        {
+          "heading": "Android 对等约定",
+          "level": 2,
+          "line": 44
+        },
+        {
+          "heading": "验证",
+          "level": 2,
+          "line": 48
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 8
+      }
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-29-tme-tone-data-design.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 25,
+      "nonEmptyLines": 15,
+      "sections": [
+        {
+          "heading": "TME 音高与 LRC 歌词合并设计",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "目标与范围",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "输入与转换",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "打分与回调",
+          "level": 2,
+          "line": 15
+        },
+        {
+          "heading": "失败处理与验证",
+          "level": 2,
+          "line": 21
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-30-tme-demo-scoring-design.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 41,
+      "nonEmptyLines": 26,
+      "sections": [
+        {
+          "heading": "TME Demo 计分接入设计",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "目标与边界",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "组件职责及可复制入口",
+          "level": 2,
+          "line": 11
+        },
+        {
+          "heading": "选歌与资料时序",
+          "level": 2,
+          "line": 18
+        },
+        {
+          "heading": "实时计分与页面状态",
+          "level": 2,
+          "line": 26
+        },
+        {
+          "heading": "异步安全与清理",
+          "level": 2,
+          "line": 32
+        },
+        {
+          "heading": "验证",
+          "level": 2,
+          "line": 36
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 7
+      }
+    },
+    {
+      "path": "docs/superpowers/specs/2026-09-30-tme-microphone-permission-design.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 21,
+      "nonEmptyLines": 12,
+      "sections": [
+        {
+          "heading": "TME Demo 麦克风权限设计",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "目标",
+          "level": 2,
+          "line": 3
+        },
+        {
+          "heading": "启动流程",
+          "level": 2,
+          "line": 7
+        },
+        {
+          "heading": "验证",
+          "level": 2,
+          "line": 19
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    }
+  ]
+}

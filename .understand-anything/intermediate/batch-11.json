@@ -1,0 +1,1612 @@
+{
+  "nodes": [
+    {
+      "id": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "type": "file",
+      "name": "TestMockScoring.swift",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "summary": "通过 XML 模型模拟每个音符一次或多次音高命中，核对逐句累计分与重复采样场景。",
+      "tags": [
+        "测试",
+        "回归",
+        "打分"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift:TestMockScoring",
+      "type": "class",
+      "name": "TestMockScoring",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "lineRange": [
+        11,
+        110
+      ],
+      "summary": "TestMockScoring 组织通过 XML 模型模拟每个音符一次或多次音高命中，核对逐句累计分与重复采样场景。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift:testAll",
+      "type": "function",
+      "name": "testAll",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "lineRange": [
+        26,
+        46
+      ],
+      "summary": "为 XML 前几句的每个音符输入一次匹配音高，等待历史累计分达到 500。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift:testAll2",
+      "type": "function",
+      "name": "testAll2",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "lineRange": [
+        48,
+        76
+      ],
+      "summary": "持续推进同一句进度并重复音高输入，验证历史累计分为 66。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift:scoringMachine",
+      "type": "function",
+      "name": "scoringMachine",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "lineRange": [
+        90,
+        109
+      ],
+      "summary": "接收逐句计分结果并记录索引、累计分或满足当前回归期望。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "type": "file",
+      "name": "TestMockScoringByLogFile.swift",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "summary": "读取历史两首歌日志并重放第一首 XML 的音高与进度，打印逐句分用于诊断；日志音高解析要求 iOS 16，当前用例没有严格分数断言。",
+      "tags": [
+        "测试",
+        "回归",
+        "打分"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift:TestMockScoringByLogFile",
+      "type": "class",
+      "name": "TestMockScoringByLogFile",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "lineRange": [
+        11,
+        40
+      ],
+      "summary": "TestMockScoringByLogFile 组织读取历史两首歌日志并重放第一首 XML 的音高与进度，打印逐句分用于诊断；日志音高解析要求 iOS 16，当前用例没有严格分数断言。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift:readFromFile",
+      "type": "function",
+      "name": "readFromFile",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "lineRange": [
+        43,
+        96
+      ],
+      "summary": "按日志中的歌词加载分段，关联最近进度与音高，为历史两首歌曲构建重放输入。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift:goTest",
+      "type": "function",
+      "name": "goTest",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "lineRange": [
+        98,
+        117
+      ],
+      "summary": "解析指定 XML 后依次回放记录进度和音高，并推进到歌曲末尾。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "type": "file",
+      "name": "TestScoringMachine.swift",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "summary": "验证原内置打分器的句索引、累计分、音高坐标、音域变换、计算分数及音符命中边界与崩溃回归。",
+      "tags": [
+        "测试",
+        "回归",
+        "打分"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift:TestScoringVM",
+      "type": "class",
+      "name": "TestScoringVM",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "lineRange": [
+        11,
+        157
+      ],
+      "summary": "TestScoringVM 组织验证原内置打分器的句索引、累计分、音高坐标、音域变换、计算分数及音符命中边界与崩溃回归。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift:testCurrentIndexOfLine",
+      "type": "function",
+      "name": "testCurrentIndexOfLine",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "lineRange": [
+        13,
+        26
+      ],
+      "summary": "验证句结束点及结束点后一毫秒的当前句索引。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift:testGetCenterY",
+      "type": "function",
+      "name": "testGetCenterY",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "lineRange": [
+        38,
+        64
+      ],
+      "summary": "验证音高映射至画布 Y 坐标、超范围夹取及无效尺寸返回 nil。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift:testVoiceChange",
+      "type": "function",
+      "name": "testVoiceChange",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "lineRange": [
+        66,
+        81
+      ],
+      "summary": "验证本地声音按标准音域进行倍频或半频调整。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift:testCalculatedScore",
+      "type": "function",
+      "name": "testCalculatedScore",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "lineRange": [
+        83,
+        112
+      ],
+      "summary": "核对多种标准/人声音高差异对应的内置连续分数。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift:testHit",
+      "type": "function",
+      "name": "testHit",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "lineRange": [
+        114,
+        129
+      ],
+      "summary": "验证歌曲模型展开后的音符在指定毫秒进度能否命中。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift:testPerformanceExample",
+      "type": "function",
+      "name": "testPerformanceExample",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "lineRange": [
+        131,
+        143
+      ],
+      "summary": "以测量块执行音符命中查找或历史测试占位。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift:testNoCrashWhenEndTimeGatterThanBeginTime",
+      "type": "function",
+      "name": "testNoCrashWhenEndTimeGatterThanBeginTime",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "lineRange": [
+        145,
+        156
+      ],
+      "summary": "重放历史 XML 音符时间异常，验证创建打分数据不崩溃。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "type": "file",
+      "name": "TestScoringMachineEx.swift",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "summary": "验证扩展打分器的句索引、音高坐标、KRC/pitch 命中、归一化音高及分层打分阈值。",
+      "tags": [
+        "测试",
+        "回归",
+        "打分"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift:TestScoringMachineEx",
+      "type": "class",
+      "name": "TestScoringMachineEx",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "lineRange": [
+        11,
+        188
+      ],
+      "summary": "TestScoringMachineEx 组织验证扩展打分器的句索引、音高坐标、KRC/pitch 命中、归一化音高及分层打分阈值。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift:testCurrentIndexOfLine",
+      "type": "function",
+      "name": "testCurrentIndexOfLine",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "lineRange": [
+        17,
+        30
+      ],
+      "summary": "验证句结束点及结束点后一毫秒的当前句索引。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift:testCalculatedY",
+      "type": "function",
+      "name": "testCalculatedY",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "lineRange": [
+        32,
+        63
+      ],
+      "summary": "验证扩展打分画布的音高坐标、边界夹取和无效参数。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift:testCalculatedYWithScore",
+      "type": "function",
+      "name": "testCalculatedYWithScore",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "lineRange": [
+        70,
+        124
+      ],
+      "summary": "验证归一化计分数据的画布坐标及非法尺寸。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift:testHit",
+      "type": "function",
+      "name": "testHit",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "lineRange": [
+        126,
+        142
+      ],
+      "summary": "验证歌曲模型展开后的音符在指定毫秒进度能否命中。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift:testCalculateScoreAfterNormalization",
+      "type": "function",
+      "name": "testCalculateScoreAfterNormalization",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "lineRange": [
+        154,
+        187
+      ],
+      "summary": "验证扩展打分器按归一化音高差分层得到 100 到 50 或 0 分。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "type": "file",
+      "name": "TestTMEToneScoring.swift",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "summary": "集成 TME 音高/LRC 合并与内置打分，验证只对可计分行回调、累计分、主线程、半开区间和末句结束时间。",
+      "tags": [
+        "测试",
+        "回归",
+        "打分"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift:TestTMEToneScoring",
+      "type": "class",
+      "name": "TestTMEToneScoring",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "lineRange": [
+        4,
+        122
+      ],
+      "summary": "TestTMEToneScoring 组织集成 TME 音高/LRC 合并与内置打分，验证只对可计分行回调、累计分、主线程、半开区间和末句结束时间。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift:testOnlyScorableLyricsProduceLineCallbacks",
+      "type": "function",
+      "name": "testOnlyScorableLyricsProduceLineCallbacks",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "lineRange": [
+        5,
+        38
+      ],
+      "summary": "将 TME 合并模型推进至两句结束，验证署名/空行不回调且索引与累计分一致。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift:testTMENoteEndIsExclusiveButLegacyEndRemainsInclusive",
+      "type": "function",
+      "name": "testTMENoteEndIsExclusiveButLegacyEndRemainsInclusive",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "lineRange": [
+        40,
+        66
+      ],
+      "summary": "验证 TME 音符结束点不接受采样，而旧 XML 模型仍按包含结束点命中。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift:testOverlappingTMENotesKeepTheLatestLineEnd",
+      "type": "function",
+      "name": "testOverlappingTMENotesKeepTheLatestLineEnd",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "lineRange": [
+        68,
+        79
+      ],
+      "summary": "验证重叠音符所在句子的结束时间使用最晚结束点。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift:Recorder",
+      "type": "class",
+      "name": "Recorder",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "lineRange": [
+        81,
+        121
+      ],
+      "summary": "Recorder 组织集成 TME 音高/LRC 合并与内置打分，验证只对可计分行回调、累计分、主线程、半开区间和末句结束时间。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift:scoringMachine",
+      "type": "function",
+      "name": "scoringMachine",
+      "filePath": "AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "lineRange": [
+        107,
+        120
+      ],
+      "summary": "接收逐句计分结果并记录索引、累计分或满足当前回归期望。",
+      "tags": [
+        "测试",
+        "行为验证",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "type": "file",
+      "name": "project.pbxproj",
+      "filePath": "Demo/Demo.xcodeproj/project.pbxproj",
+      "summary": "Demo Xcode 工程配置，登记 Swift/资源及 CocoaPods 构建阶段；应用 target 使用 iOS 13、Swift 5 和录音音高计分权限文案，本地账号文件不进入图谱。",
+      "tags": [
+        "构建配置",
+        "xcode",
+        "demo"
+      ],
+      "complexity": "complex"
+    },
+    {
+      "id": "file:Demo/Demo.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+      "type": "file",
+      "name": "contents.xcworkspacedata",
+      "filePath": "Demo/Demo.xcodeproj/project.xcworkspace/contents.xcworkspacedata",
+      "summary": "Demo 工程内部工作空间的自身引用元数据。",
+      "tags": [
+        "工作空间",
+        "xcode",
+        "构建入口"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo.xcodeproj/xcshareddata/xcschemes/Demo.xcscheme",
+      "type": "file",
+      "name": "Demo.xcscheme",
+      "filePath": "Demo/Demo.xcodeproj/xcshareddata/xcschemes/Demo.xcscheme",
+      "summary": "共享 Demo scheme 配置 Debug 启动/分析和 Release 归档；Testables 为空，未在此 scheme 明确列入测试 target。",
+      "tags": [
+        "构建配置",
+        "xcode",
+        "scheme"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "file:Demo/Demo.xcworkspace/contents.xcworkspacedata",
+      "type": "file",
+      "name": "contents.xcworkspacedata",
+      "filePath": "Demo/Demo.xcworkspace/contents.xcworkspacedata",
+      "summary": "CocoaPods 工作空间，连接 Demo 工程与生成的 Pods 工程，是运行 Demo 的入口；生成的依赖工程按本次范围排除。",
+      "tags": [
+        "工作空间",
+        "xcode",
+        "构建入口"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/AppDelegate.swift",
+      "type": "file",
+      "name": "AppDelegate.swift",
+      "filePath": "Demo/Demo/AppDelegate.swift",
+      "summary": "iOS Demo 的 @main 启动入口，初始化日志并创建默认 Scene 配置。",
+      "tags": [
+        "swift",
+        "组件",
+        "演示"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "class:Demo/Demo/AppDelegate.swift:AppDelegate",
+      "type": "class",
+      "name": "AppDelegate",
+      "filePath": "Demo/Demo/AppDelegate.swift",
+      "lineRange": [
+        10,
+        32
+      ],
+      "summary": "AppDelegate 组织iOS Demo 的 @main 启动入口，初始化日志并创建默认 Scene 配置。",
+      "tags": [
+        "组件",
+        "界面交互",
+        "swift"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:Demo/Demo/Assets.xcassets/AccentColor.colorset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "Demo/Demo/Assets.xcassets/AccentColor.colorset/Contents.json",
+      "summary": "Demo 的 AccentColor.colorset 资源配置，描述图像分辨率或强调色和 Xcode 资源元数据。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "demo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:Demo/Demo/Assets.xcassets/AppIcon.appiconset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "Demo/Demo/Assets.xcassets/AppIcon.appiconset/Contents.json",
+      "summary": "Demo 的 AppIcon.appiconset 资源配置，描述图像分辨率或强调色和 Xcode 资源元数据。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "demo"
+      ],
+      "complexity": "moderate"
+    },
+    {
+      "id": "config:Demo/Demo/Assets.xcassets/backgroundImage.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "Demo/Demo/Assets.xcassets/backgroundImage.imageset/Contents.json",
+      "summary": "Demo 的 backgroundImage.imageset 资源配置，描述图像分辨率或强调色和 Xcode 资源元数据。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "demo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:Demo/Demo/Assets.xcassets/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "Demo/Demo/Assets.xcassets/Contents.json",
+      "summary": "Demo 的 Assets.xcassets 资源配置，描述图像分辨率或强调色和 Xcode 资源元数据。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "demo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:Demo/Demo/Assets.xcassets/ktv_top_bgIcon.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "Demo/Demo/Assets.xcassets/ktv_top_bgIcon.imageset/Contents.json",
+      "summary": "Demo 的 ktv_top_bgIcon.imageset 资源配置，描述图像分辨率或强调色和 Xcode 资源元数据。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "demo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:Demo/Demo/Assets.xcassets/star1.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "Demo/Demo/Assets.xcassets/star1.imageset/Contents.json",
+      "summary": "Demo 的 star1.imageset 资源配置，描述图像分辨率或强调色和 Xcode 资源元数据。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "demo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:Demo/Demo/Assets.xcassets/star2.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "Demo/Demo/Assets.xcassets/star2.imageset/Contents.json",
+      "summary": "Demo 的 star2.imageset 资源配置，描述图像分辨率或强调色和 Xcode 资源元数据。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "demo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:Demo/Demo/Assets.xcassets/star3.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "Demo/Demo/Assets.xcassets/star3.imageset/Contents.json",
+      "summary": "Demo 的 star3.imageset 资源配置，描述图像分辨率或强调色和 Xcode 资源元数据。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "demo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:Demo/Demo/Assets.xcassets/star4.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "Demo/Demo/Assets.xcassets/star4.imageset/Contents.json",
+      "summary": "Demo 的 star4.imageset 资源配置，描述图像分辨率或强调色和 Xcode 资源元数据。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "demo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:Demo/Demo/Assets.xcassets/star5.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "Demo/Demo/Assets.xcassets/star5.imageset/Contents.json",
+      "summary": "Demo 的 star5.imageset 资源配置，描述图像分辨率或强调色和 Xcode 资源元数据。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "demo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:Demo/Demo/Assets.xcassets/star6.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "Demo/Demo/Assets.xcassets/star6.imageset/Contents.json",
+      "summary": "Demo 的 star6.imageset 资源配置，描述图像分辨率或强调色和 Xcode 资源元数据。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "demo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:Demo/Demo/Assets.xcassets/star7.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "Demo/Demo/Assets.xcassets/star7.imageset/Contents.json",
+      "summary": "Demo 的 star7.imageset 资源配置，描述图像分辨率或强调色和 Xcode 资源元数据。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "demo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:Demo/Demo/Assets.xcassets/star8.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "Demo/Demo/Assets.xcassets/star8.imageset/Contents.json",
+      "summary": "Demo 的 star8.imageset 资源配置，描述图像分辨率或强调色和 Xcode 资源元数据。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "demo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "config:Demo/Demo/Assets.xcassets/t1.imageset/Contents.json",
+      "type": "config",
+      "name": "Contents.json",
+      "filePath": "Demo/Demo/Assets.xcassets/t1.imageset/Contents.json",
+      "summary": "Demo 的 t1.imageset 资源配置，描述图像分辨率或强调色和 Xcode 资源元数据。",
+      "tags": [
+        "资源配置",
+        "图像",
+        "demo"
+      ],
+      "complexity": "simple"
+    },
+    {
+      "id": "file:Demo/Demo/Base.lproj/LaunchScreen.storyboard",
+      "type": "file",
+      "name": "LaunchScreen.storyboard",
+      "filePath": "Demo/Demo/Base.lproj/LaunchScreen.storyboard",
+      "summary": "Demo 的静态启动屏 Storyboard，定义首屏背景布局与安全区域。",
+      "tags": [
+        "启动屏",
+        "界面配置",
+        "storyboard"
+      ],
+      "complexity": "simple"
+    }
+  ],
+  "edges": [
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "target": "class:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift:TestMockScoring",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift:testAll",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift:testAll2",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift:scoringMachine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/ScoringMachine/ScoringMachine.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/ScoringMachine/ScoringMachine.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/Extensions.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoring.swift",
+      "target": "config:AgoraLyricsScore/Tests/Resource/825003.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "target": "class:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift:TestMockScoringByLogFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift:readFromFile",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift:goTest",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/ScoringMachine/ScoringMachine.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/ScoringMachine/ScoringMachine.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/Extensions.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "target": "config:AgoraLyricsScore/Tests/Resource/745012-new.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestMockScoringByLogFile.swift",
+      "target": "document:AgoraLyricsScore/Tests/Resource/TestLogFile/程紫薇-十年-稻香.txt",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "target": "class:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift:TestScoringVM",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift:testCurrentIndexOfLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift:testGetCenterY",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift:testVoiceChange",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift:testCalculatedScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift:testHit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift:testPerformanceExample",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift:testNoCrashWhenEndTimeGatterThanBeginTime",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/ScoringMachine/ScoringMachine.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/ScoringMachine/ScoringMachine.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/Other/VoicePitchChanger.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/Other/VoicePitchChanger.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/Other/ToneCalculator.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/Other/ToneCalculator.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/Extensions.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "target": "config:AgoraLyricsScore/Tests/Resource/825003.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachine.swift",
+      "target": "config:AgoraLyricsScore/Tests/Resource/872957.xml",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "target": "class:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift:TestScoringMachineEx",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift:testCurrentIndexOfLine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift:testCalculatedY",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift:testCalculatedYWithScore",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift:testHit",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift:testCalculateScoreAfterNormalization",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "target": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/KaraokeView.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/ScoringMachineEx/ScoringMachineEx.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/ScoringMachineEx/ScoringMachineEx.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestParser/Extensions.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/4875936889260991133.krc",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestScoringMachineEx.swift",
+      "target": "file:AgoraLyricsScore/Tests/Resource/4875936889260991133.pitch",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "target": "class:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift:TestTMEToneScoring",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift:testOnlyScorableLyricsProduceLineCallbacks",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift:testTMENoteEndIsExclusiveButLegacyEndRemainsInclusive",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift:testOverlappingTMENotesKeepTheLatestLineEnd",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "target": "class:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift:Recorder",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "target": "function:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift:scoringMachine",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "target": "file:AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Other/TMEToneParser.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "target": "file:AgoraLyricsScore/Class/Model.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Model.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "target": "file:AgoraLyricsScore/Class/Scoring/ScoringMachine/ScoringMachine.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:AgoraLyricsScore/Class/Scoring/ScoringMachine/ScoringMachine.swift",
+      "target": "file:AgoraLyricsScore/Tests/TestScoringMachine/TestTMEToneScoring.swift",
+      "type": "tested_by",
+      "direction": "forward",
+      "weight": 0.5
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/AppDelegate.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/Config.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/Other/Extensions.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/Other/Log/Log.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/Other/Utils/AccessProvider.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/Other/Utils/LyricsCutter.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/Other/Utils/MccManager.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/Other/Utils/ProgressProvider.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/Other/Utils/SongSourceProvider.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/Other/Utils/TmeManager.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/Other/Utils/TMEMicrophonePermissionGate.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/Other/Utils/TMEParser.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/Other/Utils/TMEParserModels.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/Other/Utils/TMEPlaybackGate.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/Other/Utils/TMEResponseTracker.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/Other/Utils/TMEScoringPreparation.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/Other/Utils/TmeSongCatalog.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/SceneDelegate.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/AudienceVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/AVPlayerTestVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/CheckLyric/CheckLyricVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/DownloadVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/EmitterVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/FirstToneHintViewTestVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/GCDTimer.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/HostVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/IncentiveVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/LyricLabelVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/LyricsTestVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/MainVC/MainTestVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/MainVC/TmeSingingVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/MainVC/TmeTestVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/MiniSizeVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/NoLyricsTestVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/ParamVC/ParamSetVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/ParamVC/ParamSetVC+Info.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/ProfileVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/QiangChangVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/ScoreAniVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/SearchVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/SongListVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/VC/ViewTestVC.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/View/DownloadView.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/View/KTVView.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/View/LyricsFileCheckView.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/View/MainView.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "target": "file:Demo/Demo/ViewController.swift",
+      "type": "configures",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcodeproj/xcshareddata/xcschemes/Demo.xcscheme",
+      "target": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo.xcworkspace/contents.xcworkspacedata",
+      "target": "file:Demo/Demo.xcodeproj/project.pbxproj",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    },
+    {
+      "source": "file:Demo/Demo/AppDelegate.swift",
+      "target": "class:Demo/Demo/AppDelegate.swift:AppDelegate",
+      "type": "contains",
+      "direction": "forward",
+      "weight": 1
+    },
+    {
+      "source": "file:Demo/Demo/AppDelegate.swift",
+      "target": "file:Demo/Demo/Other/Log/Log.swift",
+      "type": "depends_on",
+      "direction": "forward",
+      "weight": 0.6
+    }
+  ]
+}

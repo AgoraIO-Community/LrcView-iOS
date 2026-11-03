@@ -24,11 +24,9 @@ class SongSourceProvider {
         switch sourceType {
         case .useForMcc:
             self.songs = [
-                Song(name: "十年", id: 6625526605291650),
-                Song(name: "爱情转移", id: 6246262727282860),
-                Song(name: "说爱你", id: 6654550221757560),
-                Song(name: "江南", id: 6246262727300580),
-                Song(name: "容易受伤的女人", id: 6625526608670440)
+                Song(name: "爱情转移", id: 7162848775797850),
+                Song(name: "说爱你", id: 7104926139658410),
+                Song(name: "love story", id: 7162848696618210)
             ]
         case .useForMccEx:
             self.songs = [Song(name: "offset test", id: 32056111),

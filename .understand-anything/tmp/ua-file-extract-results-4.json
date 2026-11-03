@@ -1,0 +1,406 @@
+{
+  "scriptCompleted": true,
+  "filesAnalyzed": 9,
+  "filesSkipped": [],
+  "results": [
+    {
+      "path": "docs/superpowers/plans/2026-09-10-download-temp-file-safety.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 495,
+      "nonEmptyLines": 369,
+      "sections": [
+        {
+          "heading": "Download Temporary File Safety Implementation Plan",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "File Map",
+          "level": 2,
+          "line": 13
+        },
+        {
+          "heading": "Task 1: Isolated Fresh Temporary Files",
+          "level": 3,
+          "line": 23
+        },
+        {
+          "heading": "Task 2: Use Fresh Files in Downloader",
+          "level": 3,
+          "line": 193
+        },
+        {
+          "heading": "Task 3: Cache Mapping and Consumer Cleanup",
+          "level": 3,
+          "line": 273
+        },
+        {
+          "heading": "Task 4: Release Failed Manager Entries",
+          "level": 3,
+          "line": 369
+        },
+        {
+          "heading": "Task 5: Regression Verification",
+          "level": 3,
+          "line": 448
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 7
+      }
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-15-zip-single-entry-extraction.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 139,
+      "nonEmptyLines": 81,
+      "sections": [
+        {
+          "heading": "ZIP Single-Entry Extraction Implementation Plan",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Task 1: Specify Unique Extracted File Selection",
+          "level": 3,
+          "line": 13
+        },
+        {
+          "heading": "Task 2: Consume and Cache the Unique File",
+          "level": 3,
+          "line": 44
+        },
+        {
+          "heading": "Task 3: Verify the Download Module",
+          "level": 3,
+          "line": 66
+        },
+        {
+          "heading": "Task 4: Log ZIP Processing Failures",
+          "level": 3,
+          "line": 83
+        },
+        {
+          "heading": "Task 5: Complete Download and Business Error Logging",
+          "level": 3,
+          "line": 107
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 6
+      }
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-23-iphone-online-karaoke.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 789,
+      "nonEmptyLines": 594,
+      "sections": [
+        {
+          "heading": "iPhone Online Karaoke Demo Implementation Plan",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "File Map",
+          "level": 2,
+          "line": 13
+        },
+        {
+          "heading": "Task 1: Create A Portable App And Test Harness",
+          "level": 3,
+          "line": 31
+        },
+        {
+          "heading": "Task 2: Define Credentials And The Fixed Song Catalog",
+          "level": 3,
+          "line": 223
+        },
+        {
+          "heading": "Task 3: Persist Credentials In Keychain",
+          "level": 3,
+          "line": 291
+        },
+        {
+          "heading": "Task 4: Generate RTC And Music Content Center Tokens",
+          "level": 3,
+          "line": 342
+        },
+        {
+          "heading": "Task 5: Build The Karaoke Session State Machine",
+          "level": 3,
+          "line": 431
+        },
+        {
+          "heading": "Task 6: Adapt The Agora SDK Into KaraokeClientProtocol",
+          "level": 3,
+          "line": 523
+        },
+        {
+          "heading": "Task 7: Build Credential Configuration And Permission Handling",
+          "level": 3,
+          "line": 600
+        },
+        {
+          "heading": "Task 8: Build Song Selection And Complete App Navigation",
+          "level": 3,
+          "line": 652
+        },
+        {
+          "heading": "Task 9: Build And Bind The Karaoke Screen",
+          "level": 3,
+          "line": 681
+        },
+        {
+          "heading": "Task 10: Document Setup And Run Final Verification",
+          "level": 3,
+          "line": 747
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 12
+      }
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-24-restore-legacy-demo.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 117,
+      "nonEmptyLines": 72,
+      "sections": [
+        {
+          "heading": "Restore Legacy Demo Implementation Plan",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Task 1: Revert the online karaoke merge",
+          "level": 3,
+          "line": 13
+        },
+        {
+          "heading": "Task 2: Restore dependencies and assess buildability",
+          "level": 3,
+          "line": 50
+        },
+        {
+          "heading": "Task 3: Launch the restored Demo when buildable",
+          "level": 3,
+          "line": 76
+        },
+        {
+          "heading": "Task 4: Final integrity check",
+          "level": 3,
+          "line": 102
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-28-local-mcc-config.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 91,
+      "nonEmptyLines": 61,
+      "sections": [
+        {
+          "heading": "Local MCC Config Implementation Plan",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Task 1: Verify the repository guard fails before the change",
+          "level": 3,
+          "line": 13
+        },
+        {
+          "heading": "Task 2: Wire the ignored credentials into the app",
+          "level": 3,
+          "line": 40
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 3
+      }
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-29-tme-response-parser.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 586,
+      "nonEmptyLines": 521,
+      "sections": [
+        {
+          "heading": "TME Response Parser Implementation Plan",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "文件边界",
+          "level": 2,
+          "line": 15
+        },
+        {
+          "heading": "Task 1: 共享歌曲及响应模型",
+          "level": 3,
+          "line": 25
+        },
+        {
+          "heading": "Task 2: 八种响应的异步解析与回调",
+          "level": 3,
+          "line": 182
+        },
+        {
+          "heading": "Task 3: 请求 ID 过滤并接入 Demo",
+          "level": 3,
+          "line": 438
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-29-tme-tone-data.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 109,
+      "nonEmptyLines": 80,
+      "sections": [
+        {
+          "heading": "TME Tone Data Implementation Plan",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Task 1: 新接口与数据解析",
+          "level": 3,
+          "line": 15
+        },
+        {
+          "heading": "Task 2: 内部打分器兼容可计分行",
+          "level": 3,
+          "line": 77
+        },
+        {
+          "heading": "Task 3: 样例验证与交付检查",
+          "level": 3,
+          "line": 100
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-30-tme-demo-scoring.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 99,
+      "nonEmptyLines": 76,
+      "sections": [
+        {
+          "heading": "TME Demo Scoring Implementation Plan",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Task 1: Reusable preparation service",
+          "level": 3,
+          "line": 15
+        },
+        {
+          "heading": "Task 2: Manager playback gate and RTC input",
+          "level": 3,
+          "line": 54
+        },
+        {
+          "heading": "Task 3: Dedicated singing page",
+          "level": 3,
+          "line": 80
+        },
+        {
+          "heading": "Task 4: Copy guide and final verification",
+          "level": 3,
+          "line": 92
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 5
+      }
+    },
+    {
+      "path": "docs/superpowers/plans/2026-09-30-tme-microphone-permission.md",
+      "language": "markdown",
+      "fileCategory": "docs",
+      "totalLines": 176,
+      "nonEmptyLines": 142,
+      "sections": [
+        {
+          "heading": "TME Demo Microphone Permission Implementation Plan",
+          "level": 1,
+          "line": 1
+        },
+        {
+          "heading": "Task 1: Testable Permission Gate",
+          "level": 3,
+          "line": 15
+        },
+        {
+          "heading": "Task 2: Connect TME Startup and Permission Copy",
+          "level": 3,
+          "line": 117
+        },
+        {
+          "heading": "Task 3: Simulator Permission Check",
+          "level": 3,
+          "line": 170
+        }
+      ],
+      "metrics": {
+        "importCount": 0,
+        "exportCount": 0,
+        "functionCount": 0,
+        "classCount": 0,
+        "sectionCount": 4
+      }
+    }
+  ]
+}

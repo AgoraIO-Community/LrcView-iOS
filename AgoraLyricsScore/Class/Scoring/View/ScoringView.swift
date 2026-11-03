@@ -58,6 +58,11 @@ public class ScoringView: UIView {
         setupUI()
         updateUI()
     }
+
+    public override func layoutSubviews() {
+        super.layoutSubviews()
+        refreshConfiguration()
+    }
     
     required init?(coder: NSCoder) {
         fatalError("init(coder:) has not been implemented")
@@ -107,13 +112,31 @@ public class ScoringView: UIView {
     func setScoreAlgorithm(algorithm: IScoreAlgorithm) {
         scoringMachine.scoreAlgorithm = algorithm
     }
+
+    func refreshConfiguration() {
+        let configuration = ScoringMachineConfiguration(
+            defaultPitchCursorX: defaultPitchCursorX,
+            standardPitchStickViewHeight: standardPitchStickViewHeight,
+            movingSpeedFactor: movingSpeedFactor,
+            hitScoreThreshold: hitScoreThreshold,
+            scoreLevel: scoreLevel,
+            scoreCompensationOffset: scoreCompensationOffset,
+            // The canvas spans this view's width and has a fixed viewHeight constraint.
+            // Its bounds can still reflect the previous layout during layoutSubviews.
+            canvasSize: CGSize(width: bounds.width, height: viewHeight))
+        scoringMachine?.updateConfiguration(configuration)
+    }
     
     func dragBegain() {
-        scoringMachine.dragBegain()
+        scoringMachine?.dragBegain()
+    }
+
+    func dragDidCancel() {
+        scoringMachine?.dragDidCancel()
     }
     
     func dragDidEnd(position: UInt) {
-        scoringMachine.dragDidEnd(position: position)
+        scoringMachine?.dragDidEnd(position: position)
     }
     
     func reset() {
@@ -179,6 +202,7 @@ public class ScoringView: UIView {
         else {
             consoleView.removeFromSuperview()
         }
+        refreshConfiguration()
     }
 }
 
