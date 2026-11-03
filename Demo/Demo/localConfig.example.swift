@@ -6,7 +6,4 @@ enum LocalMccConfig {
     static let mccDomain = ""
     static let rtcAppId = ""
     static let rtcCertif = ""
-    static let pid = ""
-    static let pKey = ""
-    static let accessUrl = ""
 }

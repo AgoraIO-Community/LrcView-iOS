@@ -1,5 +1,7 @@
 # iOS TME 歌曲播放、歌词与内置打分接入参考
 
+同时接入音集协和 TME 时，优先阅读 [iOS K歌融合接入指南：MCC 与 TME](K歌融合接入指南-iOS-MCC与TME.md)，其中按当前 RTC SDK 分别说明两条曲库的查询、响应解析、资源和播放评分链路。本文保留 TME 专项接线说明。
+
 本文面向需要在自己的 iOS 应用中接入 TME 选歌、播放、歌词、音高与逐句计分的开发者。按本文顺序接入后，可以实现与本仓库“TME测试”相同的调用链；页面可以自行设计，也可以复用 Demo 的演唱面板。
 
 接口依据：本仓库截至 2026-10-26 的代码及 `Demo/Vendor/AgoraRtcEngine_iOS` 中的实际 SDK 头文件。文中的 Swift 签名以这一组依赖为准。当前 Demo 启动直达 `MainTestVC` 共用演唱页，在设置切换音集协/TME；原 `TmeTestVC` / `TmeSingingVC` 保留为兼容示例。最新降级和跳转确认接口见 [组件说明](../AgoraLyricsScore/TME.md)。
@@ -54,6 +56,8 @@ open Demo.xcworkspace
 本地 RTC 包的 podspec 标注为 `4.5.0`，这是仓库内 vendored SDK 的包装版本。接入方应使用包含以下实际接口的兼容 SDK：`AgoraMusicContentCenterConfig.rtcEngine`、`sendExtRequest(jsonOption:)`、`onExtResponse`、返回字符串 requestId 的 `preload(songCode:)`。不要只按版本号判断是否兼容，也不要将旧的 `preload(songCode:jsonOption:)` 整数返回值当作新版 requestId。
 
 Demo 当前最低运行版本为 iOS 13，使用 UIKit、Swift 5。`ScoreEffectUI` 是可选展示层；只需要歌词、音高与计分时可以不引入它。
+
+当前 Demo 已移除 MCCEx 专用源码、认证配置和 `SVProgressHUD`。音集协和 TME 均使用 RTC SDK 原生 MCC/播放器接口，原唱/伴奏调用 `setPlayMode(mode:)`，评分由歌词组件内部完成；本地配置模板只保留 RTC/MCC 所需字段。
 
 ### 2.2 账号、环境、权限
 

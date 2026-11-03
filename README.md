@@ -17,6 +17,8 @@ TME 接入包括业务响应解析和歌词计分两部分：`TMEParser` 将 MCC
 5. 选歌面板占屏幕高度的 80%，关闭面板不影响播放。打开设置会暂停，返回后手动继续；切换服务会先清理旧 RTC/MCC/播放器。停止保留选歌，重新播放从零开始。
 6. TME 的歌词有效而音高缺失、下载失败或解析失败时，Demo 保留歌词并关闭计分；歌词也不可用时继续音频播放，并显示降级原因。麦克风授权后跟唱，每句结束更新本句和累计得分。
 
+当前 Demo 统一使用 RTC SDK 原生 MCC/TME 接口，原唱/伴奏通过音乐播放器的 `setPlayMode` 切换，评分由 `AgoraLyricsScore` 内部完成。MCCEx 专用管理器、页面、认证代码和歌单已移除，同时移除其专用提示库 `SVProgressHUD`。配置模板只需 RTC/MCC 的 App ID、证书和可选 MCC 域名。
+
 ### 2. 准备接入文件和运行环境
 
 在已有 RTC/MCC/音乐播放器的业务中，使用包含本次迁移的 `AgoraLyricsScore` 版本，通过 `import AgoraLyricsScore` 获取 `KaraokeView`、TME 解析器、响应模型和资料准备器。以下公共源码已位于组件目录，会随 CocoaPods 打包；播放门控仍是 Demo 的业务接线示例。
@@ -549,11 +551,11 @@ karaokeView.reset()
 
 
 
-## 使用方式2: 配合AograMusicContentCenterEx
+## RTC 原生 MCC/TME 接入
 
-关于AograMusicContentCenterEx的集成，可以参考demo代码文件：`MccManagerEx.swift`
+音集协的 RTC/MCC 初始化、播放和原唱/伴奏切换可参考 [MccManager.swift](Demo/Demo/Other/Utils/MccManager.swift)；TME 请求和播放流程可参考 [TmeManager.swift](Demo/Demo/Other/Utils/TmeManager.swift) 及 [iOS 接入指南](docs/tme-ios-integration-guide.md)。
 
-关于歌词组件`KaraokeView`可以参考demo代码文件：`MainView.swift`和`MainTestVC.swift`
+歌词组件与内部评分接线可参考 [MainView.swift](Demo/Demo/View/MainView.swift) 和 [MainTestVC.swift](Demo/Demo/VC/MainVC/MainTestVC.swift)。
 
 
 

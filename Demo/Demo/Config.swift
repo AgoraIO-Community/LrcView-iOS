@@ -23,11 +23,4 @@ struct Config {
         let domain = LocalMccConfig.mccDomain.trimmingCharacters(in: .whitespacesAndNewlines)
         return domain.isEmpty ? nil : domain
     }
-    static let accessUrl = LocalMccConfig.accessUrl
-    
-    /// ysd important vars
-    static let pid = LocalMccConfig.pid
-    static let pKey = LocalMccConfig.pKey
-    static var token: String? = nil
-    static var userId: String? = nil
 }

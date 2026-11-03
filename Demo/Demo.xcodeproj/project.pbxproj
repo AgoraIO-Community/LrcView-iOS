@@ -22,7 +22,6 @@
 		26105FE52966787A00712EDA /* EmitterVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 26105FE42966787A00712EDA /* EmitterVC.swift */; };
 		2643DDB829ACCB9600018224 /* ProfileVC.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2643DDB729ACCB9600018224 /* ProfileVC.swift */; };
 		26485E5A299E57A000FE4CF9 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 260942DF2952B5060022A50D /* Assets.xcassets */; };
-		266717BC2C100EB100C88D79 /* AccessProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 266717BB2C100EB100C88D79 /* AccessProvider.swift */; };
 		266717BE2C100FF500C88D79 /* MainView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 266717BD2C100FF500C88D79 /* MainView.swift */; };
 		266717C52C10119500C88D79 /* ProgressProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = 266717C42C10119500C88D79 /* ProgressProvider.swift */; };
 		2676917E2C1049BE00886DC8 /* MccManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2676917D2C1049BE00886DC8 /* MccManager.swift */; };
@@ -85,11 +84,7 @@
 		260A433F2985378B00C2DB5D /* 123602.xml */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = 123602.xml; sourceTree = "<group>"; };
 		26105FE42966787A00712EDA /* EmitterVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EmitterVC.swift; sourceTree = "<group>"; };
 		2643DDB729ACCB9600018224 /* ProfileVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileVC.swift; sourceTree = "<group>"; };
-		266717B92C100E7000C88D79 /* MccManagerEx.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MccManagerEx.swift; sourceTree = "<group>"; };
-		266717BB2C100EB100C88D79 /* AccessProvider.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = AccessProvider.swift; sourceTree = "<group>"; };
 		266717BD2C100FF500C88D79 /* MainView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainView.swift; sourceTree = "<group>"; };
-		266717C02C10103A00C88D79 /* MainTestVCEx.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = MainTestVCEx.swift; sourceTree = "<group>"; };
-		266717C12C10103A00C88D79 /* MainTestVCEx+Debug.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = "MainTestVCEx+Debug.swift"; sourceTree = "<group>"; };
 		266717C42C10119500C88D79 /* ProgressProvider.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = ProgressProvider.swift; sourceTree = "<group>"; };
 		2676917D2C1049BE00886DC8 /* MccManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MccManager.swift; sourceTree = "<group>"; };
 		267691802C1056CE00886DC8 /* Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Extensions.swift; sourceTree = "<group>"; };
@@ -110,7 +105,6 @@
 		26C5452D2955B370009E0F37 /* AVPlayerTestVC.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AVPlayerTestVC.swift; sourceTree = "<group>"; };
 		26C545312955B684009E0F37 /* music.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; path = music.mp3; sourceTree = "<group>"; };
 		26C545332955B6C2009E0F37 /* 105780.xml */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.xml; path = 105780.xml; sourceTree = "<group>"; };
-		26C762AC2C0F0DF9008560BC /* SelectedLyricVC.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = SelectedLyricVC.swift; sourceTree = "<group>"; };
 		26C762AD2C0F0DF9008560BC /* LyricsFileCheckView.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = LyricsFileCheckView.swift; sourceTree = "<group>"; };
 		26C762AE2C0F0DF9008560BC /* CheckLyricVC.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = CheckLyricVC.swift; sourceTree = "<group>"; };
 		26C762B02C0F0DF9008560BC /* Log.swift */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = sourcecode.swift; path = Log.swift; sourceTree = "<group>"; };
@@ -223,21 +217,10 @@
 			path = Other;
 			sourceTree = "<group>";
 		};
-		266717BF2C10102A00C88D79 /* MainVCEx */ = {
-			isa = PBXGroup;
-			children = (
-				266717C02C10103A00C88D79 /* MainTestVCEx.swift */,
-				266717C12C10103A00C88D79 /* MainTestVCEx+Debug.swift */,
-			);
-			path = MainVCEx;
-			sourceTree = "<group>";
-		};
 		266717C62C1013A800C88D79 /* Utils */ = {
 			isa = PBXGroup;
 			children = (
 				266717C42C10119500C88D79 /* ProgressProvider.swift */,
-				266717BB2C100EB100C88D79 /* AccessProvider.swift */,
-				266717B92C100E7000C88D79 /* MccManagerEx.swift */,
 				A0C000000000000000000004 /* TmeSongCatalog.swift */,
 				A0C000000000000000000006 /* TmeManager.swift */,
 				A0C000000000000000000019 /* DemoSingingState.swift */,
@@ -264,7 +247,6 @@
 		26C762AB2C0F0DF9008560BC /* CheckLyric */ = {
 			isa = PBXGroup;
 			children = (
-				26C762AC2C0F0DF9008560BC /* SelectedLyricVC.swift */,
 				26C762AE2C0F0DF9008560BC /* CheckLyricVC.swift */,
 			);
 			path = CheckLyric;
@@ -282,7 +264,6 @@
 			isa = PBXGroup;
 			children = (
 				2676917F2C1055F500886DC8 /* MainVC */,
-				266717BF2C10102A00C88D79 /* MainVCEx */,
 				26C762B72C0F0E7C008560BC /* ParamVC */,
 				26C762AB2C0F0DF9008560BC /* CheckLyric */,
 				260942EC2952BD4C0022A50D /* ViewTestVC.swift */,
@@ -462,7 +443,6 @@
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				266717BC2C100EB100C88D79 /* AccessProvider.swift in Sources */,
 				260942DB2952B5050022A50D /* ViewController.swift in Sources */,
 				A0C000000000000000000003 /* TmeSongCatalog.swift in Sources */,
 				A0C000000000000000000005 /* TmeManager.swift in Sources */,

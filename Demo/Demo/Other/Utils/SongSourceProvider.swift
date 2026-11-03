@@ -28,13 +28,6 @@ class SongSourceProvider {
                 Song(name: "说爱你", id: 7104926139658410),
                 Song(name: "love story", id: 7162848696618210)
             ]
-        case .useForMccEx:
-            self.songs = [Song(name: "offset test", id: 32056111),
-                          Song(name: "绿光", id: 32133593),
-                          Song(name: "在你的身边", id: 89488966),
-                          Song(name: "奢香夫人", id: 32259070),
-                          Song(name: "十年", id: 40289835),
-                          Song(name: "明月几时有", id: 239038150)]
         }
     }
     
@@ -59,6 +52,5 @@ class SongSourceProvider {
 extension SongSourceProvider {
     enum SourceType {
         case useForMcc
-        case useForMccEx
     }
 }

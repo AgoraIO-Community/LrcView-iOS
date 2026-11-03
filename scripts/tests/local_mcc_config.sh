@@ -11,9 +11,6 @@ fi
 rg -q 'LocalMccConfig\.mccAppId' Demo/Demo/Config.swift
 rg -q 'LocalMccConfig\.mccCertif' Demo/Demo/Config.swift
 rg -q 'LocalMccConfig\.rtcAppId' Demo/Demo/Config.swift
-rg -q 'LocalMccConfig\.accessUrl' Demo/Demo/Config.swift
-rg -q 'LocalMccConfig\.pid' Demo/Demo/Config.swift
-rg -q 'LocalMccConfig\.pKey' Demo/Demo/Config.swift
 rg -q 'LocalMccConfig\.mccDomain\.trimmingCharacters\(in: \.whitespacesAndNewlines\)' Demo/Demo/Config.swift
 rg -q 'domain\.isEmpty \? nil : domain' Demo/Demo/Config.swift
 rg -q 'if let domain = Config\.mccDomain' Demo/Demo/Other/Utils/MccManager.swift
